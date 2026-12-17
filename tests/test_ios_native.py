@@ -39,6 +39,16 @@ isa = PBXResourcesBuildPhase;
    self.assertNotIn('AppCheck.setAppCheckProviderFactory(',native)
    self.assertNotIn('AppAttestProvider(',native)
    self.assertIn('FirebaseApp.configure(options: fbOptions)',native)
+   self.assertEqual(native.count('class MoleculoxSceneDelegate'),1)
+   self.assertIn('UIWindowSceneDelegate',native)
+   self.assertIn('openURLContexts',native)
+   info=plistlib.loads((app/'Info.plist').read_bytes())
+   scene=info['UIApplicationSceneManifest']
+   self.assertFalse(scene['UIApplicationSupportsMultipleScenes'])
+   config=scene['UISceneConfigurations']['UIWindowSceneSessionRoleApplication'][0]
+   self.assertEqual(config['UISceneDelegateClassName'],'MoleculoxSceneDelegate')
+   self.assertEqual(config['UISceneStoryboardFile'],'Main')
+   self.assertNotIn('UIMainStoryboardFile',info)
    ent=plistlib.loads((app/'App.entitlements').read_bytes())
    self.assertNotIn('com.apple.developer.devicecheck.appattest-environment', ent)
    self.assertEqual(ent['com.apple.developer.applesignin'],['Default'])
