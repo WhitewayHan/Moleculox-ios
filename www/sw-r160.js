@@ -1,21 +1,21 @@
-/* Moleculox v8.7.238 R392 ios production distribution. */
+/* Moleculox v9.0.0 R392 ios production distribution. */
 importScripts('./offline-manifest-r193.js');
-const CACHE_NAME='moleculox-r392-ios-v8-7-238';
+const CACHE_NAME='moleculox-r392-ios-v8-7-238-edward44';
 const MEDIA_CACHE='moleculox-media-r392-ios';
 const REFRESH_MEDIA_PATHS=new Set([
   './assets/images/boot-splash.webp',
   './assets/images/moleculox-logo-r220.png',
   'assets/audio/voices/dre-voice-sprite-en-r316-hybrid44.mp3',
-  'assets/audio/voices/dre-voice-sprite-tr-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-de-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-es-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-pt-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-fr-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-it-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-ja-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-zh-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-ko-r324-master.mp3',
-  'assets/audio/voices/dre-voice-sprite-ru-r334.mp3',
+  'assets/audio/voices/dre-voice-sprite-tr-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-de-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-es-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-pt-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-fr-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-it-v346-en-master44.mp3',
+  'assets/audio/voices/dre-voice-sprite-ja-v346-edward44-fix2.mp3',
+  'assets/audio/voices/dre-voice-sprite-zh-v346-edward44.mp3',
+  'assets/audio/voices/dre-voice-sprite-ko-v346-edward44.mp3',
+  'assets/audio/voices/dre-voice-sprite-ru-v346-edward44.mp3',
   './assets/images/dr-edward-atom.png',
   './assets/images/dr-e-poses/idle.webp',
   './assets/images/dr-e-poses/magnifier.webp',

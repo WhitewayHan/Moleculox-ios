@@ -1,6 +1,6 @@
 // R384: Dr. Edward voice and main-menu art retained.
 /* Moleculox R392 · production web distribution. */
-const APP_VERSION="v8.7.238 · R392 · IOS";
+const APP_VERSION="v9.0.0 · R392 · IOS";
 const mxReducedMotionQuery=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
 let mxSystemReducedMotion=!!(mxReducedMotionQuery&&mxReducedMotionQuery.matches);
 if(mxReducedMotionQuery){
@@ -1827,7 +1827,7 @@ const I18N={
     diplomasHead:'🎓 DIPLOMAS',diplomaEarned:'Diploma earned!',diplomaLocked:'Reach this rank to earn',
     diplomaCertHead:'Certificate of Achievement',diplomaCertSub:'has successfully completed all requirements for the rank of',
     todaysExp:"🔬 TODAY'S EXPERIMENT",
-    copyLine:'© 2026 Orhan Akyol - wHiTeWaY studio · '+APP_VERSION,
+    copyLine:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio · '+APP_VERSION,
     myMolecules:'MY MOLECULES',periodicTable:'⚛️ PERIODIC TABLE',
     achievements:'🏆 ACHIEVEMENTS',achvShort:'AWARDS',achvLocked:'Keep playing to unlock this!',
     achvMicroName:'Microscope',achvMicroDesc:'Earn 3 stars on 10 levels',
@@ -1897,7 +1897,7 @@ const I18N={
     yesDeleteCloud:'Yes, delete my cloud data',deleting:'Deleting…',
     deleteCloudDone:'Cloud data deleted.',deleteCloudFailed:'Could not delete cloud data — check your connection and try again.',
     aboutTitle:'ℹ️ ABOUT',
-    aboutBody:'© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Support: <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ Contact: <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram: <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Official Web Page: <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Direct Web: <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>',
+    aboutBody:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Support: <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ Contact: <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram: <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Official Web Page: <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Direct Web: <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>',
     rank0:'🧪 Lab Assistant',rank1:'🔬 Science Assistant',rank2:'⚗️ Scientist',rank3:'🥼 Senior Scientist',rank4:'🎓 Doctor',rank5:'📚 Professor',rank6:'🌟 Master Professor',rank7:'🚀 On the Nobel Path',rank8:'🏆 Nobel Laureate',
     rankUpTitle:'PROMOTED!',
     rankUpMsg:r=>'You have been promoted to '+r+'!',
@@ -1981,7 +1981,7 @@ const I18N={
     diplomasHead:'🎓 DİPLOMALAR',diplomaEarned:'Diploma kazanıldı!',diplomaLocked:'Kazanmak için bu rütbeye ulaş',
     diplomaCertHead:'Başarı Sertifikası',diplomaCertSub:'aşağıdaki rütbenin tüm gereksinimlerini başarıyla tamamlamıştır:',
     todaysExp:'🔬 GÜNÜN DENEYİ',
-    copyLine:'© 2026 Orhan Akyol - wHiTeWaY studio · '+APP_VERSION,
+    copyLine:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio · '+APP_VERSION,
     myMolecules:'MOLEKÜLLERİM',periodicTable:'⚛️ PERİYODİK TABLO',
     achievements:'🏆 BAŞARILAR',achvShort:'BAŞARI',achvLocked:'Açmak için oynamaya devam et!',
     achvMicroName:'Mikroskop',achvMicroDesc:'10 bölümde 3 yıldız kazan',
@@ -2053,7 +2053,7 @@ const I18N={
     yesDeleteCloud:'Evet, bulut verimi sil',deleting:'Siliniyor…',
     deleteCloudDone:'Bulut verisi silindi.',deleteCloudFailed:'Bulut verisi silinemedi — bağlantını kontrol edip tekrar dene.',
     aboutTitle:'ℹ️ HAKKINDA',
-    aboutBody:'© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Destek: <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ İletişim: <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram: <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Resmî Web Sayfası: <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Doğrudan Web: <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>',
+    aboutBody:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Destek: <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ İletişim: <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram: <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Resmî Web Sayfası: <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Doğrudan Web: <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>',
     rank0:'🧪 Laboratuvar Asistanı',rank1:'🔬 Bilim Asistanı',rank2:'⚗️ Bilim İnsanı',rank3:'🥼 Kıdemli Bilim İnsanı',rank4:'🎓 Doktor',rank5:'📚 Profesör',rank6:'🌟 Usta Profesör',rank7:'🚀 Nobel Yolunda',rank8:'🏆 Nobel Ödüllüsü',
     rankUpTitle:'TERFİ ETTİN!',
     rankUpMsg:r=>'Artık '+r+' oldun!',
@@ -2336,13 +2336,13 @@ Object.assign(I18N.ja,{
 });
 
 // R45 ROOT AUDIT: complete legacy localization packs so supported languages never inherit visible English copy.
-Object.assign(I18N.de,{"spotWeek":"⭐ SPIELER DER WOCHE","spotMonth":"🏆 SPIELER DES MONATS","spotNone":"Noch kein Rekord — sei der Erste!","hofMyRecordsTab":"🏅 MEINE REKORDE","hofRankingsTab":"🌍 RANGLISTEN","tabWorld":"KARRIERE","tabWeek":"DIESE WOCHE","tabMonth":"DIESEN MONAT","tabChamps":"CHAMPIONS","rankingSoonTitle":"BALD VERFÜGBAR","rankingSoonText":"Das Archiv der Saisonchampions wird in einem zukünftigen Update geöffnet.","champEmpty":"Noch keine Champions archiviert — sieh nach Ende dieser Woche/dieses Monats wieder nach!","hofChampTitle":"🏆 DEINE REKORDE","hofStatScore":"FORSCHUNGSPUNKTE","hofStatMaxCoins":"HÖCHSTER MÜNZSTAND","hofStatBestTime":"SCHNELLSTE LÖSUNG","diplomasHead":"🎓 DIPLOME","diplomaEarned":"Diplom erhalten!","diplomaLocked":"Erreiche diesen Rang, um es zu erhalten","diplomaCertHead":"Leistungszertifikat","diplomaCertSub":"hat alle Anforderungen für folgenden Rang erfolgreich erfüllt:","achvMicroName":"Mikroskop","achvMicroDesc":"Erhalte 3 Sterne in 10 Leveln","achvTeslaName":"Tesla-Spule","achvTeslaDesc":"Schaffe 7 perfekte Level in Folge","achvCrystalName":"Kristall","achvCrystalDesc":"Entdecke 15 Moleküle","achvDnaName":"DNA-Helix","achvDnaDesc":"Schließe das Nobel-Bonuslevel ab","achvProfName":"Medaille","achvProfDesc":"Erreiche den Professor-Rang","achvDailyName":"Kalender","achvDailyDesc":"Schließe eine Tagesherausforderung ab","achvCompassName":"Kompass","achvCompassDesc":"Nutze insgesamt 20 Hinweise","achvGogglesName":"Schutzbrille","achvGogglesDesc":"Entdecke jedes Molekül","achvStarName":"Sternschnuppe","achvStarDesc":"Erhalte 3 Sterne in 25 Leveln","achvMechName":"Mechanik-Meister","achvMechDesc":"Erhalte 3 Sterne in allen Leveln mit gefrorenen, Feuer- und klebrigen Atomen","achvPetriName":"Petrischale","achvPetriDesc":"Entdecke 30 verschiedene Moleküle","achvRocketName":"Raketenstart","achvRocketDesc":"Erreiche Level 50","achvFirstLessonName":"Erstes Experiment","achvFirstLessonDesc":"Schließe das grundlegende Bewegungstutorial ab","achvToolStudentName":"Hilfsmittel-Lehrling","achvToolStudentDesc":"Lerne 3 Lektionen zu Spielerhilfen","achvMechExplorerName":"Mechanik-Entdecker","achvMechExplorerDesc":"Lerne 5 Lektionen zu Spezialatomen oder Mechaniken","achvLabStudentName":"Laborstudent","achvLabStudentDesc":"Lerne 3 Lektionen zu Laborgeräten","achvTrainingMasterName":"Moleculopedia-Meister","achvTrainingMasterDesc":"Schließe alle Tutorials und Laborlektionen ab","mechanicBriefingHeading":"Neue Mechanik voraus!","mechanicBriefingSub":"Kurzer Hinweis, bevor du startest:","mechanicBriefingGo":"Verstanden, los geht’s! ▶","aboutBody":"© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Support: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Kontakt: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Offizielle Webseite: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Direkte Web-Version: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>"});
+Object.assign(I18N.de,{"spotWeek":"⭐ SPIELER DER WOCHE","spotMonth":"🏆 SPIELER DES MONATS","spotNone":"Noch kein Rekord — sei der Erste!","hofMyRecordsTab":"🏅 MEINE REKORDE","hofRankingsTab":"🌍 RANGLISTEN","tabWorld":"KARRIERE","tabWeek":"DIESE WOCHE","tabMonth":"DIESEN MONAT","tabChamps":"CHAMPIONS","rankingSoonTitle":"BALD VERFÜGBAR","rankingSoonText":"Das Archiv der Saisonchampions wird in einem zukünftigen Update geöffnet.","champEmpty":"Noch keine Champions archiviert — sieh nach Ende dieser Woche/dieses Monats wieder nach!","hofChampTitle":"🏆 DEINE REKORDE","hofStatScore":"FORSCHUNGSPUNKTE","hofStatMaxCoins":"HÖCHSTER MÜNZSTAND","hofStatBestTime":"SCHNELLSTE LÖSUNG","diplomasHead":"🎓 DIPLOME","diplomaEarned":"Diplom erhalten!","diplomaLocked":"Erreiche diesen Rang, um es zu erhalten","diplomaCertHead":"Leistungszertifikat","diplomaCertSub":"hat alle Anforderungen für folgenden Rang erfolgreich erfüllt:","achvMicroName":"Mikroskop","achvMicroDesc":"Erhalte 3 Sterne in 10 Leveln","achvTeslaName":"Tesla-Spule","achvTeslaDesc":"Schaffe 7 perfekte Level in Folge","achvCrystalName":"Kristall","achvCrystalDesc":"Entdecke 15 Moleküle","achvDnaName":"DNA-Helix","achvDnaDesc":"Schließe das Nobel-Bonuslevel ab","achvProfName":"Medaille","achvProfDesc":"Erreiche den Professor-Rang","achvDailyName":"Kalender","achvDailyDesc":"Schließe eine Tagesherausforderung ab","achvCompassName":"Kompass","achvCompassDesc":"Nutze insgesamt 20 Hinweise","achvGogglesName":"Schutzbrille","achvGogglesDesc":"Entdecke jedes Molekül","achvStarName":"Sternschnuppe","achvStarDesc":"Erhalte 3 Sterne in 25 Leveln","achvMechName":"Mechanik-Meister","achvMechDesc":"Erhalte 3 Sterne in allen Leveln mit gefrorenen, Feuer- und klebrigen Atomen","achvPetriName":"Petrischale","achvPetriDesc":"Entdecke 30 verschiedene Moleküle","achvRocketName":"Raketenstart","achvRocketDesc":"Erreiche Level 50","achvFirstLessonName":"Erstes Experiment","achvFirstLessonDesc":"Schließe das grundlegende Bewegungstutorial ab","achvToolStudentName":"Hilfsmittel-Lehrling","achvToolStudentDesc":"Lerne 3 Lektionen zu Spielerhilfen","achvMechExplorerName":"Mechanik-Entdecker","achvMechExplorerDesc":"Lerne 5 Lektionen zu Spezialatomen oder Mechaniken","achvLabStudentName":"Laborstudent","achvLabStudentDesc":"Lerne 3 Lektionen zu Laborgeräten","achvTrainingMasterName":"Moleculopedia-Meister","achvTrainingMasterDesc":"Schließe alle Tutorials und Laborlektionen ab","mechanicBriefingHeading":"Neue Mechanik voraus!","mechanicBriefingSub":"Kurzer Hinweis, bevor du startest:","mechanicBriefingGo":"Verstanden, los geht’s! ▶","aboutBody":"© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Support: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Kontakt: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Offizielle Webseite: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Direkte Web-Version: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>"});
 Object.assign(I18N.de,{periodWeek:w=>'Woche '+w,periodMonth:m=>m,champWeekly:w=>'Wochenchampion — '+w,champMonthly:m=>'Monatschampion — '+m,achvUnlocked:n=>'Neue Errungenschaft: '+n+'! Sieh bei Meine Moleküle nach! 🎉'});
-Object.assign(I18N.es,{"tipL":"¡Esta molécula se dobla como una L! Desliza primero el átomo central (el de la curva) a una esquina; necesita dos paredes para quedar fijado. 📐","tipMid":"Construye primero el par central (la columna vertebral) y luego añade los brazos.","tipCenter":"Coloca primero el átomo central en un espacio abierto y después añade los brazos.","tip2":"Usa las paredes como frenos: los átomos solo se detienen al chocar con algo. 🧱","tip3":"Coloca primero el átomo del medio y luego acerca los extremos.","tipChain":"Construye la cadena de dentro hacia fuera; deja los átomos de los extremos para el final.","almostOneBond":"¡Solo falta un enlace! ¡Casi está! 🔥","sleeping":"Zzz... ¡despiértame con un movimiento! 😴","dailyIntro":"La molécula de hoy... ¡veamos qué puedes hacer! 🔬","nobelIntro":"¡Mi reto personal! 🧠 Nadie ha conseguido cerrar este anillo... ¿podrás tú?","firstSlide":"¡Bien! Los átomos se deslizan hasta chocar con algo. 🧊","hint15":"15 pistas hasta ahora... no me importa, ¡para eso estoy aquí! 😉","hint50":"¿¡50 pistas!? Puede que ya dependamos un poco de mí... me halaga. 😏","hintRestartFirst":"Pulsa primero 🔄 REINICIAR y te mostraré el movimiento inicial. 😉","paidHintTitle":"💡 ¿NECESITAS MÁS AYUDA?","paidHint50":"⚡ UN MOVIMIENTO MÁS — 50 🪙","paidHint200":"🏆 RESOLVER EL RESTO — 200 🪙","hintNoSolve":"Hmm, prueba 🔄 REINICIAR; desde aquí no encuentro una ruta. 😅","hintTryUndo":"Hmm, no reconozco exactamente esta posición. Pulsa ↩ DESHACER unas cuantas veces para volver a un punto que conozca y pregúntame de nuevo; esta vez no gastarás monedas. 🔄","paidHintPlaying":"Mira atentamente... ¡genio en acción! ✨","streak3":"¡Tres soluciones perfectas seguidas! ¿Seguro que el genio no eres TÚ? 🤩","streak7":"¿¡Siete perfectas seguidas!? Tendré que hacerlas más difíciles... 😳","tutTurn":"¡Ahora te toca! Desliza un átomo o tócalo y usa el D-Pad. 🔬","tutSlideMsg":"¡Genial! Ahora empuja con el D-Pad ▶ o deslizando.","tutBubble":"👋 <b>TOCA</b> un átomo y luego <b>DESLIZA</b> para empujarlo. Junta dos átomos para enlazarlos.","hofCertTitle":"CERTIFICADO DE EXCELENCIA","hofNamePh":"Escribe tu nombre","switchPlayerTip":"Cambiar jugador","deleteProfileTitle":"¿Eliminar jugador?","deleteProfileTip":"Eliminar jugador","deleteProfileWorking":"Eliminando…","deleteProfileDone":"Jugador eliminado permanentemente.","deleteProfileFailed":"No se pudo eliminar este jugador de la nube. Comprueba tu conexión e inténtalo de nuevo.","profileLimit":"Puedes crear hasta 5 jugadores.","hofStat3Stars":"NIVELES DE 3 ESTRELLAS","hofStatLevels":"NIVELES COMPLETADOS","hofStatMols":"MOLÉCULAS","hofStatAchv":"LOGROS","hofSpeedTitle":"⚡ RÉCORDS DE VELOCIDAD","hofNotYet":"Todavía no","newRecord":"NUEVO RÉCORD","hofWorldTitle":"🏆 CLASIFICACIÓN DE CARRERA","worldLoading":"Cargando clasificación…","worldOffline":"No se pudo cargar la clasificación ahora. Inténtalo de nuevo.","worldEmpty":"Aún no hay clasificaciones verificadas; ¡sé el primero!","worldYou":"TÚ","securePreparing":"🔒 Preparando puntuación verificada…","secureUnranked":"La verificación segura no está disponible. Esta partida se guardará localmente, pero no entrará en la clasificación.","secureVerified":"✅ ¡Puntuación verificada por el servidor!","spotWeek":"⭐ JUGADOR DE LA SEMANA","spotMonth":"🏆 JUGADOR DEL MES","spotNone":"Aún no hay récord; ¡sé el primero!","hofMyRecordsTab":"🏅 MIS RÉCORDS","hofRankingsTab":"🌍 CLASIFICACIONES","tabWorld":"CARRERA","tabWeek":"ESTA SEMANA","tabMonth":"ESTE MES","tabChamps":"CAMPEONES","rankingSoonTitle":"PRÓXIMAMENTE","rankingSoonText":"El archivo de campeones de temporada se abrirá en una futura actualización.","champEmpty":"Aún no hay campeones archivados; vuelve cuando termine esta semana/mes.","hofChampTitle":"🏆 TUS RÉCORDS","hofStatScore":"PUNTOS DE INVESTIGACIÓN","hofStatMaxCoins":"MÁXIMO DE MONEDAS","hofStatBestTime":"SOLUCIÓN MÁS RÁPIDA","diplomasHead":"🎓 DIPLOMAS","diplomaEarned":"¡Diploma conseguido!","diplomaLocked":"Alcanza este rango para conseguirlo","diplomaCertHead":"Certificado de logro","diplomaCertSub":"ha cumplido satisfactoriamente todos los requisitos del rango de","todaysExp":"🔬 EXPERIMENTO DE HOY","achvShort":"PREMIOS","achvLocked":"¡Sigue jugando para desbloquearlo!","achvMicroName":"Microscopio","achvMicroDesc":"Consigue 3 estrellas en 10 niveles","achvTeslaName":"Bobina de Tesla","achvTeslaDesc":"Logra una racha perfecta de 7 niveles","achvCrystalName":"Cristal","achvCrystalDesc":"Descubre 15 moléculas","achvDnaName":"Hélice de ADN","achvDnaDesc":"Completa el nivel bonus Nobel","achvProfName":"Medalla","achvProfDesc":"Alcanza el rango Profesor","achvDailyName":"Calendario","achvDailyDesc":"Completa un Desafío Diario","achvCompassName":"Brújula","achvCompassDesc":"Usa pistas 20 veces en total","achvGogglesName":"Gafas de laboratorio","achvGogglesDesc":"Descubre todas las moléculas","achvStarName":"Estrella fugaz","achvStarDesc":"Consigue 3 estrellas en 25 niveles","achvMechName":"Maestro de mecánicas","achvMechDesc":"Consigue 3 estrellas en todos los niveles con átomos congelados, de fuego y pegajosos","achvPetriName":"Placa de Petri","achvPetriDesc":"Descubre 30 moléculas diferentes","achvRocketName":"Despegue","achvRocketDesc":"Alcanza el nivel 50","achvFirstLessonName":"Primer experimento","achvFirstLessonDesc":"Completa el tutorial básico de movimiento","achvToolStudentName":"Aprendiz de ayudas","achvToolStudentDesc":"Aprende 3 lecciones de ayudas para el jugador","achvMechExplorerName":"Explorador de mecánicas","achvMechExplorerDesc":"Aprende 5 lecciones de átomos especiales o mecánicas","achvLabStudentName":"Estudiante de laboratorio","achvLabStudentDesc":"Aprende 3 lecciones de equipo de laboratorio","achvTrainingMasterName":"Maestro de Moleculopedia","achvTrainingMasterDesc":"Completa todos los tutoriales y lecciones de laboratorio","frozenIntro":"❄️ Cuidado: ¡ha aparecido un átomo congelado! No se moverá. Desliza los OTROS átomos a su alrededor para completar la molécula.","fireIntro":"🔥 ¿Ves ese átomo brillante? ¡Está al rojo vivo! Deslízalo junto al congelado para derretir el hielo.","zombieIntro":"🧟‍♂️ ¡Oh, no! Un átomo infectado. Todo lo que toca también se convierte en zombi, hasta 2 veces. ¡El fuego puede curarlo!","mechanicBriefingHeading":"¡Nueva mecánica!","mechanicBriefingSub":"Un aviso rápido antes de empezar:","mechanicBriefingGo":"¡Entendido, vamos! ▶","zombieMsg":"🧟‍♂️ ¡Infectado! Ese átomo ahora también es zombi...","cureMsg":"🔥✨ ¡Curado! El átomo zombi ha vuelto a la normalidad.","meltMsg":"🔥💧 ¡Chsss! El hielo se derritió; ese átomo ya puede moverse.","undiscoveredFact":"¡Sigue jugando para descubrir esta molécula!","allComplete":"🏆 ¡TODOS LOS NIVELES COMPLETADOS! 🏆","bestClaimed":"Mejor marca ya conseguida","dailyAlready":"La recompensa de monedas de hoy ya está reclamada; repite para mejorar tus RP.","dailySolved":"¡Resuelto! Repite para mejorar tus RP de hoy o vuelve mañana.","dailyPractice":"Práctica — sin bonus","dailyOffline":"Sin conexión: esta partida fue solo de práctica. Reconéctate para reclamar la recompensa de hoy.","dailyPracticeAgain":"🔄 PRACTICAR DE NUEVO","newGameTitle":"NUEVA PARTIDA","playFrom1":"▶︎ JUGAR DESDE EL NIVEL 1","wipe":"🗑️ BORRAR Y EMPEZAR","resetProgress":"REINICIAR PROGRESO","deleteCloudOnly":"☁ Eliminar solo datos de la nube","deleteCloudBtn":"ELIMINAR DATOS DE LA NUBE","privacyLink":"Política de privacidad","termsLink":"Términos de uso","nameRulesLink":"Reglas de nombres","deleteCloudTitle":"¿Eliminar datos de la nube?","deleteCloudWarn":"Esto elimina permanentemente la copia de seguridad en la nube de este perfil. Tu progreso local en este dispositivo no se verá afectado. No se puede deshacer.","yesDeleteCloud":"Sí, eliminar mis datos de la nube","deleting":"Eliminando…","deleteCloudDone":"Datos de la nube eliminados.","deleteCloudFailed":"No se pudieron eliminar los datos de la nube. Comprueba tu conexión e inténtalo de nuevo.","aboutTitle":"ℹ️ ACERCA DE","aboutBody":"© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Soporte: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Contacto: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Página web oficial: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Web directa: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 Asistente de laboratorio","rank1":"🔬 Asistente científico","rank2":"⚗️ Científico","rank3":"🥼 Científico sénior","rank4":"🎓 Doctor","rank5":"📚 Profesor","rank6":"🌟 Profesor maestro","rank7":"🚀 Camino al Nobel","rankUpTitle":"¡ASCENSO!","rankUpContinue":"CONTINUAR ▶︎","externalMusicLabel":"🎧 Modo de música externa","externalMusicNote":"Mantiene Spotify / YouTube Music reproduciéndose. El audio del juego se silencia.","musicListBtn":"🎵 BANDA SONORA","musicListTitle":"🎵 BANDA SONORA","wipeWarn":"¡Se borrarán todas las estrellas, monedas y moléculas!"});
+Object.assign(I18N.es,{"tipL":"¡Esta molécula se dobla como una L! Desliza primero el átomo central (el de la curva) a una esquina; necesita dos paredes para quedar fijado. 📐","tipMid":"Construye primero el par central (la columna vertebral) y luego añade los brazos.","tipCenter":"Coloca primero el átomo central en un espacio abierto y después añade los brazos.","tip2":"Usa las paredes como frenos: los átomos solo se detienen al chocar con algo. 🧱","tip3":"Coloca primero el átomo del medio y luego acerca los extremos.","tipChain":"Construye la cadena de dentro hacia fuera; deja los átomos de los extremos para el final.","almostOneBond":"¡Solo falta un enlace! ¡Casi está! 🔥","sleeping":"Zzz... ¡despiértame con un movimiento! 😴","dailyIntro":"La molécula de hoy... ¡veamos qué puedes hacer! 🔬","nobelIntro":"¡Mi reto personal! 🧠 Nadie ha conseguido cerrar este anillo... ¿podrás tú?","firstSlide":"¡Bien! Los átomos se deslizan hasta chocar con algo. 🧊","hint15":"15 pistas hasta ahora... no me importa, ¡para eso estoy aquí! 😉","hint50":"¿¡50 pistas!? Puede que ya dependamos un poco de mí... me halaga. 😏","hintRestartFirst":"Pulsa primero 🔄 REINICIAR y te mostraré el movimiento inicial. 😉","paidHintTitle":"💡 ¿NECESITAS MÁS AYUDA?","paidHint50":"⚡ UN MOVIMIENTO MÁS — 50 🪙","paidHint200":"🏆 RESOLVER EL RESTO — 200 🪙","hintNoSolve":"Hmm, prueba 🔄 REINICIAR; desde aquí no encuentro una ruta. 😅","hintTryUndo":"Hmm, no reconozco exactamente esta posición. Pulsa ↩ DESHACER unas cuantas veces para volver a un punto que conozca y pregúntame de nuevo; esta vez no gastarás monedas. 🔄","paidHintPlaying":"Mira atentamente... ¡genio en acción! ✨","streak3":"¡Tres soluciones perfectas seguidas! ¿Seguro que el genio no eres TÚ? 🤩","streak7":"¿¡Siete perfectas seguidas!? Tendré que hacerlas más difíciles... 😳","tutTurn":"¡Ahora te toca! Desliza un átomo o tócalo y usa el D-Pad. 🔬","tutSlideMsg":"¡Genial! Ahora empuja con el D-Pad ▶ o deslizando.","tutBubble":"👋 <b>TOCA</b> un átomo y luego <b>DESLIZA</b> para empujarlo. Junta dos átomos para enlazarlos.","hofCertTitle":"CERTIFICADO DE EXCELENCIA","hofNamePh":"Escribe tu nombre","switchPlayerTip":"Cambiar jugador","deleteProfileTitle":"¿Eliminar jugador?","deleteProfileTip":"Eliminar jugador","deleteProfileWorking":"Eliminando…","deleteProfileDone":"Jugador eliminado permanentemente.","deleteProfileFailed":"No se pudo eliminar este jugador de la nube. Comprueba tu conexión e inténtalo de nuevo.","profileLimit":"Puedes crear hasta 5 jugadores.","hofStat3Stars":"NIVELES DE 3 ESTRELLAS","hofStatLevels":"NIVELES COMPLETADOS","hofStatMols":"MOLÉCULAS","hofStatAchv":"LOGROS","hofSpeedTitle":"⚡ RÉCORDS DE VELOCIDAD","hofNotYet":"Todavía no","newRecord":"NUEVO RÉCORD","hofWorldTitle":"🏆 CLASIFICACIÓN DE CARRERA","worldLoading":"Cargando clasificación…","worldOffline":"No se pudo cargar la clasificación ahora. Inténtalo de nuevo.","worldEmpty":"Aún no hay clasificaciones verificadas; ¡sé el primero!","worldYou":"TÚ","securePreparing":"🔒 Preparando puntuación verificada…","secureUnranked":"La verificación segura no está disponible. Esta partida se guardará localmente, pero no entrará en la clasificación.","secureVerified":"✅ ¡Puntuación verificada por el servidor!","spotWeek":"⭐ JUGADOR DE LA SEMANA","spotMonth":"🏆 JUGADOR DEL MES","spotNone":"Aún no hay récord; ¡sé el primero!","hofMyRecordsTab":"🏅 MIS RÉCORDS","hofRankingsTab":"🌍 CLASIFICACIONES","tabWorld":"CARRERA","tabWeek":"ESTA SEMANA","tabMonth":"ESTE MES","tabChamps":"CAMPEONES","rankingSoonTitle":"PRÓXIMAMENTE","rankingSoonText":"El archivo de campeones de temporada se abrirá en una futura actualización.","champEmpty":"Aún no hay campeones archivados; vuelve cuando termine esta semana/mes.","hofChampTitle":"🏆 TUS RÉCORDS","hofStatScore":"PUNTOS DE INVESTIGACIÓN","hofStatMaxCoins":"MÁXIMO DE MONEDAS","hofStatBestTime":"SOLUCIÓN MÁS RÁPIDA","diplomasHead":"🎓 DIPLOMAS","diplomaEarned":"¡Diploma conseguido!","diplomaLocked":"Alcanza este rango para conseguirlo","diplomaCertHead":"Certificado de logro","diplomaCertSub":"ha cumplido satisfactoriamente todos los requisitos del rango de","todaysExp":"🔬 EXPERIMENTO DE HOY","achvShort":"PREMIOS","achvLocked":"¡Sigue jugando para desbloquearlo!","achvMicroName":"Microscopio","achvMicroDesc":"Consigue 3 estrellas en 10 niveles","achvTeslaName":"Bobina de Tesla","achvTeslaDesc":"Logra una racha perfecta de 7 niveles","achvCrystalName":"Cristal","achvCrystalDesc":"Descubre 15 moléculas","achvDnaName":"Hélice de ADN","achvDnaDesc":"Completa el nivel bonus Nobel","achvProfName":"Medalla","achvProfDesc":"Alcanza el rango Profesor","achvDailyName":"Calendario","achvDailyDesc":"Completa un Desafío Diario","achvCompassName":"Brújula","achvCompassDesc":"Usa pistas 20 veces en total","achvGogglesName":"Gafas de laboratorio","achvGogglesDesc":"Descubre todas las moléculas","achvStarName":"Estrella fugaz","achvStarDesc":"Consigue 3 estrellas en 25 niveles","achvMechName":"Maestro de mecánicas","achvMechDesc":"Consigue 3 estrellas en todos los niveles con átomos congelados, de fuego y pegajosos","achvPetriName":"Placa de Petri","achvPetriDesc":"Descubre 30 moléculas diferentes","achvRocketName":"Despegue","achvRocketDesc":"Alcanza el nivel 50","achvFirstLessonName":"Primer experimento","achvFirstLessonDesc":"Completa el tutorial básico de movimiento","achvToolStudentName":"Aprendiz de ayudas","achvToolStudentDesc":"Aprende 3 lecciones de ayudas para el jugador","achvMechExplorerName":"Explorador de mecánicas","achvMechExplorerDesc":"Aprende 5 lecciones de átomos especiales o mecánicas","achvLabStudentName":"Estudiante de laboratorio","achvLabStudentDesc":"Aprende 3 lecciones de equipo de laboratorio","achvTrainingMasterName":"Maestro de Moleculopedia","achvTrainingMasterDesc":"Completa todos los tutoriales y lecciones de laboratorio","frozenIntro":"❄️ Cuidado: ¡ha aparecido un átomo congelado! No se moverá. Desliza los OTROS átomos a su alrededor para completar la molécula.","fireIntro":"🔥 ¿Ves ese átomo brillante? ¡Está al rojo vivo! Deslízalo junto al congelado para derretir el hielo.","zombieIntro":"🧟‍♂️ ¡Oh, no! Un átomo infectado. Todo lo que toca también se convierte en zombi, hasta 2 veces. ¡El fuego puede curarlo!","mechanicBriefingHeading":"¡Nueva mecánica!","mechanicBriefingSub":"Un aviso rápido antes de empezar:","mechanicBriefingGo":"¡Entendido, vamos! ▶","zombieMsg":"🧟‍♂️ ¡Infectado! Ese átomo ahora también es zombi...","cureMsg":"🔥✨ ¡Curado! El átomo zombi ha vuelto a la normalidad.","meltMsg":"🔥💧 ¡Chsss! El hielo se derritió; ese átomo ya puede moverse.","undiscoveredFact":"¡Sigue jugando para descubrir esta molécula!","allComplete":"🏆 ¡TODOS LOS NIVELES COMPLETADOS! 🏆","bestClaimed":"Mejor marca ya conseguida","dailyAlready":"La recompensa de monedas de hoy ya está reclamada; repite para mejorar tus RP.","dailySolved":"¡Resuelto! Repite para mejorar tus RP de hoy o vuelve mañana.","dailyPractice":"Práctica — sin bonus","dailyOffline":"Sin conexión: esta partida fue solo de práctica. Reconéctate para reclamar la recompensa de hoy.","dailyPracticeAgain":"🔄 PRACTICAR DE NUEVO","newGameTitle":"NUEVA PARTIDA","playFrom1":"▶︎ JUGAR DESDE EL NIVEL 1","wipe":"🗑️ BORRAR Y EMPEZAR","resetProgress":"REINICIAR PROGRESO","deleteCloudOnly":"☁ Eliminar solo datos de la nube","deleteCloudBtn":"ELIMINAR DATOS DE LA NUBE","privacyLink":"Política de privacidad","termsLink":"Términos de uso","nameRulesLink":"Reglas de nombres","deleteCloudTitle":"¿Eliminar datos de la nube?","deleteCloudWarn":"Esto elimina permanentemente la copia de seguridad en la nube de este perfil. Tu progreso local en este dispositivo no se verá afectado. No se puede deshacer.","yesDeleteCloud":"Sí, eliminar mis datos de la nube","deleting":"Eliminando…","deleteCloudDone":"Datos de la nube eliminados.","deleteCloudFailed":"No se pudieron eliminar los datos de la nube. Comprueba tu conexión e inténtalo de nuevo.","aboutTitle":"ℹ️ ACERCA DE","aboutBody":"© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Soporte: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Contacto: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Página web oficial: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Web directa: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 Asistente de laboratorio","rank1":"🔬 Asistente científico","rank2":"⚗️ Científico","rank3":"🥼 Científico sénior","rank4":"🎓 Doctor","rank5":"📚 Profesor","rank6":"🌟 Profesor maestro","rank7":"🚀 Camino al Nobel","rankUpTitle":"¡ASCENSO!","rankUpContinue":"CONTINUAR ▶︎","externalMusicLabel":"🎧 Modo de música externa","externalMusicNote":"Mantiene Spotify / YouTube Music reproduciéndose. El audio del juego se silencia.","musicListBtn":"🎵 BANDA SONORA","musicListTitle":"🎵 BANDA SONORA","wipeWarn":"¡Se borrarán todas las estrellas, monedas y moléculas!"});
 Object.assign(I18N.es,{targetLine:(g,n,f)=>g+'Objetivo: <b>'+n+'</b> ('+f+') '+rnd(['🧪','⚛️','🔬','✨']),hintDir:(e,dir,ar)=>'✅ Movimiento garantizado: empuja el átomo <b>'+e+'</b> (círculo brillante) <b>'+dir+'</b> '+ar+' — ¡te acerca un paso!',paidHintMsg:c=>'Tienes '+c+' 🪙. ¡Gasta algunas para salir del atasco!',musicStatus:(st,err)=>'Música: '+st+(err?(' · pista con error: '+err):''),deleteProfileMsg:n=>'“'+n+'” se eliminará permanentemente de este dispositivo y de la nube. Esta acción no se puede deshacer.',periodWeek:w=>'Semana '+w,periodMonth:m=>m,champWeekly:w=>'Campeón semanal — '+w,champMonthly:m=>'Campeón mensual — '+m,achvUnlocked:n=>'Nuevo logro: '+n+'! ¡Mira Mis Moléculas! 🎉',moves:(m,p)=>'MOVIMIENTOS '+m+' · PAR '+p,level:i=>'NIVEL '+i,levelDone:i=>'¡NIVEL '+i+' COMPLETADO!',newGameMsg:(cur,coins)=>'Tienes progreso guardado ('+cur+' niveles desbloqueados, '+coins+' <span class="coinIcon"></span>).',rankUpMsg:r=>'¡Has ascendido a '+r+'!'});
-Object.assign(I18N.pt,{"tipL":"Esta molécula dobra como um L! Deslize primeiro o átomo central (da curva) para um canto — ele precisa de duas paredes para ficar travado. 📐","tipMid":"Monte primeiro o par central (a espinha dorsal) e depois adicione os braços!","tipCenter":"Posicione primeiro o átomo central em um espaço aberto e depois adicione os braços!","tip2":"Use as paredes como freios — os átomos só param quando atingem algo! 🧱","tip3":"Coloque primeiro o átomo do meio e depois traga as pontas!","tipChain":"Monte a cadeia de dentro para fora; deixe os átomos das pontas por último!","almostOneBond":"Só falta uma ligação! Quase lá! 🔥","sleeping":"Zzz... acorde-me com uma jogada! 😴","dailyIntro":"A molécula de hoje — vamos ver do que você é capaz! 🔬","nobelIntro":"Meu desafio pessoal! 🧠 Ninguém conseguiu fechar este anel — será que você consegue?","firstSlide":"Boa! Os átomos deslizam até baterem em alguma coisa! 🧊","hint15":"15 dicas até agora... sem problema, é para isso que estou aqui! 😉","hint50":"50 dicas?! Talvez já estejamos um pouco dependentes de mim... fiquei lisonjeado! 😏","hintRestartFirst":"Toque primeiro em 🔄 REINICIAR e eu mostro a jogada inicial! 😉","paidHintTitle":"💡 PRECISA DE MAIS AJUDA?","paidHint50":"⚡ MAIS UMA JOGADA — 50 🪙","paidHint200":"🏆 RESOLVER O RESTANTE — 200 🪙","hintNoSolve":"Hmm, tente 🔄 REINICIAR — não consigo encontrar um caminho daqui! 😅","hintTryUndo":"Hmm, não reconheço exatamente esta posição. Toque algumas vezes em ↩ DESFAZER para voltar a um ponto que eu conheça e pergunte de novo — desta vez nenhuma moeda será gasta! 🔄","paidHintPlaying":"Observe com atenção — gênio em ação! ✨","streak3":"Três soluções perfeitas seguidas! Tem certeza de que o gênio não é VOCÊ? 🤩","streak7":"Sete perfeitas seguidas?! Talvez eu precise deixar isso mais difícil... 😳","tutTurn":"Agora é sua vez! Deslize um átomo ou toque nele e use o direcional. 🔬","tutSlideMsg":"Ótimo! Agora empurre com o direcional ▶ ou deslizando!","tutBubble":"👋 <b>TOQUE</b> em um átomo e depois <b>DESLIZE</b> para empurrá-lo! Junte dois átomos para formar uma ligação.","hofCertTitle":"CERTIFICADO DE EXCELÊNCIA","hofNamePh":"Digite seu nome","switchPlayerTip":"Trocar jogador","deleteProfileTitle":"Excluir jogador?","deleteProfileTip":"Excluir jogador","deleteProfileWorking":"Excluindo…","deleteProfileDone":"Jogador excluído permanentemente.","deleteProfileFailed":"Não foi possível excluir este jogador da nuvem. Verifique sua conexão e tente novamente.","profileLimit":"Você pode criar até 5 jogadores.","hofStat3Stars":"NÍVEIS DE 3 ESTRELAS","hofStatLevels":"NÍVEIS CONCLUÍDOS","hofStatMols":"MOLÉCULAS","hofStatAchv":"CONQUISTAS","hofSpeedTitle":"⚡ RECORDES DE VELOCIDADE","hofNotYet":"Ainda não","newRecord":"NOVO RECORDE","hofWorldTitle":"🏆 RANKING DE CARREIRA","worldLoading":"Carregando ranking…","worldOffline":"Não foi possível carregar o ranking agora. Tente novamente.","worldEmpty":"Ainda não há rankings verificados — seja o primeiro!","worldYou":"VOCÊ","securePreparing":"🔒 Preparando pontuação verificada…","secureUnranked":"A verificação segura não está disponível. Esta partida será salva localmente, mas não entrará no ranking.","secureVerified":"✅ Pontuação verificada pelo servidor!","spotWeek":"⭐ JOGADOR DA SEMANA","spotMonth":"🏆 JOGADOR DO MÊS","spotNone":"Ainda não há recorde — seja o primeiro!","hofMyRecordsTab":"🏅 MEUS RECORDES","hofRankingsTab":"🌍 CLASSIFICAÇÕES","tabWorld":"CARREIRA","tabWeek":"ESTA SEMANA","tabMonth":"ESTE MÊS","tabChamps":"CAMPEÕES","rankingSoonTitle":"EM BREVE","rankingSoonText":"O arquivo de campeões sazonais será aberto em uma atualização futura.","champEmpty":"Ainda não há campeões arquivados — volte após o encerramento desta semana/mês!","hofChampTitle":"🏆 SEUS RECORDES","hofStatScore":"PONTOS DE PESQUISA","hofStatMaxCoins":"MAIOR SALDO DE MOEDAS","hofStatBestTime":"SOLUÇÃO MAIS RÁPIDA","diplomasHead":"🎓 DIPLOMAS","diplomaEarned":"Diploma conquistado!","diplomaLocked":"Alcance este nível para conquistar","diplomaCertHead":"Certificado de Conquista","diplomaCertSub":"concluiu com sucesso todos os requisitos para o nível de","todaysExp":"🔬 EXPERIMENTO DE HOJE","achvShort":"PRÊMIOS","achvLocked":"Continue jogando para desbloquear!","achvMicroName":"Microscópio","achvMicroDesc":"Ganhe 3 estrelas em 10 níveis","achvTeslaName":"Bobina de Tesla","achvTeslaDesc":"Alcance uma sequência perfeita de 7 níveis","achvCrystalName":"Cristal","achvCrystalDesc":"Descubra 15 moléculas","achvDnaName":"Hélice de DNA","achvDnaDesc":"Conclua o nível bônus Nobel","achvProfName":"Medalha","achvProfDesc":"Alcance o nível Professor","achvDailyName":"Calendário","achvDailyDesc":"Conclua um Desafio Diário","achvCompassName":"Bússola","achvCompassDesc":"Use dicas 20 vezes no total","achvGogglesName":"Óculos de laboratório","achvGogglesDesc":"Descubra todas as moléculas","achvStarName":"Estrela cadente","achvStarDesc":"Ganhe 3 estrelas em 25 níveis","achvMechName":"Mestre das mecânicas","achvMechDesc":"Ganhe 3 estrelas em todos os níveis com átomos congelados, de fogo e pegajosos","achvPetriName":"Placa de Petri","achvPetriDesc":"Descubra 30 moléculas diferentes","achvRocketName":"Decolagem","achvRocketDesc":"Alcance o nível 50","achvFirstLessonName":"Primeiro experimento","achvFirstLessonDesc":"Conclua o tutorial básico de movimento","achvToolStudentName":"Aprendiz de suporte","achvToolStudentDesc":"Aprenda 3 lições de suporte ao jogador","achvMechExplorerName":"Explorador de mecânicas","achvMechExplorerDesc":"Aprenda 5 lições de átomos especiais ou mecânicas","achvLabStudentName":"Estudante de laboratório","achvLabStudentDesc":"Aprenda 3 lições de equipamentos de laboratório","achvTrainingMasterName":"Mestre da Moleculopedia","achvTrainingMasterDesc":"Conclua todos os tutoriais e lições de laboratório","frozenIntro":"❄️ Cuidado — apareceu um átomo congelado! Ele não se move. Deslize os OUTROS átomos ao redor dele para completar a molécula!","fireIntro":"🔥 Viu aquele átomo brilhante? Está incandescente! Deslize-o para perto do congelado para derreter o gelo!","zombieIntro":"🧟‍♂️ Ops — um átomo infectado! Tudo que ele toca também vira zumbi, até 2 vezes. O fogo pode curá-lo!","mechanicBriefingHeading":"Nova mecânica à frente!","mechanicBriefingSub":"Um aviso rápido antes de começar:","mechanicBriefingGo":"Entendi, vamos lá! ▶","zombieMsg":"🧟‍♂️ Infectado! Esse átomo agora também é zumbi...","cureMsg":"🔥✨ Curado! O átomo zumbi voltou ao normal!","meltMsg":"🔥💧 Chiii! O gelo derreteu — esse átomo já pode se mover!","undiscoveredFact":"Continue jogando para descobrir esta molécula!","allComplete":"🏆 TODOS OS NÍVEIS CONCLUÍDOS! 🏆","bestClaimed":"Melhor marca já conquistada","dailyAlready":"A recompensa de moedas de hoje já foi resgatada — jogue novamente para melhorar seus RP!","dailySolved":"Resolvido! Jogue novamente para melhorar seus RP de hoje ou volte amanhã.","dailyPractice":"Treino — sem bônus","dailyOffline":"Offline — esta partida foi apenas treino. Reconecte-se para resgatar a recompensa de hoje.","dailyPracticeAgain":"🔄 TREINAR DE NOVO","newGameTitle":"NOVO JOGO","playFrom1":"▶︎ JOGAR DESDE O NÍVEL 1","wipe":"🗑️ APAGAR E COMEÇAR","resetProgress":"REINICIAR PROGRESSO","deleteCloudOnly":"☁ Excluir apenas dados da nuvem","deleteCloudBtn":"EXCLUIR DADOS DA NUVEM","privacyLink":"Política de Privacidade","termsLink":"Termos de Uso","nameRulesLink":"Regras de Nome","deleteCloudTitle":"Excluir dados da nuvem?","deleteCloudWarn":"Isso remove permanentemente o backup na nuvem deste perfil. Seu progresso local neste dispositivo não será afetado. Esta ação não pode ser desfeita.","yesDeleteCloud":"Sim, excluir meus dados da nuvem","deleting":"Excluindo…","deleteCloudDone":"Dados da nuvem excluídos.","deleteCloudFailed":"Não foi possível excluir os dados da nuvem — verifique sua conexão e tente novamente.","aboutTitle":"ℹ️ SOBRE","aboutBody":"© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Suporte: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Contato: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Página oficial: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Web direta: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 Assistente de Laboratório","rank1":"🔬 Assistente Científico","rank2":"⚗️ Cientista","rank3":"🥼 Cientista Sênior","rank4":"🎓 Doutor","rank5":"📚 Professor","rank6":"🌟 Professor Mestre","rank7":"🚀 Rumo ao Nobel","rankUpTitle":"PROMOVIDO!","rankUpContinue":"CONTINUAR ▶︎","externalMusicLabel":"🎧 Modo de Música Externa","externalMusicNote":"Mantém Spotify / YouTube Music tocando. O áudio do jogo fica silenciado.","musicListBtn":"🎵 TRILHA SONORA","musicListTitle":"🎵 TRILHA SONORA","wipeWarn":"Todas as estrelas, moedas e moléculas serão apagadas!"});
+Object.assign(I18N.pt,{"tipL":"Esta molécula dobra como um L! Deslize primeiro o átomo central (da curva) para um canto — ele precisa de duas paredes para ficar travado. 📐","tipMid":"Monte primeiro o par central (a espinha dorsal) e depois adicione os braços!","tipCenter":"Posicione primeiro o átomo central em um espaço aberto e depois adicione os braços!","tip2":"Use as paredes como freios — os átomos só param quando atingem algo! 🧱","tip3":"Coloque primeiro o átomo do meio e depois traga as pontas!","tipChain":"Monte a cadeia de dentro para fora; deixe os átomos das pontas por último!","almostOneBond":"Só falta uma ligação! Quase lá! 🔥","sleeping":"Zzz... acorde-me com uma jogada! 😴","dailyIntro":"A molécula de hoje — vamos ver do que você é capaz! 🔬","nobelIntro":"Meu desafio pessoal! 🧠 Ninguém conseguiu fechar este anel — será que você consegue?","firstSlide":"Boa! Os átomos deslizam até baterem em alguma coisa! 🧊","hint15":"15 dicas até agora... sem problema, é para isso que estou aqui! 😉","hint50":"50 dicas?! Talvez já estejamos um pouco dependentes de mim... fiquei lisonjeado! 😏","hintRestartFirst":"Toque primeiro em 🔄 REINICIAR e eu mostro a jogada inicial! 😉","paidHintTitle":"💡 PRECISA DE MAIS AJUDA?","paidHint50":"⚡ MAIS UMA JOGADA — 50 🪙","paidHint200":"🏆 RESOLVER O RESTANTE — 200 🪙","hintNoSolve":"Hmm, tente 🔄 REINICIAR — não consigo encontrar um caminho daqui! 😅","hintTryUndo":"Hmm, não reconheço exatamente esta posição. Toque algumas vezes em ↩ DESFAZER para voltar a um ponto que eu conheça e pergunte de novo — desta vez nenhuma moeda será gasta! 🔄","paidHintPlaying":"Observe com atenção — gênio em ação! ✨","streak3":"Três soluções perfeitas seguidas! Tem certeza de que o gênio não é VOCÊ? 🤩","streak7":"Sete perfeitas seguidas?! Talvez eu precise deixar isso mais difícil... 😳","tutTurn":"Agora é sua vez! Deslize um átomo ou toque nele e use o direcional. 🔬","tutSlideMsg":"Ótimo! Agora empurre com o direcional ▶ ou deslizando!","tutBubble":"👋 <b>TOQUE</b> em um átomo e depois <b>DESLIZE</b> para empurrá-lo! Junte dois átomos para formar uma ligação.","hofCertTitle":"CERTIFICADO DE EXCELÊNCIA","hofNamePh":"Digite seu nome","switchPlayerTip":"Trocar jogador","deleteProfileTitle":"Excluir jogador?","deleteProfileTip":"Excluir jogador","deleteProfileWorking":"Excluindo…","deleteProfileDone":"Jogador excluído permanentemente.","deleteProfileFailed":"Não foi possível excluir este jogador da nuvem. Verifique sua conexão e tente novamente.","profileLimit":"Você pode criar até 5 jogadores.","hofStat3Stars":"NÍVEIS DE 3 ESTRELAS","hofStatLevels":"NÍVEIS CONCLUÍDOS","hofStatMols":"MOLÉCULAS","hofStatAchv":"CONQUISTAS","hofSpeedTitle":"⚡ RECORDES DE VELOCIDADE","hofNotYet":"Ainda não","newRecord":"NOVO RECORDE","hofWorldTitle":"🏆 RANKING DE CARREIRA","worldLoading":"Carregando ranking…","worldOffline":"Não foi possível carregar o ranking agora. Tente novamente.","worldEmpty":"Ainda não há rankings verificados — seja o primeiro!","worldYou":"VOCÊ","securePreparing":"🔒 Preparando pontuação verificada…","secureUnranked":"A verificação segura não está disponível. Esta partida será salva localmente, mas não entrará no ranking.","secureVerified":"✅ Pontuação verificada pelo servidor!","spotWeek":"⭐ JOGADOR DA SEMANA","spotMonth":"🏆 JOGADOR DO MÊS","spotNone":"Ainda não há recorde — seja o primeiro!","hofMyRecordsTab":"🏅 MEUS RECORDES","hofRankingsTab":"🌍 CLASSIFICAÇÕES","tabWorld":"CARREIRA","tabWeek":"ESTA SEMANA","tabMonth":"ESTE MÊS","tabChamps":"CAMPEÕES","rankingSoonTitle":"EM BREVE","rankingSoonText":"O arquivo de campeões sazonais será aberto em uma atualização futura.","champEmpty":"Ainda não há campeões arquivados — volte após o encerramento desta semana/mês!","hofChampTitle":"🏆 SEUS RECORDES","hofStatScore":"PONTOS DE PESQUISA","hofStatMaxCoins":"MAIOR SALDO DE MOEDAS","hofStatBestTime":"SOLUÇÃO MAIS RÁPIDA","diplomasHead":"🎓 DIPLOMAS","diplomaEarned":"Diploma conquistado!","diplomaLocked":"Alcance este nível para conquistar","diplomaCertHead":"Certificado de Conquista","diplomaCertSub":"concluiu com sucesso todos os requisitos para o nível de","todaysExp":"🔬 EXPERIMENTO DE HOJE","achvShort":"PRÊMIOS","achvLocked":"Continue jogando para desbloquear!","achvMicroName":"Microscópio","achvMicroDesc":"Ganhe 3 estrelas em 10 níveis","achvTeslaName":"Bobina de Tesla","achvTeslaDesc":"Alcance uma sequência perfeita de 7 níveis","achvCrystalName":"Cristal","achvCrystalDesc":"Descubra 15 moléculas","achvDnaName":"Hélice de DNA","achvDnaDesc":"Conclua o nível bônus Nobel","achvProfName":"Medalha","achvProfDesc":"Alcance o nível Professor","achvDailyName":"Calendário","achvDailyDesc":"Conclua um Desafio Diário","achvCompassName":"Bússola","achvCompassDesc":"Use dicas 20 vezes no total","achvGogglesName":"Óculos de laboratório","achvGogglesDesc":"Descubra todas as moléculas","achvStarName":"Estrela cadente","achvStarDesc":"Ganhe 3 estrelas em 25 níveis","achvMechName":"Mestre das mecânicas","achvMechDesc":"Ganhe 3 estrelas em todos os níveis com átomos congelados, de fogo e pegajosos","achvPetriName":"Placa de Petri","achvPetriDesc":"Descubra 30 moléculas diferentes","achvRocketName":"Decolagem","achvRocketDesc":"Alcance o nível 50","achvFirstLessonName":"Primeiro experimento","achvFirstLessonDesc":"Conclua o tutorial básico de movimento","achvToolStudentName":"Aprendiz de suporte","achvToolStudentDesc":"Aprenda 3 lições de suporte ao jogador","achvMechExplorerName":"Explorador de mecânicas","achvMechExplorerDesc":"Aprenda 5 lições de átomos especiais ou mecânicas","achvLabStudentName":"Estudante de laboratório","achvLabStudentDesc":"Aprenda 3 lições de equipamentos de laboratório","achvTrainingMasterName":"Mestre da Moleculopedia","achvTrainingMasterDesc":"Conclua todos os tutoriais e lições de laboratório","frozenIntro":"❄️ Cuidado — apareceu um átomo congelado! Ele não se move. Deslize os OUTROS átomos ao redor dele para completar a molécula!","fireIntro":"🔥 Viu aquele átomo brilhante? Está incandescente! Deslize-o para perto do congelado para derreter o gelo!","zombieIntro":"🧟‍♂️ Ops — um átomo infectado! Tudo que ele toca também vira zumbi, até 2 vezes. O fogo pode curá-lo!","mechanicBriefingHeading":"Nova mecânica à frente!","mechanicBriefingSub":"Um aviso rápido antes de começar:","mechanicBriefingGo":"Entendi, vamos lá! ▶","zombieMsg":"🧟‍♂️ Infectado! Esse átomo agora também é zumbi...","cureMsg":"🔥✨ Curado! O átomo zumbi voltou ao normal!","meltMsg":"🔥💧 Chiii! O gelo derreteu — esse átomo já pode se mover!","undiscoveredFact":"Continue jogando para descobrir esta molécula!","allComplete":"🏆 TODOS OS NÍVEIS CONCLUÍDOS! 🏆","bestClaimed":"Melhor marca já conquistada","dailyAlready":"A recompensa de moedas de hoje já foi resgatada — jogue novamente para melhorar seus RP!","dailySolved":"Resolvido! Jogue novamente para melhorar seus RP de hoje ou volte amanhã.","dailyPractice":"Treino — sem bônus","dailyOffline":"Offline — esta partida foi apenas treino. Reconecte-se para resgatar a recompensa de hoje.","dailyPracticeAgain":"🔄 TREINAR DE NOVO","newGameTitle":"NOVO JOGO","playFrom1":"▶︎ JOGAR DESDE O NÍVEL 1","wipe":"🗑️ APAGAR E COMEÇAR","resetProgress":"REINICIAR PROGRESSO","deleteCloudOnly":"☁ Excluir apenas dados da nuvem","deleteCloudBtn":"EXCLUIR DADOS DA NUVEM","privacyLink":"Política de Privacidade","termsLink":"Termos de Uso","nameRulesLink":"Regras de Nome","deleteCloudTitle":"Excluir dados da nuvem?","deleteCloudWarn":"Isso remove permanentemente o backup na nuvem deste perfil. Seu progresso local neste dispositivo não será afetado. Esta ação não pode ser desfeita.","yesDeleteCloud":"Sim, excluir meus dados da nuvem","deleting":"Excluindo…","deleteCloudDone":"Dados da nuvem excluídos.","deleteCloudFailed":"Não foi possível excluir os dados da nuvem — verifique sua conexão e tente novamente.","aboutTitle":"ℹ️ SOBRE","aboutBody":"© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Suporte: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ Contato: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 Página oficial: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 Web direta: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 Assistente de Laboratório","rank1":"🔬 Assistente Científico","rank2":"⚗️ Cientista","rank3":"🥼 Cientista Sênior","rank4":"🎓 Doutor","rank5":"📚 Professor","rank6":"🌟 Professor Mestre","rank7":"🚀 Rumo ao Nobel","rankUpTitle":"PROMOVIDO!","rankUpContinue":"CONTINUAR ▶︎","externalMusicLabel":"🎧 Modo de Música Externa","externalMusicNote":"Mantém Spotify / YouTube Music tocando. O áudio do jogo fica silenciado.","musicListBtn":"🎵 TRILHA SONORA","musicListTitle":"🎵 TRILHA SONORA","wipeWarn":"Todas as estrelas, moedas e moléculas serão apagadas!"});
 Object.assign(I18N.pt,{targetLine:(g,n,f)=>g+'Objetivo: <b>'+n+'</b> ('+f+') '+rnd(['🧪','⚛️','🔬','✨']),hintDir:(e,dir,ar)=>'✅ Jogada garantida: empurre o átomo <b>'+e+'</b> (círculo brilhante) <b>'+dir+'</b> '+ar+' — isso aproxima você da solução!',paidHintMsg:c=>'Você tem '+c+' 🪙. Gaste algumas para sair do aperto!',musicStatus:(st,err)=>'Música: '+st+(err?(' · faixa com erro: '+err):''),deleteProfileMsg:n=>'“'+n+'” será excluído permanentemente deste dispositivo e da nuvem. Esta ação não pode ser desfeita.',periodWeek:w=>'Semana '+w,periodMonth:m=>m,champWeekly:w=>'Campeão semanal — '+w,champMonthly:m=>'Campeão mensal — '+m,achvUnlocked:n=>'Nova conquista: '+n+'! Veja em Minhas Moléculas! 🎉',moves:(m,p)=>'JOGADAS '+m+' · PAR '+p,level:i=>'NÍVEL '+i,levelDone:i=>'NÍVEL '+i+' CONCLUÍDO!',newGameMsg:(cur,coins)=>'Você tem progresso salvo ('+cur+' níveis liberados, '+coins+' <span class="coinIcon"></span>).',rankUpMsg:r=>'Você foi promovido para '+r+'!'});
-Object.assign(I18N.ja,{"tipL":"この分子はL字に曲がっています。まず中央の曲がり部分の原子を角へ滑らせてください。固定するには2つの壁が必要です。📐","tipMid":"まず中央のペア（骨格）を作り、そのあと両側の原子をつなげよう！","tipCenter":"まず中心原子を空いた場所に置き、そのあと周りの原子をつなげよう！","tip2":"壁をブレーキとして使おう。原子は何かに当たるまで止まりません！🧱","tip3":"まず中央の原子を置き、そのあと端の原子を運ぼう！","tipChain":"鎖は内側から外側へ作り、端の原子は最後まで残そう！","almostOneBond":"あと1本の結合！もう少し！🔥","sleeping":"Zzz... 1手動かして起こしてね！😴","dailyIntro":"今日の分子だ。実力を見せてくれ！🔬","nobelIntro":"私からの特別な挑戦だ！🧠 この環を閉じた者はまだいない。君ならできるかな？","firstSlide":"いいね！原子は何かに当たるまで滑り続けるんだ。🧊","hint15":"これで15回目のヒントだね。気にしないで、そのために私がいるんだから！😉","hint50":"50回もヒント！？ そろそろ私に頼りすぎかも... でも嬉しいよ！😏","hintRestartFirst":"まず🔄やり直すを押して。最初の一手を見せよう！😉","paidHintTitle":"💡 もっと助けが必要？","paidHint50":"⚡ もう1手 — 50 🪙","paidHint200":"🏆 残りを解く — 200 🪙","hintNoSolve":"うーん、🔄やり直してみて。ここからは解答ルートが見つからないよ！😅","hintTryUndo":"この盤面は正確には覚えていないな。↩ 元に戻すを何回か押して、私が分かる位置まで戻ってからもう一度聞いてね。今回はコインを使わないよ！🔄","paidHintPlaying":"よく見ていて。天才の出番だ！✨","streak3":"3回連続パーフェクト！本当の天才は君なんじゃない？🤩","streak7":"7回連続パーフェクト！？ もっと難しくしないとね... 😳","tutTurn":"さあ君の番！原子をスワイプするか、タップして十字キーを使おう。🔬","tutSlideMsg":"いいぞ！十字キー▶かスワイプで押してみよう！","tutBubble":"👋 原子を<b>タップ</b>してから<b>スワイプ</b>して押そう！2つの原子を近づけて結合させよう。","hofCertTitle":"優秀証明書","hofNamePh":"名前を入力","switchPlayerTip":"プレイヤーを切り替える","deleteProfileTitle":"プレイヤーを削除しますか？","deleteProfileTip":"プレイヤーを削除","deleteProfileWorking":"削除中…","deleteProfileDone":"プレイヤーを完全に削除しました。","deleteProfileFailed":"クラウドからこのプレイヤーを削除できませんでした。接続を確認してもう一度お試しください。","profileLimit":"プレイヤーは最大5人まで作成できます。","hofStat3Stars":"3つ星レベル","hofStatLevels":"クリアしたレベル","hofStatMols":"分子","hofStatAchv":"実績","hofSpeedTitle":"⚡ 最速記録","hofNotYet":"まだありません","newRecord":"新記録","hofWorldTitle":"🏆 キャリアランキング","worldLoading":"ランキングを読み込み中…","worldOffline":"現在ランキングを読み込めません。もう一度お試しください。","worldEmpty":"確認済みランキングはまだありません。最初の1人になろう！","worldYou":"あなた","securePreparing":"🔒 確認済みスコアを準備中…","secureUnranked":"安全な検証を利用できません。このプレイは端末に保存されますが、ランキングには登録されません。","secureVerified":"✅ サーバーがスコアを確認しました！","spotWeek":"⭐ 今週のプレイヤー","spotMonth":"🏆 今月のプレイヤー","spotNone":"記録はまだありません。最初の1人になろう！","hofMyRecordsTab":"🏅 マイ記録","hofRankingsTab":"🌍 ランキング","tabWorld":"キャリア","tabWeek":"今週","tabMonth":"今月","tabChamps":"チャンピオン","rankingSoonTitle":"近日公開","rankingSoonText":"シーズンチャンピオンのアーカイブは今後のアップデートで公開されます。","champEmpty":"アーカイブされたチャンピオンはまだいません。今週／今月の終了後に確認してください。","hofChampTitle":"🏆 あなたの記録","hofStatScore":"研究ポイント","hofStatMaxCoins":"最大コイン所持数","hofStatBestTime":"最速クリア","diplomasHead":"🎓 ディプロマ","diplomaEarned":"ディプロマ獲得！","diplomaLocked":"このランクに到達すると獲得","diplomaCertHead":"達成証明書","diplomaCertSub":"次のランクの必要条件をすべて達成しました：","todaysExp":"🔬 今日の実験","achvShort":"報酬","achvLocked":"プレイを続けて解除しよう！","achvMicroName":"顕微鏡","achvMicroDesc":"10レベルで3つ星を獲得","achvTeslaName":"テスラコイル","achvTeslaDesc":"7レベル連続パーフェクトを達成","achvCrystalName":"結晶","achvCrystalDesc":"15種類の分子を発見","achvDnaName":"DNAらせん","achvDnaDesc":"ノーベル・ボーナスレベルをクリア","achvProfName":"メダル","achvProfDesc":"教授ランクに到達","achvDailyName":"カレンダー","achvDailyDesc":"デイリーチャレンジを1回クリア","achvCompassName":"コンパス","achvCompassDesc":"ヒントを合計20回使用","achvGogglesName":"保護メガネ","achvGogglesDesc":"すべての分子を発見","achvStarName":"流れ星","achvStarDesc":"25レベルで3つ星を獲得","achvMechName":"メカニックマスター","achvMechDesc":"凍結・炎・粘着原子の全レベルで3つ星を獲得","achvPetriName":"シャーレ","achvPetriDesc":"30種類の分子を発見","achvRocketName":"ロケット発射","achvRocketDesc":"レベル50に到達","achvFirstLessonName":"最初の実験","achvFirstLessonDesc":"基本移動チュートリアルを完了","achvToolStudentName":"サポート見習い","achvToolStudentDesc":"プレイヤーサポートのレッスンを3つ学ぶ","achvMechExplorerName":"メカニック探検家","achvMechExplorerDesc":"特殊原子またはメカニックのレッスンを5つ学ぶ","achvLabStudentName":"ラボ学生","achvLabStudentDesc":"研究装置のレッスンを3つ学ぶ","achvTrainingMasterName":"Moleculopediaマスター","achvTrainingMasterDesc":"すべてのチュートリアルと研究室レッスンを完了","frozenIntro":"❄️ 注意！凍結原子が現れた。これは動かせない。ほかの原子を周囲に滑らせて分子を完成させよう！","fireIntro":"🔥 光っている原子が見える？高温の炎原子だ！凍結原子の隣へ滑らせて氷を溶かそう！","zombieIntro":"🧟‍♂️ おっと、感染原子だ！触れた原子も最大2回までゾンビ化する。炎で治療できるよ！","mechanicBriefingHeading":"新しいメカニック！","mechanicBriefingSub":"始める前に短く確認しよう：","mechanicBriefingGo":"わかった、行こう！▶","zombieMsg":"🧟‍♂️ 感染！その原子もゾンビになった...","cureMsg":"🔥✨ 治療成功！ゾンビ原子が元に戻った！","meltMsg":"🔥💧 ジュッ！氷が溶けて、この原子はまた動けるようになった！","undiscoveredFact":"プレイを続けてこの分子を発見しよう！","allComplete":"🏆 全レベルクリア！🏆","bestClaimed":"ベスト記録は取得済み","dailyAlready":"今日のコイン報酬は受け取り済みです。再挑戦してRPを伸ばそう！","dailySolved":"クリア済み！今日のRPを更新するか、明日また挑戦しよう。","dailyPractice":"練習プレイ — ボーナスなし","dailyOffline":"オフラインのため練習扱いです。再接続して今日の報酬を受け取ろう。","dailyPracticeAgain":"🔄 もう一度練習","newGameTitle":"ニューゲーム","playFrom1":"▶︎ レベル1からプレイ","wipe":"🗑️ 消去して開始","resetProgress":"進行状況をリセット","deleteCloudOnly":"☁ クラウドデータのみ削除","deleteCloudBtn":"クラウドデータを削除","privacyLink":"プライバシーポリシー","termsLink":"利用規約","nameRulesLink":"名前のルール","deleteCloudTitle":"クラウドデータを削除しますか？","deleteCloudWarn":"このプレイヤープロフィールのクラウドバックアップを完全に削除します。この端末のローカル進行状況には影響しません。元に戻せません。","yesDeleteCloud":"はい、クラウドデータを削除する","deleting":"削除中…","deleteCloudDone":"クラウドデータを削除しました。","deleteCloudFailed":"クラウドデータを削除できませんでした。接続を確認してもう一度お試しください。","aboutTitle":"ℹ️ このゲームについて","aboutBody":"© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 サポート: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ 連絡先: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 公式Webページ: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 直接Web版: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 ラボアシスタント","rank1":"🔬 科学助手","rank2":"⚗️ 科学者","rank3":"🥼 上級科学者","rank4":"🎓 博士","rank5":"📚 教授","rank6":"🌟 マスター教授","rank7":"🚀 ノーベルへの道","rankUpTitle":"ランクアップ！","rankUpContinue":"続ける ▶︎","externalMusicLabel":"🎧 外部音楽モード","externalMusicNote":"Spotify / YouTube Musicの再生を続け、ゲーム音声をミュートします。","musicListBtn":"🎵 サウンドトラック","musicListTitle":"🎵 サウンドトラック","wipeWarn":"すべての星、コイン、分子が消去されます！"});
+Object.assign(I18N.ja,{"tipL":"この分子はL字に曲がっています。まず中央の曲がり部分の原子を角へ滑らせてください。固定するには2つの壁が必要です。📐","tipMid":"まず中央のペア（骨格）を作り、そのあと両側の原子をつなげよう！","tipCenter":"まず中心原子を空いた場所に置き、そのあと周りの原子をつなげよう！","tip2":"壁をブレーキとして使おう。原子は何かに当たるまで止まりません！🧱","tip3":"まず中央の原子を置き、そのあと端の原子を運ぼう！","tipChain":"鎖は内側から外側へ作り、端の原子は最後まで残そう！","almostOneBond":"あと1本の結合！もう少し！🔥","sleeping":"Zzz... 1手動かして起こしてね！😴","dailyIntro":"今日の分子だ。実力を見せてくれ！🔬","nobelIntro":"私からの特別な挑戦だ！🧠 この環を閉じた者はまだいない。君ならできるかな？","firstSlide":"いいね！原子は何かに当たるまで滑り続けるんだ。🧊","hint15":"これで15回目のヒントだね。気にしないで、そのために私がいるんだから！😉","hint50":"50回もヒント！？ そろそろ私に頼りすぎかも... でも嬉しいよ！😏","hintRestartFirst":"まず🔄やり直すを押して。最初の一手を見せよう！😉","paidHintTitle":"💡 もっと助けが必要？","paidHint50":"⚡ もう1手 — 50 🪙","paidHint200":"🏆 残りを解く — 200 🪙","hintNoSolve":"うーん、🔄やり直してみて。ここからは解答ルートが見つからないよ！😅","hintTryUndo":"この盤面は正確には覚えていないな。↩ 元に戻すを何回か押して、私が分かる位置まで戻ってからもう一度聞いてね。今回はコインを使わないよ！🔄","paidHintPlaying":"よく見ていて。天才の出番だ！✨","streak3":"3回連続パーフェクト！本当の天才は君なんじゃない？🤩","streak7":"7回連続パーフェクト！？ もっと難しくしないとね... 😳","tutTurn":"さあ君の番！原子をスワイプするか、タップして十字キーを使おう。🔬","tutSlideMsg":"いいぞ！十字キー▶かスワイプで押してみよう！","tutBubble":"👋 原子を<b>タップ</b>してから<b>スワイプ</b>して押そう！2つの原子を近づけて結合させよう。","hofCertTitle":"優秀証明書","hofNamePh":"名前を入力","switchPlayerTip":"プレイヤーを切り替える","deleteProfileTitle":"プレイヤーを削除しますか？","deleteProfileTip":"プレイヤーを削除","deleteProfileWorking":"削除中…","deleteProfileDone":"プレイヤーを完全に削除しました。","deleteProfileFailed":"クラウドからこのプレイヤーを削除できませんでした。接続を確認してもう一度お試しください。","profileLimit":"プレイヤーは最大5人まで作成できます。","hofStat3Stars":"3つ星レベル","hofStatLevels":"クリアしたレベル","hofStatMols":"分子","hofStatAchv":"実績","hofSpeedTitle":"⚡ 最速記録","hofNotYet":"まだありません","newRecord":"新記録","hofWorldTitle":"🏆 キャリアランキング","worldLoading":"ランキングを読み込み中…","worldOffline":"現在ランキングを読み込めません。もう一度お試しください。","worldEmpty":"確認済みランキングはまだありません。最初の1人になろう！","worldYou":"あなた","securePreparing":"🔒 確認済みスコアを準備中…","secureUnranked":"安全な検証を利用できません。このプレイは端末に保存されますが、ランキングには登録されません。","secureVerified":"✅ サーバーがスコアを確認しました！","spotWeek":"⭐ 今週のプレイヤー","spotMonth":"🏆 今月のプレイヤー","spotNone":"記録はまだありません。最初の1人になろう！","hofMyRecordsTab":"🏅 マイ記録","hofRankingsTab":"🌍 ランキング","tabWorld":"キャリア","tabWeek":"今週","tabMonth":"今月","tabChamps":"チャンピオン","rankingSoonTitle":"近日公開","rankingSoonText":"シーズンチャンピオンのアーカイブは今後のアップデートで公開されます。","champEmpty":"アーカイブされたチャンピオンはまだいません。今週／今月の終了後に確認してください。","hofChampTitle":"🏆 あなたの記録","hofStatScore":"研究ポイント","hofStatMaxCoins":"最大コイン所持数","hofStatBestTime":"最速クリア","diplomasHead":"🎓 ディプロマ","diplomaEarned":"ディプロマ獲得！","diplomaLocked":"このランクに到達すると獲得","diplomaCertHead":"達成証明書","diplomaCertSub":"次のランクの必要条件をすべて達成しました：","todaysExp":"🔬 今日の実験","achvShort":"報酬","achvLocked":"プレイを続けて解除しよう！","achvMicroName":"顕微鏡","achvMicroDesc":"10レベルで3つ星を獲得","achvTeslaName":"テスラコイル","achvTeslaDesc":"7レベル連続パーフェクトを達成","achvCrystalName":"結晶","achvCrystalDesc":"15種類の分子を発見","achvDnaName":"DNAらせん","achvDnaDesc":"ノーベル・ボーナスレベルをクリア","achvProfName":"メダル","achvProfDesc":"教授ランクに到達","achvDailyName":"カレンダー","achvDailyDesc":"デイリーチャレンジを1回クリア","achvCompassName":"コンパス","achvCompassDesc":"ヒントを合計20回使用","achvGogglesName":"保護メガネ","achvGogglesDesc":"すべての分子を発見","achvStarName":"流れ星","achvStarDesc":"25レベルで3つ星を獲得","achvMechName":"メカニックマスター","achvMechDesc":"凍結・炎・粘着原子の全レベルで3つ星を獲得","achvPetriName":"シャーレ","achvPetriDesc":"30種類の分子を発見","achvRocketName":"ロケット発射","achvRocketDesc":"レベル50に到達","achvFirstLessonName":"最初の実験","achvFirstLessonDesc":"基本移動チュートリアルを完了","achvToolStudentName":"サポート見習い","achvToolStudentDesc":"プレイヤーサポートのレッスンを3つ学ぶ","achvMechExplorerName":"メカニック探検家","achvMechExplorerDesc":"特殊原子またはメカニックのレッスンを5つ学ぶ","achvLabStudentName":"ラボ学生","achvLabStudentDesc":"研究装置のレッスンを3つ学ぶ","achvTrainingMasterName":"Moleculopediaマスター","achvTrainingMasterDesc":"すべてのチュートリアルと研究室レッスンを完了","frozenIntro":"❄️ 注意！凍結原子が現れた。これは動かせない。ほかの原子を周囲に滑らせて分子を完成させよう！","fireIntro":"🔥 光っている原子が見える？高温の炎原子だ！凍結原子の隣へ滑らせて氷を溶かそう！","zombieIntro":"🧟‍♂️ おっと、感染原子だ！触れた原子も最大2回までゾンビ化する。炎で治療できるよ！","mechanicBriefingHeading":"新しいメカニック！","mechanicBriefingSub":"始める前に短く確認しよう：","mechanicBriefingGo":"わかった、行こう！▶","zombieMsg":"🧟‍♂️ 感染！その原子もゾンビになった...","cureMsg":"🔥✨ 治療成功！ゾンビ原子が元に戻った！","meltMsg":"🔥💧 ジュッ！氷が溶けて、この原子はまた動けるようになった！","undiscoveredFact":"プレイを続けてこの分子を発見しよう！","allComplete":"🏆 全レベルクリア！🏆","bestClaimed":"ベスト記録は取得済み","dailyAlready":"今日のコイン報酬は受け取り済みです。再挑戦してRPを伸ばそう！","dailySolved":"クリア済み！今日のRPを更新するか、明日また挑戦しよう。","dailyPractice":"練習プレイ — ボーナスなし","dailyOffline":"オフラインのため練習扱いです。再接続して今日の報酬を受け取ろう。","dailyPracticeAgain":"🔄 もう一度練習","newGameTitle":"ニューゲーム","playFrom1":"▶︎ レベル1からプレイ","wipe":"🗑️ 消去して開始","resetProgress":"進行状況をリセット","deleteCloudOnly":"☁ クラウドデータのみ削除","deleteCloudBtn":"クラウドデータを削除","privacyLink":"プライバシーポリシー","termsLink":"利用規約","nameRulesLink":"名前のルール","deleteCloudTitle":"クラウドデータを削除しますか？","deleteCloudWarn":"このプレイヤープロフィールのクラウドバックアップを完全に削除します。この端末のローカル進行状況には影響しません。元に戻せません。","yesDeleteCloud":"はい、クラウドデータを削除する","deleting":"削除中…","deleteCloudDone":"クラウドデータを削除しました。","deleteCloudFailed":"クラウドデータを削除できませんでした。接続を確認してもう一度お試しください。","aboutTitle":"ℹ️ このゲームについて","aboutBody":"© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 サポート: <a href=\"mailto:moleculoxsupport@gmail.com\" style=\"color:#9d7bff\">moleculoxsupport@gmail.com</a><br>✉️ 連絡先: <a href=\"mailto:oakyol82@hotmail.com\" style=\"color:#9d7bff\">oakyol82@hotmail.com</a><br>📸 Instagram: <a href=\"https://www.instagram.com/whitewayw/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">@wHiTeWaYw</a><br>🎮 公式Webページ: <a href=\"https://whitewayhan.itch.io/moleculox\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">whitewayhan.itch.io/moleculox</a><br>🌐 直接Web版: <a href=\"https://moleculox.netlify.app\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#9d7bff\">moleculox.netlify.app</a>","rank0":"🧪 ラボアシスタント","rank1":"🔬 科学助手","rank2":"⚗️ 科学者","rank3":"🥼 上級科学者","rank4":"🎓 博士","rank5":"📚 教授","rank6":"🌟 マスター教授","rank7":"🚀 ノーベルへの道","rankUpTitle":"ランクアップ！","rankUpContinue":"続ける ▶︎","externalMusicLabel":"🎧 外部音楽モード","externalMusicNote":"Spotify / YouTube Musicの再生を続け、ゲーム音声をミュートします。","musicListBtn":"🎵 サウンドトラック","musicListTitle":"🎵 サウンドトラック","wipeWarn":"すべての星、コイン、分子が消去されます！"});
 Object.assign(I18N.ja,{targetLine:(g,n,f)=>g+'目標: <b>'+n+'</b> ('+f+') '+rnd(['🧪','⚛️','🔬','✨']),hintDir:(e,dir,ar)=>'✅ 確実な一手：光る円の <b>'+e+'</b> 原子を <b>'+dir+'</b> '+ar+' へ押そう。解答に一歩近づく！',paidHintMsg:c=>'所持コインは '+c+' 🪙。少し使って行き詰まりを抜けよう！',musicStatus:(st,err)=>'音楽: '+st+(err?(' · エラーの曲: '+err):''),deleteProfileMsg:n=>'「'+n+'」をこの端末とクラウドから完全に削除します。元に戻せません。',periodWeek:w=>'第'+w+'週',periodMonth:m=>m,champWeekly:w=>'週間チャンピオン — '+w,champMonthly:m=>'月間チャンピオン — '+m,achvUnlocked:n=>'新しい実績: '+n+'！「マイ分子」で確認しよう！🎉',moves:(m,p)=>'手数 '+m+' · PAR '+p,level:i=>'レベル '+i,levelDone:i=>'レベル '+i+' クリア！',newGameMsg:(cur,coins)=>'保存済みの進行があります（'+cur+'レベル解放、'+coins+' <span class="coinIcon"></span>）。',rankUpMsg:r=>'ランクが '+r+' に上がりました！'});
 
 function makeV2I18nPack(lang){
@@ -2449,7 +2449,7 @@ Object.assign(I18N.fr,{
   achvToolStudentName:'Apprenti des aides',
   nameRulesLink:'Règles de nommage',
   rank8:'🏆 Lauréat du Nobel',
-  aboutBody:'© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 Assistance : <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ Contact : <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram : <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Page officielle : <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Version Web directe : <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>'
+  aboutBody:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 Assistance : <a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ Contact : <a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram : <a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 Page officielle : <a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Version Web directe : <a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>'
 });
 Object.assign(I18N.zh,{
   rankUpEinstein:['你的实验室也在和你一起成长！🔬','看看这里——实验室也升级了！🎉','每一位伟大的科学家都值得拥有更大的实验室！🧪'],
@@ -2491,7 +2491,7 @@ Object.assign(I18N.zh,{
   undiscoveredFact:'继续游戏即可发现这个分子！',
   hofStatMaxCoins:'最高 MoleCoin 持有量',
   nameRulesLink:'玩家名称规则',
-  aboutBody:'© 2026 Orhan Akyol - wHiTeWaY studio<br><br>📧 支持：<a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ 联系：<a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram：<a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 官方网页：<a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Web 直达版：<a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>'
+  aboutBody:'© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio<br><br>📧 支持：<a href="mailto:moleculoxsupport@gmail.com" style="color:#9d7bff">moleculoxsupport@gmail.com</a><br>✉️ 联系：<a href="mailto:oakyol82@hotmail.com" style="color:#9d7bff">oakyol82@hotmail.com</a><br>📸 Instagram：<a href="https://www.instagram.com/whitewayw/" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">@wHiTeWaYw</a><br>🎮 官方网页：<a href="https://whitewayhan.itch.io/moleculox" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">whitewayhan.itch.io/moleculox</a><br>🌐 Web 直达版：<a href="https://moleculox.netlify.app" target="_blank" rel="noopener noreferrer" style="color:#9d7bff">moleculox.netlify.app</a>'
 });
 
 
@@ -3871,7 +3871,12 @@ const VOICE_CUE_GAIN={"en":{"dre-01-welcome-back.mp3":1.19,"dre-07-excellent.mp3
 // but lift every new/localized `dre-tr-*` cue by ~1.7 dB after its measured
 // per-cue compensation. The existing master limiter still catches peaks.
 const NEW_EDWARD_VOICE_GAIN=1.22;
+const EDWARD_KO_LEVELS={"dre-04-make-chemistry.mp3":1.38,"dre-19-well-that-happened.mp3":3.0,"dre-20-atom-plans.mp3":1.5,"dre-21-almost-scientific.mp3":1.8,"dre-23-calculations-rarely.mp3":1.65,"dre-25-need-a-hint.mp3":1.26,"dre-tr-32-solution-close.mp3":2.8,"dre-tr-40-think-center-atom.mp3":2.4};
 function voiceCueGainFor(name){
+  if(LANG==='ko')return EDWARD_KO_LEVELS[name]||1;
+  if(LANG==='zh')return 1.3; // New Mandarin recording, +2.28 dB.
+  // The approved replacement is already consistently mastered; bypass old Alican gains only.
+  if(LANG==='tr'||LANG==='de'||LANG==='fr'||LANG==='es'||LANG==='it'||LANG==='pt'||LANG==='ru'||LANG==='ja')return 1;
   const row=VOICE_CUE_GAIN[LANG]||null;
   const measured=row&&Number(row[name])>1?Number(row[name]):1;
   const newer=/^dre-tr-/.test(String(name||''));
@@ -4015,15 +4020,27 @@ function ensureFallbackMetadata(){
     voiceFallback.addEventListener('loadedmetadata',ok,{once:true});voiceFallback.addEventListener('canplay',ok,{once:true});voiceFallback.addEventListener('error',bad,{once:true});voiceFallback.load();
   });
 }
-async function playFallbackSegment(seg){
+async function playFallbackSegment(seg,pack=activeVoicePack()){
   await ensureFallbackMetadata();
+  if(pack!==activeVoicePack()||!voicePlaying||!voiceEnabled())return;
   voiceFallback.muted=false;voiceFallback.volume=voiceMediaSrc?1:clampAudio((save.volM==null?1:save.volM)*(save.volV==null?1:save.volV));
   try{voiceFallback.currentTime=Math.max(0,seg.start);}catch(e){}
   const endAt=seg.start+seg.duration+.035;
   voiceFallback.ontimeupdate=()=>{if(voiceFallback.currentTime>=endAt)finishCharacterVoice();};
   voiceFallback.onerror=finishCharacterVoice;activeVoice=voiceFallback;
   const p=voiceFallback.play();if(p&&typeof p.then==='function')await p;
-  voiceFallbackTimer=setTimeout(finishCharacterVoice,Math.ceil((seg.duration+.18)*1000));
+  if(pack!==activeVoicePack()||activeVoice!==voiceFallback)return;
+  if(EDWARD_MATCHED_LANGS.has(LANG)){
+    const timeoutAt=performance.now()+seg.duration*1000+4500;
+    const checkEnd=()=>{
+      if(activeVoice!==voiceFallback||activeVoicePack()!==pack)return;
+      const left=seg.start+seg.duration-voiceFallback.currentTime;
+      if(left<=.012||voiceFallback.ended||performance.now()>timeoutAt){finishCharacterVoice();return;}
+      voiceFallbackTimer=setTimeout(checkEnd,Math.min(70,Math.max(10,left*1000-12)));
+    };
+    voiceFallback.onended=finishCharacterVoice;
+    checkEnd();
+  }else voiceFallbackTimer=setTimeout(finishCharacterVoice,Math.ceil((seg.duration+.18)*1000));
 }
 async function drainVoiceQueue(){
   if(voicePlaying||!voiceQueue.length)return;
@@ -4031,22 +4048,21 @@ async function drainVoiceQueue(){
   while(voiceQueue.length&&!item){const candidate=voiceQueue.shift();if(candidate.expiresAt>performance.now())item=candidate;}
   if(!item)return;
   if(!voiceEnabled()){setTimeout(drainVoiceQueue,80);return;}
-  const seg=activeVoicePack().sprite[item.name];if(!seg){setTimeout(drainVoiceQueue,0);return;}
+  const playingPack=activeVoicePack(),seg=playingPack.sprite[item.name];if(!seg){setTimeout(drainVoiceQueue,0);return;}
   voicePlaying=true;setVoiceCueGain(voiceCueGainFor(item.name));musicDuck=clampAudio(item.duck==null?.34:item.duck);applyVol();
   try{
     const ctx=ac();if(!ctx)throw new Error('audio-context-unavailable');
     if(ctx.state!=='running'){try{await ctx.resume();}catch(e){}}
     const buffer=await loadVoiceSprite();
+    if(playingPack!==activeVoicePack())return;
     if(!voicePlaying||!voiceEnabled()){finishCharacterVoice();return;}
     const src=ctx.createBufferSource();src.buffer=buffer;src.connect(voiceCueG||voiceG);src.onended=finishCharacterVoice;
     activeVoiceSource=src;activeVoice=src;src.start(0,seg.start,seg.duration);return;
   }catch(err){
-    try{await playFallbackSegment(seg);}catch(fallbackErr){console.warn('[voice] sprite playback unavailable',item.name,fallbackErr&&fallbackErr.name||fallbackErr);finishCharacterVoice();}
+    if(playingPack!==activeVoicePack())return;
+    try{await playFallbackSegment(seg,playingPack);}catch(fallbackErr){if(playingPack!==activeVoicePack())return;console.warn('[voice] sprite playback unavailable',item.name,fallbackErr&&fallbackErr.name||fallbackErr);finishCharacterVoice();}
   }
 }
-// Localized sprites share the canonical 44-line order. Russian R334 was cut from
-// a continuous recording with two merged/split boundaries, so its verified semantic
-// positions for the explicit three-star and exact-one-move lines differ by one slot.
 const VOICE_EVENT_OVERRIDES={
   // R355: Localized sprites were recorded/cut independently. Keep 0/1/2-star
   // results on short, unambiguous completion cues; an explicit star claim is
@@ -4061,17 +4077,8 @@ const VOICE_EVENT_OVERRIDES={
   ja:{clear0:['dre-tr-20-molecule-complete.mp3'],clear1:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear2:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear3:['dre-tr-26-three-stars-perfect.mp3']},
   zh:{clear0:['dre-tr-20-molecule-complete.mp3'],clear1:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear2:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear3:['dre-tr-26-three-stars-perfect.mp3']},
   ko:{clear0:['dre-tr-20-molecule-complete.mp3'],clear1:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear2:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],clear3:['dre-tr-26-three-stars-perfect.mp3']},
-  ru:{
-    clear0:['dre-tr-20-molecule-complete.mp3'],
-    clear1:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],
-    clear2:['dre-tr-20-molecule-complete.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3'],
-    clear3:['dre-tr-12-well-thought.mp3','dre-tr-13-smart.mp3','dre-tr-15-good-move.mp3','dre-tr-19-great-choice.mp3','dre-tr-23-you-did-it.mp3','dre-tr-24-formula-complete.mp3','dre-tr-25-brilliant-synthesis.mp3','dre-tr-27-lab-proud.mp3'],
-    lastMove:['dre-tr-18-right-track.mp3','dre-tr-28-almost-there.mp3','dre-tr-29-final-bond.mp3','dre-tr-30-nearly-ready.mp3','dre-tr-32-solution-close.mp3']
-  }
 };
-// R371: all 11 languages use equal-sized semantic banks. English keeps the
-// original Edward recordings where possible; translated packs use the matching
-// canonical cue category. Result claims and solver-certified reactions stay safe.
+// Original event names retained for other packs.
 const VOICE_PARITY_BANK_EN={
   menuFirst:['dre-03-lab-waiting.mp3','dre-04-make-chemistry.mp3','dre-06-lab-coat.mp3','dre-tr-07-atoms-ready.mp3','dre-tr-08-your-experiment.mp3'],
   menuReturn:['dre-01-welcome-back.mp3','dre-03-lab-waiting.mp3','dre-05-next-molecule.mp3'],
@@ -4106,19 +4113,56 @@ const VOICE_PARITY_BANK_LOCALIZED={
   failure:['dre-tr-33-try-again.mp3','dre-tr-34-part-of-experiment.mp3','dre-tr-35-rethink-plan.mp3','dre-tr-36-atoms-surprised-us.mp3','dre-tr-37-not-over-yet.mp3','dre-tr-38-closer-this-time.mp3'],
   hint:['dre-tr-39-want-a-hint.mp3','dre-tr-40-think-center-atom.mp3','dre-tr-41-walls-as-brakes.mp3','dre-tr-42-calculate-final-position.mp3','dre-tr-43-see-two-moves-ahead.mp3','dre-tr-44-another-way.mp3']
 };
+// Different takes have different spoken order from cue 26 on. The English clip
+// labels are historic, so map the audible English lines by their recording order.
+const EDWARD_MATCHED_LANGS=new Set(['en','tr','it','fr','ru','pt','zh','ja','ko','de','es']);
+const VOICE_BANK_TRANSLATED_44={
+  ...VOICE_PARITY_BANK_EN,
+  hint:[...VOICE_PARITY_BANK_EN.hint,'dre-25-need-a-hint.mp3'],
+  bond:['dre-tr-17-atoms-joining.mp3']
+};
+const edwardEnglishOrder=Object.keys(VOICE_SPRITE_EN);
+const englishLines=(...numbers)=>numbers.map(n=>edwardEnglishOrder[n-1]);
+const VOICE_BANK_SPOKEN_EN={
+  ...VOICE_PARITY_BANK_EN,
+  goodMove:englishLines(7,8,9,11,12,31,32,33),
+  bond:englishLines(34),
+  near:englishLines(13,35,36,37),
+  lastMove:englishLines(13,35,36,37,38),
+  closer:englishLines(39),
+  hint:englishLines(25,40,41,42,43,44)
+};
 function semanticVoiceBank(character,event){
-  // Russian's verified recording has two shifted semantic boundaries; only
-  // those two cues differ from the canonical localized numbering.
-  const override=LANG==='ru'&&(event==='clear3'||event==='lastMove')&&VOICE_EVENT_OVERRIDES.ru[event];
-  const parity=(LANG==='en'?VOICE_PARITY_BANK_EN:VOICE_PARITY_BANK_LOCALIZED)[event];
-  return override||parity||(VOICE_BANK[character]&&VOICE_BANK[character][event])||null;
+  const bank=(LANG==='en'||LANG==='zh'||LANG==='ja'||LANG==='ko')?VOICE_BANK_SPOKEN_EN:
+    EDWARD_MATCHED_LANGS.has(LANG)?VOICE_BANK_TRANSLATED_44:
+    VOICE_PARITY_BANK_LOCALIZED;
+  return (character==='drE'&&bank[event])||(VOICE_BANK[character]&&VOICE_BANK[character][event])||null;
+}
+// Only say "closer this time" when the same timed challenge ended with more
+// matched bonds. This comparison is local to this session and does not affect scores.
+let lastEdwardTimeout=null;
+function edwardTimeoutVoice(mode){
+  if(!EDWARD_MATCHED_LANGS.has(LANG))return;
+  let event='failure';
+  if(LANG==='en'||LANG==='zh'||LANG==='ja'||LANG==='ko'){
+    const matched=bondsMatched();
+    if(lastEdwardTimeout&&lastEdwardTimeout.mode===mode&&lastEdwardTimeout.level===lv&&
+       lastEdwardTimeout.mol===mid&&matched>lastEdwardTimeout.matched)event='closer';
+    lastEdwardTimeout={mode,level:lv,mol:mid,matched};
+  }
+  playCharacterVoice('drE',event,{force:true,duck:.28});
 }
 function completionVoiceEvent(stars){
   const n=Math.max(0,Math.min(3,Math.floor(Number(stars)||0)));
   return 'clear'+n;
 }
 function playCharacterVoice(character,event,opts={}){
+  if(EDWARD_MATCHED_LANGS.has(LANG)&&!speechPlaybackArmed&&audioGestureSeen&&!document.hidden&&
+     [scr.splash,scr.levels,scr.game].some(panel=>panel&&panel.classList.contains('on'))){
+    speechPlaybackArmed=true;
+  }
   if(!voiceEnabled())return false;
+  if(LANG==='tr'||LANG==='de'||LANG==='fr'||LANG==='es'||LANG==='it'||LANG==='pt'||LANG==='ru'||LANG==='zh'||LANG==='ja'||LANG==='ko')syncVoiceLanguage();
   const bank=semanticVoiceBank(character,event);if(!bank||!bank.length)return false;
   const pack=activeVoicePack(),files=bank.filter(name=>pack.sprite&&pack.sprite[name]);if(!files.length)return false;
   const nowMs=performance.now(),cooldown=Math.max(900,Number(opts.cooldown)||1800);
@@ -4150,7 +4194,7 @@ function menuProfileEstablished(){
 }
 function scheduleMainMenuVoice(kind='entry',delay=620){
   cancelPendingMenuVoice();
-  const token=menuVoiceToken;
+  const token=menuVoiceToken,previewLanguage=LANG;
   menuVoiceTimer=setTimeout(function attemptMenuVoice(){
     if(token!==menuVoiceToken)return;
     const menu=scr&&scr.splash;
@@ -4160,10 +4204,11 @@ function scheduleMainMenuVoice(kind='entry',delay=620){
       menuVoiceTimer=setTimeout(attemptMenuVoice,180);return;
     }
     const nowMs=performance.now();
-    if(nowMs-menuVoiceLastAt<2600)return;
-    // This is the single point that arms speech after the visible main menu.
+    const preview=kind==='voicePreview';
+    if(preview?LANG!==previewLanguage:nowMs-menuVoiceLastAt<2600)return;
+    // Arm a visible menu after its transition.
     speechPlaybackArmed=true;
-    const event=kind==='home'?'menuHome':(menuProfileEstablished()?'menuReturn':'menuFirst');
+    const event=(kind==='home'||preview)?'menuHome':(menuProfileEstablished()?'menuReturn':'menuFirst');
     if(playCharacterVoice('drE',event,{force:true,duck:.26,cooldown:0,maxDelay:2600})){
       menuVoiceLastAt=nowMs;
       if(save&&!save.menuVoiceSeen){save.menuVoiceSeen=true;persist();}
@@ -4362,6 +4407,7 @@ function mxFxQuality(){
   const mem=memRaw||4;
   return (mem<=2||cores<=2)?'low':(mem<=4||cores<=4)?'mid':'high';
 }
+let nativeFinish=null,nativeVictory=null;
 function clearMoleculeCompletionFx(){
   const old=document.getElementById('mxMoleculeFinishFx');if(old)old.remove();
   document.body.classList.remove('mxMoleculeCompleting');
@@ -4376,6 +4422,9 @@ function showMoleculeCompletionFx(){
   const minY=Math.min(...pts.map(p=>p.y)),maxY=Math.max(...pts.map(p=>p.y));
   const cx=(minX+maxX)/2,cy=(minY+maxY)/2;
   const rx=Math.max(54*scale,(maxX-minX)/2+34*scale),ry=Math.max(38*scale,(maxY-minY)/2+25*scale);
+  if(nativeFinish && nativeFinish({pts,cx,cy,rx,ry,scale,reduced})){
+    document.body.classList.add('mxMoleculeCompleting');
+  }else{
   const wrap=document.createElement('div');wrap.id='mxMoleculeFinishFx';wrap.style.setProperty('--mxfx-scale',String(scale));
   const molPalette=(curMol&&Array.isArray(curMol.c)&&curMol.c.length)?curMol.c:['#7ee8ff','#a78bfa'];
   wrap.style.setProperty('--mx-mol-a',molPalette[0]||'#7ee8ff');wrap.style.setProperty('--mx-mol-b',molPalette[1]||molPalette[0]||'#a78bfa');
@@ -4397,6 +4446,7 @@ function showMoleculeCompletionFx(){
     bondLights.join('')+atomHalos+finalPop; // Molecule-specific SPLASH / PUFF / ZAP remains in the synchronized banner.
   document.body.appendChild(wrap);document.body.classList.add('mxMoleculeCompleting');
   if(!reduced){void wrap.offsetWidth;wrap.classList.add('on');}
+  }
   if(effectsAllowed()){
     const count=quality==='low'?7:quality==='mid'?12:18;
     const cols=(curMol&&Array.isArray(curMol.c)&&curMol.c.length)?curMol.c:['#8fe9ff','#fff4a8','#ffffff'];
@@ -4558,6 +4608,10 @@ function updateIntensity(){
     const delta=m-prevB,nowMs=performance.now();moxyGameEvent('bond');drEGameEvent('bond');
     mxReactionStreak=(nowMs-mxReactionAt<1450)?mxReactionStreak+delta:delta;mxReactionAt=nowMs;
     bondReactionVfx(sel,delta);
+    // Avoid narrating the initial board, the final move or a completion.
+    if(EDWARD_MATCHED_LANGS.has(LANG)&&moves>0&&m<total-1&&!dailyMode&&!duelMode&&!crystalMode&&!chainMode&&!reactorMode&&!demoMode&&!tutorialActive&&!autoSolveInProgress&&!voicePlaying){
+      playCharacterVoice('drE','bond',{duck:.27,cooldown:4200,maxDelay:2600});
+    }
     setDrEPose('molecule',m>=total&&total>0?5000:4300,5);
     einMood('nod',560);
     if(m>=total&&total>0)showReactionCallout('perfect',mxReactionStreak);
@@ -7230,7 +7284,17 @@ const DR_E_POSES=Object.freeze({
   experiment:'assets/images/dr-e-poses/experiment.webp',
   clipboard:'assets/images/dr-e-poses/clipboard.webp',
   magnifier:'assets/images/dr-e-poses/magnifier.webp',
-  molecule:'assets/images/dr-e-poses/molecule.webp'
+  molecule:'assets/images/dr-e-poses/molecule.webp',
+  present:'assets/images/dr-e-poses/present.webp',
+  thumbsup:'assets/images/dr-e-poses/thumbsup.webp',
+  listen:'assets/images/dr-e-poses/listen.webp',
+  heart:'assets/images/dr-e-poses/heart.webp',
+  wave:'assets/images/dr-e-poses/wave.webp',
+  handsHips:'assets/images/dr-e-poses/handsHips.webp',
+  glasses:'assets/images/dr-e-poses/glasses.webp',
+  armsCrossed:'assets/images/dr-e-poses/armsCrossed.webp',
+  lookout:'assets/images/dr-e-poses/lookout.webp',
+  point:'assets/images/dr-e-poses/point.webp'
 });
 const drEPreloads=new Map(),drEPreloadOrder=[];
 function drEPreloadPose(name){
@@ -7250,7 +7314,7 @@ drEPreloadPose('idle');drEPreloadPose('clipboard');
 const drEGameBox=$('#einBoxG');
 const drEGameImg=drEGameBox&&drEGameBox.querySelector('.einImg');
 if(drEGameBox)drEGameBox.setAttribute('data-dr-e-pose','idle');
-const DR_E_POSE_PRIORITY=Object.freeze({idle:0,clipboard:3,thinking:4,experiment:4,magnifier:4,molecule:5,surprised:5,confused:5,clap:6,celebrate:7,victory:8,medal:9});
+const DR_E_POSE_PRIORITY=Object.freeze({idle:0,clipboard:3,thinking:4,experiment:4,magnifier:4,molecule:5,surprised:5,confused:5,clap:6,celebrate:7,victory:8,medal:9,listen:2,present:3,wave:3,point:4,glasses:4,lookout:4,handsHips:4,armsCrossed:5,heart:5,thumbsup:6});
 let drEPoseTimer=0,drECurrentPose='idle',drEPoseSeq=0,drEPoseLockedUntil=0,drECurrentPriority=0;
 function drEGameActive(){return !!(scr.game&&scr.game.classList.contains('on'));}
 
@@ -7646,6 +7710,7 @@ function say(txt,mood,dur,fx){
     }
     return;
   }
+  say.mxSequence=(say.mxSequence||0)+1;
   edwardMessage=String(txt||'');
   const parsed=document.createElement('div');parsed.innerHTML=edwardMessage;
   const plain=(parsed.textContent||'').replace(/\s+/g,' ').trim();
@@ -7675,23 +7740,50 @@ function say(txt,mood,dur,fx){
   sayT=setTimeout(()=>closeSayBubble(true),readMs);
 }
 if(bub){
-  let pointerStart=null,dragged=false;
+  // V3.4.6: each newly shown message supports drag-to-read and double tap.
+  const text=$('#bubbleText'),close=$('#bubbleClose');
+  let gesture=null,lastTap=0,lastTapMessage='',lastTapSequence=-1;
+  function holdReading(){
+    if(!bub.classList.contains('on'))return;
+    clearTimeout(sayT);edwardReading=true;bub.classList.add('reading');
+  }
   bub.addEventListener('pointerdown',e=>{
-    e.stopPropagation();pointerStart={x:e.clientX,y:e.clientY};dragged=false;
-    if(edwardLong){clearTimeout(sayT);edwardReading=true;bub.classList.add('reading');}
+    e.stopPropagation();
+    if(e.target.closest('#bubbleClose')||!bub.classList.contains('on')||!e.isPrimary||e.button!==0)return;
+    holdReading();
+    gesture={id:e.pointerId,x:e.clientX,y:e.clientY,scroll:text.scrollTop,dragged:false};
+    try{bub.setPointerCapture(e.pointerId);}catch(_){}
   });
   bub.addEventListener('pointermove',e=>{
-    if(pointerStart&&(Math.abs(e.clientX-pointerStart.x)>8||Math.abs(e.clientY-pointerStart.y)>8))dragged=true;
-  });
-  bub.addEventListener('pointercancel',()=>{dragged=true;pointerStart=null;});
-  bub.addEventListener('click',e=>{
+    if(!gesture||gesture.id!==e.pointerId)return;
+    const dy=e.clientY-gesture.y;
+    if(Math.abs(dy)>7||Math.abs(e.clientX-gesture.x)>7)gesture.dragged=true;
+    if(gesture.dragged){
+      lastTap=0;
+      // Account for Edward's scaled parent on small screens.
+      const scale=text.offsetHeight?text.getBoundingClientRect().height/text.offsetHeight:1;
+      text.scrollTop=gesture.scroll-dy/(scale||1);
+      if(e.cancelable)e.preventDefault();
+      e.stopPropagation();
+    }
+  },{passive:false});
+  bub.addEventListener('pointerup',e=>{
+    if(!gesture||gesture.id!==e.pointerId)return;
+    const g=gesture;gesture=null;
     e.stopPropagation();
-    if(edwardLong){clearTimeout(sayT);edwardReading=true;bub.classList.add('reading');}
-    else if(!dragged&&bub.classList.contains('on'))closeSayBubble(true);
-    pointerStart=null;
+    if(g.dragged||!bub.classList.contains('on')){lastTap=0;return;}
+    const now=performance.now();
+    if(lastTap&&now-lastTap<=420&&lastTapMessage===edwardMessage&&lastTapSequence===say.mxSequence){
+      lastTap=0;closeSayBubble(true);
+    }else{
+      lastTap=now;lastTapMessage=edwardMessage;lastTapSequence=say.mxSequence;
+    }
   });
-  $('#bubbleText').addEventListener('scroll',()=>{if(edwardLong&&bub.classList.contains('on')){clearTimeout(sayT);edwardReading=true;bub.classList.add('reading');}},{passive:true});
-  $('#bubbleClose').addEventListener('click',e=>{e.stopPropagation();closeSayBubble(true);});
+  bub.addEventListener('pointercancel',()=>{gesture=null;lastTap=0;});
+  bub.addEventListener('click',e=>e.stopPropagation());
+  text.addEventListener('scroll',()=>{if(text.scrollTop>0)holdReading();},{passive:true});
+  text.addEventListener('wheel',holdReading,{passive:true});
+  close.addEventListener('click',e=>{e.stopPropagation();lastTap=0;closeSayBubble(true);});
 }
 
 
@@ -7703,6 +7795,7 @@ function showVictoryLabFx(mode){
   const quality=mxFxQuality();
   const count=effectsAllowed()?(mini?(quality==='low'?7:quality==='mid'?11:14):(quality==='low'?12:quality==='mid'?19:26)):0;
   const colors=['#4fd8ff','#9d7bff','#ffd76a','#ffffff','#58e6a9','#ff6f91'];
+  if(!nativeVictory || !nativeVictory(mini,count,colors))
   for(let i=0;i<count;i++){
     const p=document.createElement('i');p.className='vlfParticle';
     const ang=(-160+Math.random()*140)*Math.PI/180,dist=(mini?84:150)+Math.random()*(mini?108:250);
@@ -9549,6 +9642,7 @@ function finishCrystalTimeout(){
   if(!crystalMode||duelMode||won)return;won=true;winT=performance.now();anim=null;setAtomMotionActive(false);bounce=null;nudge=null;updateHUD();
   const el=$('#duelTimer');if(el){el.textContent='00:00.0';el.classList.add('urgent');}
   SFX.thunk();say(crystalCopy().timeUp,'sad',2200,'shk');
+  edwardTimeoutVoice('crystal');
   setTimeout(()=>{const c=crystalCopy();openModal('<h3>⏱️ '+c.timeUp+'</h3>'+crystalResultHtml(CRYSTAL_TIME_LIMIT)+'<div class="mrow"><button class="btn green" id="mCrystalRetry">'+c.retry+'</button><button class="btn" id="mCrystalNew2">'+c.newGame+'</button><button class="btn ghost" id="mCrystalMenu2">'+c.menu+'</button></div>');
     $('#mCrystalRetry').addEventListener('pointerdown',e=>{e.preventDefault();SFX.play();startCrystalChallenge(lv,false);},{passive:false});
     $('#mCrystalNew2').addEventListener('pointerdown',e=>{e.preventDefault();SFX.select();clearBonusMission();currentCrystalPool=crystalPoolFor('mixed');startCrystalChallenge(randomDuelLevelFromPool(currentCrystalPool,[],'classic')??40,true);},{passive:false});
@@ -9715,6 +9809,7 @@ function finishChainTimeout(){
   if(!chainMode||duelMode||won)return;won=true;winT=performance.now();anim=null;setAtomMotionActive(false);bounce=null;nudge=null;chainAutoQueue=[];chainAutoActive=false;updateHUD();
   const el=$('#duelTimer');if(el){el.textContent='00:00.0';el.classList.add('urgent');}
   SFX.thunk();say(chainCopy().timeUp,'sad',2200,'shk');
+  edwardTimeoutVoice('chain');
   setTimeout(()=>{const c=chainCopy();openModal('<h3>⏱️ '+c.timeUp+'</h3>'+chainResultHtml(CHAIN_TIME_LIMIT)+'<div class="mrow"><button class="btn green" id="mChainRetry">'+c.retry+'</button><button class="btn" id="mChainNew2">'+c.newGame+'</button><button class="btn ghost" id="mChainMenu2">'+c.menu+'</button></div>');
     $('#mChainRetry').addEventListener('pointerdown',e=>{e.preventDefault();SFX.play();startChainChallenge(lv,false);},{passive:false});
     $('#mChainNew2').addEventListener('pointerdown',e=>{e.preventDefault();SFX.select();clearBonusMission();currentChainPool=duelPoolFor('mixed');startChainChallenge(randomChainLevelFromPool(currentChainPool),true);},{passive:false});
@@ -9878,6 +9973,7 @@ function showReactorSuccess(elapsed,reward){
 }
 function finishReactorTimeout(){
   if(!reactorMode||duelMode||won)return;won=true;winT=performance.now();anim=null;setAtomMotionActive(false);bounce=null;nudge=null;updateHUD();const el=$('#duelTimer');if(el){el.textContent='00:00.0';el.classList.add('urgent');}SFX.thunk();say(reactorCopy().timeUp,'sad',2200,'shk');
+  edwardTimeoutVoice('reactor');
   setTimeout(()=>{const c=reactorCopy();openModal('<h3>⏱️ '+c.timeUp+'</h3>'+reactorResultHtml(REACTOR_TIME_LIMIT)+'<div class="mrow"><button class="btn green" id="mReactorRetry">'+c.retry+'</button><button class="btn" id="mReactorNew2">'+c.newGame+'</button><button class="btn ghost" id="mReactorMenu2">'+c.menu+'</button></div>');
     $('#mReactorRetry').addEventListener('pointerdown',e=>{e.preventDefault();SFX.play();startReactorChallenge(lv,false);},{passive:false});
     $('#mReactorNew2').addEventListener('pointerdown',e=>{e.preventDefault();SFX.select();clearBonusMission();currentReactorPool=duelPoolFor('mixed');startReactorChallenge(randomReactorLevelFromPool(currentReactorPool),true);},{passive:false});
@@ -12633,7 +12729,7 @@ function scheduleSmartHintWorkerIdleDispose(){
 }
 function ensureSmartHintWorker(){
   if(smartHintWorker)return smartHintWorker;
-  const w=new Worker('js/smart-hint-worker.js?v=R287-TEST-801');smartHintWorker=w;
+  const w=new Worker('assets/legacy/js/smart-hint-worker.js?v=R287-TEST-801');smartHintWorker=w;
   w.onmessage=e=>{
     const r=e.data||{},p=smartHintPending.get(r.id);if(!p)return;
     clearTimeout(p.timer);smartHintPending.delete(r.id);smartHintWorkerBusyId=0;
@@ -14701,7 +14797,7 @@ function openAccountModal(message,good){
     (member&&accountState.providers.includes('password')?'<button class="btn ghost" id="accReset">🔑 '+c.reset+'</button>':'')+
     (member?'<button class="btn danger" id="accLogout">↪ '+c.logout+'</button><button class="btn danger" id="accDeleteAccount">🗑 '+c.deleteAccount+'</button>':'')+
     '<button class="btn" id="accClose">'+c.close+'</button></div><div class="authTiny">'+c.localProfiles+'</div>'+
-    (MX_IOS_NATIVE?'<div class="mxAuthBuildStamp">v8.7.238 · R392 · Apple / Google / Email</div>':'') );
+    (MX_IOS_NATIVE?'<div class="mxAuthBuildStamp">v9.0.0 · R392 · Apple / Google / Email</div>':'') );
   $('#modalBox').classList.add('accountModal');installModalScrollIndicator();
   mxEnsureIOSAuthChoices(c,member);
   const apple=$('#accApple');if(apple)apple.addEventListener('click',e=>{e.preventDefault();SFX.click();if(MX_IOS_NATIVE)nativeAppleSignIn(apple);else confirmAppleConnection();},{passive:false});
@@ -15423,7 +15519,10 @@ function languagePickerModal(){
   $('#modalBox').classList.add('languagePickerModal','languageBottomSheet');
   document.querySelectorAll('[data-language-choice]').forEach(b=>bindTap(b,()=>{
     const code=b.dataset.languageChoice;
-    if(code!==LANG){SFX.click();setLang(code,true);}
+    if(code!==LANG){
+      SFX.click();setLang(code,true);
+      if(EDWARD_MATCHED_LANGS.has(code)&&scr.splash.classList.contains('on'))scheduleMainMenuVoice('voicePreview',450);
+    }
     settingsModal();
   }));
   bindTap('#mLanguageBack',settingsModal);
@@ -15527,9 +15626,9 @@ function settingsModal(){
     '<button type="button" class="settingsPickerRow" id="mFrameRateOpen"><span class="settingsPickerLabel"><b>'+mxUiIcon('fps','mxRowIcon')+ml('Kare hızı','Frame rate','Bildrate','Frecuencia de imagen','Taxa de quadros','フレームレート','Fréquence d’image','帧率','Frame rate')+'</b><small>'+ml('Varsayılan 60 FPS · 120 FPS daha fazla pil ve ısı kullanabilir.','Default 60 FPS · 120 FPS may use more battery and heat.','Standard 60 FPS · 120 FPS kann mehr Akku und Wärme erzeugen.','60 FPS por defecto · 120 FPS puede usar más batería y generar calor.','60 FPS por padrão · 120 FPS pode gastar mais bateria e gerar calor.','標準60 FPS · 120 FPSはバッテリー消費と発熱が増える場合があります。','60 FPS par défaut · 120 FPS peut consommer plus de batterie et chauffer davantage.','默认60 FPS · 120 FPS可能更耗电并产生更多热量。','60 FPS predefinito · 120 FPS può consumare più batteria e generare più calore.')+'</small></span><span class="settingsPickerValue"><strong>'+(mxFrameRateMode()==='120'?'120 FPS':'60 FPS')+'</strong><i>›</i></span></button>'+ 
     '<div class="mrow settingsActions">'+
     '<button class="btn ghost" id="mMusicList">'+t('musicListBtn')+'</button>'+ 
-    '<div class="legalLinks"><a href="privacy-policy.html" target="_blank">'+t('privacyLink')+'</a> · '+
-    '<a href="terms-of-use.html" target="_blank">'+t('termsLink')+'</a> · '+
-    '<a href="player-name-rules.html" target="_blank">'+t('nameRulesLink')+'</a></div>'+ 
+    '<div class="legalLinks"><a href="assets/legacy/privacy-policy.html" target="_blank">'+t('privacyLink')+'</a> · '+
+    '<a href="assets/legacy/terms-of-use.html" target="_blank">'+t('termsLink')+'</a> · '+
+    '<a href="assets/legacy/player-name-rules.html" target="_blank">'+t('nameRulesLink')+'</a></div>'+ 
     '</div>'+
     '<div class="mrow settingsDangerZone" style="flex-direction:column;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)">'+
       '<button class="btn ghost" id="mReset" style="color:var(--red)">'+t('resetProgress')+'</button>'+
@@ -16144,38 +16243,7 @@ function drawRotatingChamber(t){
     bctx.restore();
   }
 }
-function renderBoard(t){
-  syncRotatingChamberDomTap();
-  const fastMotion=!!anim&&mobileGameplayRender();
-  // R177: Levels 302–501 now inherit the same interaction-priority rule that makes
-  // the early campaign feel immediate: while an atom is sliding on mobile, secondary
-  // decorative mechanic motion yields to the move. Mechanics remain fully readable,
-  // and their actual activation/teleport/fusion/win FX are untouched.
-  const expansionMotionCalm=advancedCampaignLevelActive()&&mobileGameplayRender()&&!!(anim||movingWallAnimating);
-  bctx.clearRect(0,0,T*W,T*H);
-  bctx.save();
-  drawBoardStatic();
-  // Only genuinely animated grid cells stay on the live layer.
-  if(breakableWalls.size){for(const bw of breakableWalls.values())if(!bw.broken)drawBreakableStone(bw.x*T,bw.y*T,bw.x,bw.y,t);}
-  if(movingWalls.length){for(const w of movingWalls)drawMovingWall(w,t);}
-  if(pressureSystems.length){for(const p of pressureSystems){drawPressurePlate(p,t);drawPressureDoor(p,t);}}
-  if(enzymeGate)drawEnzymeGate(enzymeGate,t,expansionMotionCalm);
-  // Special floor components sit above floor tiles and below atoms.
-  if(oneWayTiles.size){for(const o of oneWayTiles.values())drawOneWayTile(o,t);}
-  if(rotationPads.size){for(const p of rotationPads.values())drawRotationPad(p,t,expansionMotionCalm);}
-  if(riftPairs.size){for(const p of riftPairs.values())drawRiftTile(p,t,expansionMotionCalm);}
-  if(portalPairs.size){for(const p of portalPairs.values())drawPortalTile(p,t,expansionMotionCalm);}
-  if(temporaryBarriers.size){for(const b of temporaryBarriers.values())drawNanoBarrier(b.x,b.y,t,expansionMotionCalm);}
-  if(replicatorLabActive())drawReplicatorChamber(t);
-  if(photonBoostLabActive())drawPhotonPad(t);
-  if(synthesizerLabActive())drawSynthesizerChamber(t);
-  if(repulsorLabActive())drawRepulsorCores(t);
-  if(rotatingChamberLabActive())drawRotatingChamber(t);
-  if(reactorActive()){for(const g of reactorGates)drawReactorGate(g,t);}
-  if(crystalActive()){for(const c of crystals){if(!c.collected)drawCrystalToken((c.x+0.5)*T,(c.y+0.5)*T,t,c.type,expansionMotionCalm);}}
-  const chainCharged=chainActive()?chainChargedAtomIndex():-1;
-  // render positions
-  const pos=atoms.map((a,i)=>{
+function sampleBoardMotion(t,a,i,expansionMotionCalm){
     let rx=a.x,ry=a.y;
     if(anim&&Array.isArray(anim.members)){const fm=anim.members.find(m=>m.i===i);if(fm){const p=Math.min(1,(t-anim.t0)/anim.dur),e2=slideEase(p);rx=fm.fx+(fm.tx-fm.fx)*e2;ry=fm.fy+(fm.ty-fm.fy)*e2;}}
     if(anim&&anim.partner&&anim.partner.i===i&&anim.i!==i){
@@ -16223,7 +16291,45 @@ function renderBoard(t){
       const br=board.getBoundingClientRect();gameFeelMovingTrail(a,br.left+(rx+.5)*(br.width/W),br.top+(ry+.5)*(br.height/H),t,anim.d);
     }
     return[(rx+0.5)*T,(ry+0.5+bob)*T];
-  });
+}
+function advanceNativeBoard(t){
+  syncRotatingChamberDomTap();
+  if(anim&&atoms[anim.i])sampleBoardMotion(t,atoms[anim.i],anim.i,false);
+  if(nudge&&t-nudge.t0>=130)nudge=null;
+  if(bounce&&t-bounce.t0>=(mobileGameplayRender()?90:170))bounce=null;
+}
+function renderBoard(t){
+  syncRotatingChamberDomTap();
+  const fastMotion=!!anim&&mobileGameplayRender();
+  // R177: Levels 302–501 now inherit the same interaction-priority rule that makes
+  // the early campaign feel immediate: while an atom is sliding on mobile, secondary
+  // decorative mechanic motion yields to the move. Mechanics remain fully readable,
+  // and their actual activation/teleport/fusion/win FX are untouched.
+  const expansionMotionCalm=advancedCampaignLevelActive()&&mobileGameplayRender()&&!!(anim||movingWallAnimating);
+  bctx.clearRect(0,0,T*W,T*H);
+  bctx.save();
+  drawBoardStatic();
+  // Only genuinely animated grid cells stay on the live layer.
+  if(breakableWalls.size){for(const bw of breakableWalls.values())if(!bw.broken)drawBreakableStone(bw.x*T,bw.y*T,bw.x,bw.y,t);}
+  if(movingWalls.length){for(const w of movingWalls)drawMovingWall(w,t);}
+  if(pressureSystems.length){for(const p of pressureSystems){drawPressurePlate(p,t);drawPressureDoor(p,t);}}
+  if(enzymeGate)drawEnzymeGate(enzymeGate,t,expansionMotionCalm);
+  // Special floor components sit above floor tiles and below atoms.
+  if(oneWayTiles.size){for(const o of oneWayTiles.values())drawOneWayTile(o,t);}
+  if(rotationPads.size){for(const p of rotationPads.values())drawRotationPad(p,t,expansionMotionCalm);}
+  if(riftPairs.size){for(const p of riftPairs.values())drawRiftTile(p,t,expansionMotionCalm);}
+  if(portalPairs.size){for(const p of portalPairs.values())drawPortalTile(p,t,expansionMotionCalm);}
+  if(temporaryBarriers.size){for(const b of temporaryBarriers.values())drawNanoBarrier(b.x,b.y,t,expansionMotionCalm);}
+  if(replicatorLabActive())drawReplicatorChamber(t);
+  if(photonBoostLabActive())drawPhotonPad(t);
+  if(synthesizerLabActive())drawSynthesizerChamber(t);
+  if(repulsorLabActive())drawRepulsorCores(t);
+  if(rotatingChamberLabActive())drawRotatingChamber(t);
+  if(reactorActive()){for(const g of reactorGates)drawReactorGate(g,t);}
+  if(crystalActive()){for(const c of crystals){if(!c.collected)drawCrystalToken((c.x+0.5)*T,(c.y+0.5)*T,t,c.type,expansionMotionCalm);}}
+  const chainCharged=chainActive()?chainChargedAtomIndex():-1;
+  // render positions
+  const pos=atoms.map((a,i)=>sampleBoardMotion(t,a,i,expansionMotionCalm));
   // R88 Fusion group bond — double violet/cyan glow, distinct from sticky/linked.
   if(fusionGroups.length){
     bctx.save();bctx.lineCap='round';bctx.lineJoin='round';
@@ -16610,6 +16716,9 @@ function renderFx(t,dt){
       P({k:'bub',x:innerWidth*0.92,y:innerHeight*0.3,vx:(Math.random()-0.5)*0.4,vy:-0.8,r:1.5+Math.random()*2,c:'#7ef0c0',life:2.4,amb:1});
     }
   }
+  emitParticleBatch(fctx,dt);
+}
+function emitParticleBatch(fctx,dt){
   for(let i=PARTS.length-1;i>=0;i--){
     const p=PARTS[i];p.t+=dt/1000;
     if(p.d&&p.t<p.d)continue;
@@ -16783,16 +16892,17 @@ function cadenceStamp(last,now,every){
 const CADENCE_TOLERANCE_MS=1.15;
 function cadenceDue(now,last,every){return !last||now-last>=Math.max(0,every-CADENCE_TOLERANCE_MS);}
 const ACTIVE_FRAME_MS=1000/60;
+function requestGameFrame(fn){return requestAnimationFrame(fn); }
 function scheduleMainLoop(cadence=ACTIVE_FRAME_MS,syncToDisplay=false){
   if(mainLoopTimer||mainLoopRaf)return;
   // During live motion/particles, stay on the display's own VSync. Heavy board
   // and FX drawing is still cadence-gated to ~60fps, so a 120/144Hz panel does
   // not double GPU work, while 90Hz panels avoid timeout-to-VSync alias jitter.
-  if(syncToDisplay){mainLoopNextDue=0;mainLoopRaf=requestAnimationFrame(loop);return;}
+  if(syncToDisplay){mainLoopNextDue=0;mainLoopRaf=requestGameFrame(loop);return;}
   const now=performance.now(),step=Math.max(16,Number(cadence)||ACTIVE_FRAME_MS);
   if(!mainLoopNextDue||mainLoopNextDue<now-step*2||mainLoopNextDue>now+step*2)mainLoopNextDue=now+step;
   else while(mainLoopNextDue<=now+1)mainLoopNextDue+=step;
-  const launch=()=>{mainLoopTimer=0;mainLoopRaf=requestAnimationFrame(loop);};
+  const launch=()=>{mainLoopTimer=0;mainLoopRaf=requestGameFrame(loop);};
   const delay=Math.max(0,mainLoopNextDue-now-2);
   if(delay>1)mainLoopTimer=setTimeout(launch,delay);else launch();
 }
@@ -16800,7 +16910,7 @@ function wakeMainLoop(){
   if(mainLoopTimer){clearTimeout(mainLoopTimer);mainLoopTimer=0;}
   // Particle bursts can call wakeMainLoop many times in one task. Keep the RAF
   // already queued instead of cancelling/re-registering it for every particle.
-  mainLoopNextDue=0;if(!mainLoopRaf)mainLoopRaf=requestAnimationFrame(loop);
+  mainLoopNextDue=0;if(!mainLoopRaf)mainLoopRaf=requestGameFrame(loop);
 }
 function resetPerformanceSampling(t){
   perfWindowStart=t;perfSampleLastT=t;perfFrames=perfJankFrames=perfVeryJankFrames=0;
@@ -17464,7 +17574,7 @@ window.addEventListener('online',()=>{
 },{passive:true});
 window.addEventListener('offline',()=>setSyncStatus('offline'),{passive:true});
 window.addEventListener('pageshow',()=>{if(navigator.onLine!==false){setTimeout(()=>runConnectivityCloudSync('pageshow'),500);setTimeout(mxRetryPendingDailyClaim,1800);if(scr.splash.classList.contains('on'))setTimeout(maybeClaimDailyLoginReward,2100);}},{passive:true});
-document.addEventListener('touchmove',e=>{if(!e.target.closest('.scrollArea,.settingsScroll,.guideScroll,.modalScroll,.mxUniversalBody,.mtlist,.mxMechanicRail,#bubbleText,input[type=\"range\"],textarea,select'))e.preventDefault();},{passive:false});
+document.addEventListener('touchmove',e=>{if(!e.target.closest('.scrollArea,.settingsScroll,.guideScroll,.modalScroll,.mxUniversalBody,.mtlist,input[type=\"range\"],textarea,select'))e.preventDefault();},{passive:false});
 const MX_NATIVE=!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 // Added 2026-07-26: iOS-specific flag (not just "any native platform"), so we
 // can hide sign-in options that would otherwise force App Store Review
@@ -17509,9 +17619,10 @@ let stableViewportOrientation=stableViewportWidth>stableViewportHeight?'landscap
 let viewportRaf=0,viewportSettleTimer=0;
 function isTextEditing(){const a=document.activeElement;return !!(a&&a.matches&&a.matches('input,textarea,select,[contenteditable="true"]'));}
 function currentViewportSize(){
+  const vv=window.visualViewport;
   return {
     w:Math.max(1,Math.round(window.innerWidth||document.documentElement.clientWidth||stableViewportWidth||360)),
-    h:Math.max(1,Math.round(window.innerHeight||document.documentElement.clientHeight||stableViewportHeight||640))
+    h:Math.max(1,Math.round(Math.min(window.innerHeight||document.documentElement.clientHeight||stableViewportHeight||640,(vv&&vv.height)||Infinity)))
   };
 }
 function applyStableViewport(force){
@@ -17543,12 +17654,10 @@ function scheduleStableViewport(force){
   if(!MX_MOBILE_VIEWPORT_STABLE||widthChanged||orientationChanged){
     clearTimeout(viewportSettleTimer);viewportSettleTimer=0;runViewportUpdate(false);return;
   }
-  // R59: On touch phones, Safari/Chrome can emit continuous height-only
-  // visualViewport changes while browser chrome animates. Re-applying --app-h
-  // on every settled burst makes text/buttons appear to shimmer or blink on
-  // some 120 Hz iPhones. Keep the current app height locked until a real width
-  // or orientation change. Keyboard focus is handled separately below.
-  return;
+  // Settle toolbar changes once; a locked height clips controls when it returns.
+  if(Math.abs(next.h-stableViewportHeight)<24)return;
+  clearTimeout(viewportSettleTimer);
+  viewportSettleTimer=setTimeout(()=>{viewportSettleTimer=0;runViewportUpdate(false);},180);
 }
 applyStableViewport(true);
 window.addEventListener('resize',()=>scheduleStableViewport(false),{passive:true});
@@ -17629,60 +17738,10 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)wakeMainLo
   const bootPrompt=$('#btnBootPlay');if(bootPrompt)bootPrompt.textContent=cp[2];
 
   function beginBootIntro(){
-    studio.classList.remove('on');
-    boot.classList.add('on','bootSequence');
-    bootIntroStartedAt=performance.now();
-    const scrim=$('#bootDarkScrim'),bulb=$('#bootBulbGlow'),playBtn=$('#btnBootPlay');
-    let done=false,playShown=false,revealed=false;
-    function revealScene(){
-      if(revealed)return;revealed=true;
-      boot.classList.add('mxBootChem','mxBootAtoms','mxBootReveal');
-      scrim.classList.add('reveal');
-    }
-    function finishVisuals(){
-      if(done)return;done=true;
-      bulb.classList.remove('preflash','preflash2');
-      bulb.classList.add('on');
-      boot.classList.add('mxBootPower','mxBootChem','mxBootAtoms','mxBootScan','mxBootReveal','bootFinished');
-      revealScene();showPlay();
-    }
-    function playLabCue(){
-      if(startupCuePlayed||!audioGestureSeen)return;
-      startStartupAudio().then(ok=>{if(!ok&&AC&&AC.state==='running'&&!startupCuePlayed){startupCuePlayed=true;SFX.labIntro();}});
-    }
-    function showPlay(){if(playShown)return;playShown=true;playBtn.classList.add('on','breathe');if(AC&&AC.state==='running')SFX.select();}
-    if(audioGestureSeen)playLabCue();
-    if(reduced){finishVisuals();}
-    else{
-      // Relay attempt 1: a tiny tungsten flash, then darkness again.
-      setTimeout(()=>{bulb.classList.remove('preflash2','on');void bulb.offsetWidth;bulb.classList.add('preflash');if(AC&&AC.state==='running')SFX.bulbTick(false);},150);
-      // Relay attempt 2: slightly stronger, still not fully latched.
-      setTimeout(()=>{bulb.classList.remove('preflash');void bulb.offsetWidth;bulb.classList.add('preflash2');if(AC&&AC.state==='running')SFX.bulbTick(true);},340);
-      // Power latches. From here the lab wakes from left to right.
-      setTimeout(()=>{bulb.classList.remove('preflash','preflash2');boot.classList.add('mxBootPower');bulb.classList.add('on');if(AC&&AC.state==='running')SFX.bulbOn();},500);
-      setTimeout(()=>{boot.classList.add('mxBootChem');},690);
-      setTimeout(()=>{boot.classList.add('mxBootAtoms');},850);
-      setTimeout(()=>{boot.classList.add('mxBootScan');},1030);
-      setTimeout(revealScene,1160);
-      setTimeout(finishVisuals,1540);
-    }
-    let bootScrTapAt=0,bootEntered=false;
-    const enterFromBoot=()=>{
-      if(!playShown||bootEntered)return;
-      bootEntered=true;
-      try{SFX.play();}catch(_e){}
-      bootPlay();
-    };
-    // The whole boot screen is the tap target. A tap during the reveal finishes
-    // the choreography; a later tap enters the game. No fragile per-button hitbox.
-    boot.addEventListener('click',e=>{
-      const now=Date.now();
-      if(now-bootScrTapAt<350)return;
-      bootScrTapAt=now;
-      unlock();playLabCue();
-      if(!done){finishVisuals();return;}
-      enterFromBoot();
-    });
+    // V3.4.6: after the studio ident, enter the original menu flow directly.
+    // The boot lamp reveal, its audio cues and second tap gate are not used.
+    boot.classList.remove('on','bootSequence');
+    bootPlay();
   }
 
   function tryUnlockAudio(){
@@ -17697,10 +17756,11 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)wakeMainLo
     studio.classList.remove('ready');
     studio.classList.add('started');
     if(tap)tap.setAttribute('aria-hidden','true');
-    if(AC&&AC.state==='running')SFX.studioIdent();
+    const __wwIntro=window.__MX_STUDIO_INTRO__;
+    if(!__wwIntro&&AC&&AC.state==='running')SFX.studioIdent();
     // Studio ident is deliberately short. The game identity gets the cinematic beat.
-    setTimeout(()=>studio.classList.add('fadeOut'),760);
-    setTimeout(beginBootIntro,1050);
+    setTimeout(()=>studio.classList.add('fadeOut'),__wwIntro?__wwIntro.fade:760);
+    setTimeout(beginBootIntro,__wwIntro?__wwIntro.end:1050);
   }
   function markLogoReady(){
     if(logoReady)return;
@@ -17717,7 +17777,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)wakeMainLo
   studio.addEventListener('pointerdown',e=>{
     e.preventDefault();tryUnlockAudio();
     // iOS iframe storage permission requires the same direct user gesture.
-    if(!MX_NATIVE)void ensureItchPersistentStorage();
+    void ensureItchPersistentStorage();
     startStudio();
   },{passive:false});
   studio.addEventListener('keydown',e=>{
@@ -17733,6 +17793,1939 @@ $('#profileBack').addEventListener('pointerdown',e=>{e.preventDefault();SFX.back
 bindTap('#btnSwitchProfile',e=>{e.preventDefault();SFX.click();openAccountModal();});
 // Fast repeated taps remain available. CSS touch-action: manipulation prevents
 // browser double-tap zoom without swallowing legitimate game input.
+/* MX3D bridge (generated by tools/sync_legacy.py): read access to game state for the Three.js renderer. */
+window.__MX_LEGACY__={get isIOSStandaloneMode(){return isIOSStandaloneMode},set isIOSStandaloneMode(v){isIOSStandaloneMode=v},
+get syncStandaloneEinsteinMode(){return syncStandaloneEinsteinMode},set syncStandaloneEinsteinMode(v){syncStandaloneEinsteinMode=v},
+get LEVELS(){return LEVELS},
+get STORY_CHAPTERS_TR(){return STORY_CHAPTERS_TR},
+get STORY_CHAPTERS_EN(){return STORY_CHAPTERS_EN},
+get STORY_ARC_TR(){return STORY_ARC_TR},
+get STORY_ARC_EN(){return STORY_ARC_EN},
+get STORY_UNIVERSE(){return STORY_UNIVERSE},
+get V2_LOCALIZATION(){return V2_LOCALIZATION},
+get v2Text(){return v2Text},set v2Text(v){v2Text=v},
+get CAMPAIGN_TARGET_LEVELS(){return CAMPAIGN_TARGET_LEVELS},
+get NOBEL_LEVEL_INDEX(){return NOBEL_LEVEL_INDEX},
+get CAMPAIGN_FINAL_LEVEL_INDEX(){return CAMPAIGN_FINAL_LEVEL_INDEX},
+get fullCampaignReady(){return fullCampaignReady},set fullCampaignReady(v){fullCampaignReady=v},
+get ensureFullCampaignReady(){return ensureFullCampaignReady},set ensureFullCampaignReady(v){ensureFullCampaignReady=v},
+get DAILY_CAMPAIGN_LEVEL_COUNT(){return DAILY_CAMPAIGN_LEVEL_COUNT},
+get DAILY_LEVEL_POOL(){return DAILY_LEVEL_POOL},
+get DAILY_EPOCH_SERIAL(){return DAILY_EPOCH_SERIAL},
+get DAILY_ADVANCED_START_INDEX(){return DAILY_ADVANCED_START_INDEX},
+get DAILY_ADVANCED_END_INDEX(){return DAILY_ADVANCED_END_INDEX},
+get DAILY_ADVANCED_CADENCE(){return DAILY_ADVANCED_CADENCE},
+get cloneDailyLevel(){return cloneDailyLevel},set cloneDailyLevel(v){cloneDailyLevel=v},
+get dailyAdvancedMechanicLevelEligible(){return dailyAdvancedMechanicLevelEligible},set dailyAdvancedMechanicLevelEligible(v){dailyAdvancedMechanicLevelEligible=v},
+get certifiedAdvancedDailyChallenge(){return certifiedAdvancedDailyChallenge},set certifiedAdvancedDailyChallenge(v){certifiedAdvancedDailyChallenge=v},
+get certifiedDailyChallenge(){return certifiedDailyChallenge},set certifiedDailyChallenge(v){certifiedDailyChallenge=v},
+get advancedDailyMechanicsActive(){return advancedDailyMechanicsActive},set advancedDailyMechanicsActive(v){advancedDailyMechanicsActive=v},
+get duelAdvancedClassicRoundAllowed(){return duelAdvancedClassicRoundAllowed},set duelAdvancedClassicRoundAllowed(v){duelAdvancedClassicRoundAllowed=v},
+get campaignMechanicsAllowed(){return campaignMechanicsAllowed},set campaignMechanicsAllowed(v){campaignMechanicsAllowed=v},
+get advancedMechanicRuntimeAllowed(){return advancedMechanicRuntimeAllowed},set advancedMechanicRuntimeAllowed(v){advancedMechanicRuntimeAllowed=v},
+get TRACKS(){return TRACKS},
+get MENU_TRACK_INDEX(){return MENU_TRACK_INDEX},
+get TRACK_NAMES(){return TRACK_NAMES},
+get MAX_PROFILES(){return MAX_PROFILES},
+get trackName(){return trackName},set trackName(v){trackName=v},
+get W(){return W},
+get H(){return H},
+get TUT_LEVEL_1(){return TUT_LEVEL_1},
+get TUT_LEVEL_2(){return TUT_LEVEL_2},
+get DIRS(){return DIRS},
+get DIRN_(){return DIRN_},set DIRN_(v){DIRN_=v},
+get DIRAR(){return DIRAR},
+get EL(){return EL},
+get ELINFO_EN(){return ELINFO_EN},
+get ELINFO_TR_TXT(){return ELINFO_TR_TXT},
+get ELINFO_DE_TXT(){return ELINFO_DE_TXT},
+get ELINFO_ES_TXT(){return ELINFO_ES_TXT},
+get ELINFO_PT_TXT(){return ELINFO_PT_TXT},
+get ELINFO_JA_TXT(){return ELINFO_JA_TXT},
+get mergeTxt(){return mergeTxt},set mergeTxt(v){mergeTxt=v},
+get ELINFO_TR(){return ELINFO_TR},
+get ELINFO_DE(){return ELINFO_DE},
+get ELINFO_ES(){return ELINFO_ES},
+get ELINFO_PT(){return ELINFO_PT},
+get ELINFO_JA(){return ELINFO_JA},
+get MOLS_EN(){return MOLS_EN},
+get EXTRA_MOLS_EN(){return EXTRA_MOLS_EN},
+get MOLS_TR_TXT(){return MOLS_TR_TXT},
+get EXTRA_MOLS_TR(){return EXTRA_MOLS_TR},
+get MOLS_TR(){return MOLS_TR},
+get SCIENCE_FACT_FIX_EN(){return SCIENCE_FACT_FIX_EN},
+get SCIENCE_FACT_FIX_TR(){return SCIENCE_FACT_FIX_TR},
+get ELEMENT_NAMES_I18N(){return ELEMENT_NAMES_I18N},
+get moleculeComposition(){return moleculeComposition},set moleculeComposition(v){moleculeComposition=v},
+get localizedCompositionFact(){return localizedCompositionFact},set localizedCompositionFact(v){localizedCompositionFact=v},
+get MOLECULE_NAMES_DE(){return MOLECULE_NAMES_DE},
+get MOLECULE_NAMES_ES(){return MOLECULE_NAMES_ES},
+get MOLECULE_NAMES_PT(){return MOLECULE_NAMES_PT},
+get MOLECULE_NAMES_JA(){return MOLECULE_NAMES_JA},
+get MOLECULE_NAMES_6(){return MOLECULE_NAMES_6},
+get makeLocalizedMoleculeSet(){return makeLocalizedMoleculeSet},set makeLocalizedMoleculeSet(v){makeLocalizedMoleculeSet=v},
+get MOLS_DE(){return MOLS_DE},
+get MOLS_ES(){return MOLS_ES},
+get MOLS_PT(){return MOLS_PT},
+get MOLS_JA(){return MOLS_JA},
+get V2_MOLECULE_NAMES_FR(){return V2_MOLECULE_NAMES_FR},
+get V2_MOLECULE_NAMES_ZH(){return V2_MOLECULE_NAMES_ZH},
+get V2_MOLECULE_NAMES_IT(){return V2_MOLECULE_NAMES_IT},
+get V2_MOLECULE_FACTS_IT(){return V2_MOLECULE_FACTS_IT},
+get V2_ELEMENT_FACTS_IT(){return V2_ELEMENT_FACTS_IT},
+get makeV2MoleculeSet(){return makeV2MoleculeSet},set makeV2MoleculeSet(v){makeV2MoleculeSet=v},
+get makeV2ElementInfo(){return makeV2ElementInfo},set makeV2ElementInfo(v){makeV2ElementInfo=v},
+get MOLS_FR(){return MOLS_FR},
+get MOLS_ZH(){return MOLS_ZH},
+get MOLS_IT(){return MOLS_IT},
+get MOLS_KO(){return MOLS_KO},
+get MOLS_RU(){return MOLS_RU},
+get ELINFO_FR(){return ELINFO_FR},
+get ELINFO_ZH(){return ELINFO_ZH},
+get ELINFO_IT(){return ELINFO_IT},
+get ELINFO_KO(){return ELINFO_KO},
+get ELINFO_RU(){return ELINFO_RU},
+get R94_NEW_MOLS(){return R94_NEW_MOLS},
+get R94_NEW_MOL_NAMES(){return R94_NEW_MOL_NAMES},
+get R94_NEW_MOL_SHORT(){return R94_NEW_MOL_SHORT},
+get R95_NEW_MOLS(){return R95_NEW_MOLS},
+get R95_NEW_MOL_NAMES(){return R95_NEW_MOL_NAMES},
+get R95_NEW_MOL_SHORT(){return R95_NEW_MOL_SHORT},
+get LANG(){return LANG},set LANG(v){LANG=v},
+get R96_NEW_MOLS(){return R96_NEW_MOLS},
+get R96_NEW_MOL_NAMES(){return R96_NEW_MOL_NAMES},
+get R96_NEW_MOL_SHORT(){return R96_NEW_MOL_SHORT},
+get R97_NEW_MOLS(){return R97_NEW_MOLS},
+get R97_NEW_MOL_NAMES(){return R97_NEW_MOL_NAMES},
+get R97_NEW_MOL_SHORT(){return R97_NEW_MOL_SHORT},
+get R98_NEW_MOLS(){return R98_NEW_MOLS},
+get R98_NEW_MOL_NAMES(){return R98_NEW_MOL_NAMES},
+get R98_NEW_MOL_SHORT(){return R98_NEW_MOL_SHORT},
+get R99_NEW_MOLS(){return R99_NEW_MOLS},
+get R99_NEW_MOL_NAMES(){return R99_NEW_MOL_NAMES},
+get R99_NEW_MOL_SHORT(){return R99_NEW_MOL_SHORT},
+get R102_NEW_MOLS(){return R102_NEW_MOLS},
+get R102_NEW_MOL_NAMES(){return R102_NEW_MOL_NAMES},
+get R102_NEW_MOL_SHORT(){return R102_NEW_MOL_SHORT},
+get R103_NEW_MOLS(){return R103_NEW_MOLS},
+get R103_NEW_MOL_NAMES(){return R103_NEW_MOL_NAMES},
+get R103_NEW_MOL_SHORT(){return R103_NEW_MOL_SHORT},
+get R103_MECH_COPY(){return R103_MECH_COPY},
+get R106_NEW_MOLS(){return R106_NEW_MOLS},
+get R106_NEW_MOL_NAMES(){return R106_NEW_MOL_NAMES},
+get R106_NEW_MOL_SHORT(){return R106_NEW_MOL_SHORT},
+get R106_SCIENCE_PREFIX(){return R106_SCIENCE_PREFIX},
+get R109_NEW_MOLS(){return R109_NEW_MOLS},
+get R109_NEW_MOL_NAMES(){return R109_NEW_MOL_NAMES},
+get R109_NEW_MOL_FACT(){return R109_NEW_MOL_FACT},
+get R109B_NEW_MOLS(){return R109B_NEW_MOLS},
+get R109B_NEW_MOL_NAMES(){return R109B_NEW_MOL_NAMES},
+get R109B_NEW_MOL_FACT(){return R109B_NEW_MOL_FACT},
+get R111_NEW_MOLS(){return R111_NEW_MOLS},
+get R111_NEW_MOL_NAMES(){return R111_NEW_MOL_NAMES},
+get R111_NEW_MOL_FACT(){return R111_NEW_MOL_FACT},
+get R112_NEW_MOLS(){return R112_NEW_MOLS},
+get R112_NEW_MOL_NAMES(){return R112_NEW_MOL_NAMES},
+get R112_NEW_MOL_FACT(){return R112_NEW_MOL_FACT},
+get R111_ENZYME_COPY(){return R111_ENZYME_COPY},
+get R106_MECH_COPY(){return R106_MECH_COPY},
+get R113_NEW_MOLS(){return R113_NEW_MOLS},
+get R113_NEW_MOL_NAMES(){return R113_NEW_MOL_NAMES},
+get R113_NEW_MOL_FACT(){return R113_NEW_MOL_FACT},
+get R113_BIO_COPY(){return R113_BIO_COPY},
+get mxFinalizeMoleculeWinData(){return mxFinalizeMoleculeWinData},set mxFinalizeMoleculeWinData(v){mxFinalizeMoleculeWinData=v},
+get MOLS(){return MOLS},set MOLS(v){MOLS=v},
+get ELINFO(){return ELINFO},set ELINFO(v){ELINFO=v},
+get TIER_BG(){return TIER_BG},
+get EXPANSION_BG(){return EXPANSION_BG},
+get POST_NOBEL_VISUALS(){return POST_NOBEL_VISUALS},
+get postNobelVisualSpec(){return postNobelVisualSpec},set postNobelVisualSpec(v){postNobelVisualSpec=v},
+get expansionBackgroundSpec(){return expansionBackgroundSpec},set expansionBackgroundSpec(v){expansionBackgroundSpec=v},
+get expansionBackgroundUri(){return expansionBackgroundUri},set expansionBackgroundUri(v){expansionBackgroundUri=v},
+get EXPANSION_STORY_ART(){return EXPANSION_STORY_ART},
+get EXPANSION_FINAL_EPILOGUE_ART(){return EXPANSION_FINAL_EPILOGUE_ART},
+get EXPANSION_STORY_PANEL_ART(){return EXPANSION_STORY_PANEL_ART},
+get expansionStoryPanelArt(){return expansionStoryPanelArt},set expansionStoryPanelArt(v){expansionStoryPanelArt=v},
+get expansionStoryArt(){return expansionStoryArt},set expansionStoryArt(v){expansionStoryArt=v},
+get EXPANSION_STORY_CHECKPOINTS(){return EXPANSION_STORY_CHECKPOINTS},
+get expansionStoryCheckpoint(){return expansionStoryCheckpoint},set expansionStoryCheckpoint(v){expansionStoryCheckpoint=v},
+get TIER_ACCENT(){return TIER_ACCENT},
+get mixHex(){return mixHex},set mixHex(v){mixHex=v},
+get SPEEDRUN_LEVELS(){return SPEEDRUN_LEVELS},
+get DIPLOMAS(){return DIPLOMAS},
+get trainingAchievementCount(){return trainingAchievementCount},set trainingAchievementCount(v){trainingAchievementCount=v},
+get allTrainingAchievementsComplete(){return allTrainingAchievementsComplete},set allTrainingAchievementsComplete(v){allTrainingAchievementsComplete=v},
+get ACHV(){return ACHV},
+get ACHV_RP(){return ACHV_RP},
+get checkAchievementsSilent(){return checkAchievementsSilent},set checkAchievementsSilent(v){checkAchievementsSilent=v},
+get checkAchievements(){return checkAchievements},set checkAchievements(v){checkAchievements=v},
+get tierOf(){return tierOf},set tierOf(v){tierOf=v},
+get curBgTier(){return curBgTier},set curBgTier(v){curBgTier=v},
+get curBgKey(){return curBgKey},set curBgKey(v){curBgKey=v},
+get bgActive(){return bgActive},set bgActive(v){bgActive=v},
+get setBgForTier(){return setBgForTier},set setBgForTier(v){setBgForTier=v},
+get resetBackgroundForNewGame(){return resetBackgroundForNewGame},set resetBackgroundForNewGame(v){resetBackgroundForNewGame=v},
+get tipOf(){return tipOf},set tipOf(v){tipOf=v},
+get LN_EN(){return LN_EN},
+get LN_DE(){return LN_DE},
+get LN_ES(){return LN_ES},
+get LN_PT(){return LN_PT},
+get LN_JA(){return LN_JA},
+get LN_TR(){return LN_TR},
+get v2DeepCopy(){return v2DeepCopy},set v2DeepCopy(v){v2DeepCopy=v},
+get LN_FR(){return LN_FR},
+get LN_ZH(){return LN_ZH},
+get LN_IT(){return LN_IT},
+get LN(){return LN},set LN(v){LN=v},
+get rnd(){return rnd},
+get SUPPORTED_LANGS(){return SUPPORTED_LANGS},
+get LANGUAGE_PREF_KEY(){return LANGUAGE_PREF_KEY},
+get normalizeLang(){return normalizeLang},set normalizeLang(v){normalizeLang=v},
+get contentLang(){return contentLang},set contentLang(v){contentLang=v},
+get readDeviceLanguagePreference(){return readDeviceLanguagePreference},set readDeviceLanguagePreference(v){readDeviceLanguagePreference=v},
+get detectedDeviceLanguage(){return detectedDeviceLanguage},set detectedDeviceLanguage(v){detectedDeviceLanguage=v},
+get rememberDeviceLanguagePreference(){return rememberDeviceLanguagePreference},set rememberDeviceLanguagePreference(v){rememberDeviceLanguagePreference=v},
+get preferredProfileLanguage(){return preferredProfileLanguage},set preferredProfileLanguage(v){preferredProfileLanguage=v},
+get R114_NEW_MOLS(){return R114_NEW_MOLS},
+get R114_NEW_MOL_NAMES(){return R114_NEW_MOL_NAMES},
+get R114_GRAND_FACT(){return R114_GRAND_FACT},
+get R115_MASTERY_FACT(){return R115_MASTERY_FACT},
+get R115_NEW_MOLS(){return R115_NEW_MOLS},
+get R115_NEW_MOL_NAMES(){return R115_NEW_MOL_NAMES},
+get R116_ENDGAME_FACT(){return R116_ENDGAME_FACT},
+get R116_NEW_MOLS(){return R116_NEW_MOLS},
+get R116_NEW_MOL_NAMES(){return R116_NEW_MOL_NAMES},
+get R133_ENDGAME_TARGETS(){return R133_ENDGAME_TARGETS},
+get R134_SEQUENTIAL_MOLS(){return R134_SEQUENTIAL_MOLS},
+get R143_SEQ_CHAPTER_LABELS(){return R143_SEQ_CHAPTER_LABELS},
+get R143_SEQ_FACT(){return R143_SEQ_FACT},
+get r143SequentialChapterIndex(){return r143SequentialChapterIndex},set r143SequentialChapterIndex(v){r143SequentialChapterIndex=v},
+get r135ElementPalette(){return r135ElementPalette},set r135ElementPalette(v){r135ElementPalette=v},
+get R140_L368_H2SO4(){return R140_L368_H2SO4},
+get R140_L368_NAMES(){return R140_L368_NAMES},
+get R140_L368_FACTS(){return R140_L368_FACTS},
+get R257_REMIX_V_MOLS(){return R257_REMIX_V_MOLS},
+get R259_REMIX_VII_MOLS(){return R259_REMIX_VII_MOLS},
+get R258_REMIX_VI_MOLS(){return R258_REMIX_VI_MOLS},
+get R260_REMIX_VIII_MOLS(){return R260_REMIX_VIII_MOLS},
+get R261_ENDGAME_RAMP_IX_MOLS(){return R261_ENDGAME_RAMP_IX_MOLS},
+get R248_CROSSOVER_MOLS(){return R248_CROSSOVER_MOLS},
+get R249_MASTERY_MOLS(){return R249_MASTERY_MOLS},
+get R250_VARIANCE_MOLS(){return R250_VARIANCE_MOLS},
+get R251_RELAY_MOLS(){return R251_RELAY_MOLS},
+get R252_DIVERSITY_MOLS(){return R252_DIVERSITY_MOLS},
+get R262_ENDGAME_ASCENT_I_MOLS(){return R262_ENDGAME_ASCENT_I_MOLS},
+get R266_MASTER_THRESHOLD_I_MOLS(){return R266_MASTER_THRESHOLD_I_MOLS},
+get R267_MASTER_LAB_I_MOLS(){return R267_MASTER_LAB_I_MOLS},
+get R268_MASTER_LAB_II_MOLS(){return R268_MASTER_LAB_II_MOLS},
+get R269_MASTER_LAB_III_MOLS(){return R269_MASTER_LAB_III_MOLS},
+get R265_ENDGAME_ASCENT_IV_MOLS(){return R265_ENDGAME_ASCENT_IV_MOLS},
+get R264_ENDGAME_ASCENT_III_MOLS(){return R264_ENDGAME_ASCENT_III_MOLS},
+get R263_ENDGAME_ASCENT_II_MOLS(){return R263_ENDGAME_ASCENT_II_MOLS},
+get R256_REMIX_IV_MOLS(){return R256_REMIX_IV_MOLS},
+get R270_MASTER_LAB_IV_GAUNTLET_MOLS(){return R270_MASTER_LAB_IV_GAUNTLET_MOLS},
+get R271_GRANDMASTER_FINAL_MOLS(){return R271_GRANDMASTER_FINAL_MOLS},
+get I18N(){return I18N},
+get makeV2I18nPack(){return makeV2I18nPack},set makeV2I18nPack(v){makeV2I18nPack=v},
+get COMPACT_BUTTON_COPY(){return COMPACT_BUTTON_COPY},
+get R146_CLARITY_COPY(){return R146_CLARITY_COPY},
+get FUSION_MECHANIC_COPY(){return FUSION_MECHANIC_COPY},
+get ROTATION_MECHANIC_COPY(){return ROTATION_MECHANIC_COPY},
+get R150_UNSTABLE_COPY(){return R150_UNSTABLE_COPY},
+get R180_CHAIN_COPY(){return R180_CHAIN_COPY},
+get R234_REPLICATOR_COPY(){return R234_REPLICATOR_COPY},
+get R235_PHOTON_COPY(){return R235_PHOTON_COPY},
+get R237_SYNTHESIZER_COPY(){return R237_SYNTHESIZER_COPY},
+get R238_REPULSOR_COPY(){return R238_REPULSOR_COPY},
+get R240_ROTATING_CHAMBER_COPY(){return R240_ROTATING_CHAMBER_COPY},
+get LN_RU(){return LN_RU},
+get ml(){return ml},set ml(v){ml=v},
+get playerFallbackLabel(){return playerFallbackLabel},set playerFallbackLabel(v){playerFallbackLabel=v},
+get comboLabel(){return comboLabel},set comboLabel(v){comboLabel=v},
+get secondsShortLabel(){return secondsShortLabel},set secondsShortLabel(v){secondsShortLabel=v},
+get favoriteAriaLabel(){return favoriteAriaLabel},set favoriteAriaLabel(v){favoriteAriaLabel=v},
+get localeCode(){return localeCode},set localeCode(v){localeCode=v},
+get t(){return t},set t(v){t=v},
+get POST_NOBEL_CAREER(){return POST_NOBEL_CAREER},
+get nobelPermanentTitle(){return nobelPermanentTitle},set nobelPermanentTitle(v){nobelPermanentTitle=v},
+get postNobelCareerAt(){return postNobelCareerAt},set postNobelCareerAt(v){postNobelCareerAt=v},
+get nextPostNobelCareer(){return nextPostNobelCareer},set nextPostNobelCareer(v){nextPostNobelCareer=v},
+get postNobelCareerNextHtml(){return postNobelCareerNextHtml},set postNobelCareerNextHtml(v){postNobelCareerNextHtml=v},
+get careerRankDisplay(){return careerRankDisplay},set careerRankDisplay(v){careerRankDisplay=v},
+get claimPostNobelCareer(){return claimPostNobelCareer},set claimPostNobelCareer(v){claimPostNobelCareer=v},
+get postNobelCareerCelebration(){return postNobelCareerCelebration},set postNobelCareerCelebration(v){postNobelCareerCelebration=v},
+get SKEY(){return SKEY},
+get LEGACY_SKEY(){return LEGACY_SKEY},
+get PKEY(){return PKEY},
+get LEGACY_PKEY(){return LEGACY_PKEY},
+get PROFILE_BACKUP_KEY(){return PROFILE_BACKUP_KEY},
+get readProfileStore(){return readProfileStore},set readProfileStore(v){readProfileStore=v},
+get isIOSWebDevice(){return isIOSWebDevice},set isIOSWebDevice(v){isIOSWebDevice=v},
+get externalMusicMode(){return externalMusicMode},set externalMusicMode(v){externalMusicMode=v},
+get defaultSave(){return defaultSave},set defaultSave(v){defaultSave=v},
+get COIN_EARN_KEY(){return COIN_EARN_KEY},
+get COIN_SPEND_KEY(){return COIN_SPEND_KEY},
+get HINT_ESCROW_STORAGE_VERSION(){return HINT_ESCROW_STORAGE_VERSION},
+get hintEscrowStorageKeyForSave(){return hintEscrowStorageKeyForSave},set hintEscrowStorageKeyForSave(v){hintEscrowStorageKeyForSave=v},
+get beginHintEscrow(){return beginHintEscrow},set beginHintEscrow(v){beginHintEscrow=v},
+get clearHintEscrow(){return clearHintEscrow},set clearHintEscrow(v){clearHintEscrow=v},
+get LAB_THEME_STAMP_KEY(){return LAB_THEME_STAMP_KEY},
+get QUANTUM_DAY_KEY(){return QUANTUM_DAY_KEY},
+get LAB_THEME_CODES(){return LAB_THEME_CODES},
+get LAB_THEME_NAMES(){return LAB_THEME_NAMES},
+get utcEpochDay(){return utcEpochDay},set utcEpochDay(v){utcEpochDay=v},
+get labThemeStamp(){return labThemeStamp},set labThemeStamp(v){labThemeStamp=v},
+get setSyncedLabTheme(){return setSyncedLabTheme},set setSyncedLabTheme(v){setSyncedLabTheme=v},
+get syncedLabTheme(){return syncedLabTheme},set syncedLabTheme(v){syncedLabTheme=v},
+get researchMapSum(){return researchMapSum},set researchMapSum(v){researchMapSum=v},
+get ensureCoinLedger(){return ensureCoinLedger},set ensureCoinLedger(v){ensureCoinLedger=v},
+get coinBalance(){return coinBalance},set coinBalance(v){coinBalance=v},
+get addCoins(){return addCoins},set addCoins(v){addCoins=v},
+get spendCoins(){return spendCoins},set spendCoins(v){spendCoins=v},
+get genProfileId(){return genProfileId},set genProfileId(v){genProfileId=v},
+get localDayId(){return localDayId},set localDayId(v){localDayId=v},
+get FAIR_COMPETITION_START_UTC(){return FAIR_COMPETITION_START_UTC},
+get utcDayId(){return utcDayId},set utcDayId(v){utcDayId=v},
+get utcMonthId(){return utcMonthId},set utcMonthId(v){utcMonthId=v},
+get utcWeekId(){return utcWeekId},set utcWeekId(v){utcWeekId=v},
+get previousUtcDayId(){return previousUtcDayId},set previousUtcDayId(v){previousUtcDayId=v},
+get previousUtcWeekId(){return previousUtcWeekId},set previousUtcWeekId(v){previousUtcWeekId=v},
+get previousUtcMonthId(){return previousUtcMonthId},set previousUtcMonthId(v){previousUtcMonthId=v},
+get DUEL_START_RATING(){return DUEL_START_RATING},
+get DUEL_LEAGUES(){return DUEL_LEAGUES},
+get DUEL_FRAMES(){return DUEL_FRAMES},
+get DUEL_TITLES(){return DUEL_TITLES},
+get LEGACY_DYN6(){return LEGACY_DYN6},
+get dyn6(){return dyn6},set dyn6(v){dyn6=v},
+get duelTitleRows(){return duelTitleRows},set duelTitleRows(v){duelTitleRows=v},
+get duelLeagueForRating(){return duelLeagueForRating},set duelLeagueForRating(v){duelLeagueForRating=v},
+get duelLeagueIndex(){return duelLeagueIndex},set duelLeagueIndex(v){duelLeagueIndex=v},
+get duelLeagueName(){return duelLeagueName},set duelLeagueName(v){duelLeagueName=v},
+get duelReceiptOutcome(){return duelReceiptOutcome},set duelReceiptOutcome(v){duelReceiptOutcome=v},
+get duelReceiptTime(){return duelReceiptTime},set duelReceiptTime(v){duelReceiptTime=v},
+get duelStatsFromReceipts(){return duelStatsFromReceipts},set duelStatsFromReceipts(v){duelStatsFromReceipts=v},
+get unlockDuelReward(){return unlockDuelReward},set unlockDuelReward(v){unlockDuelReward=v},
+get ensureDuelRankState(){return ensureDuelRankState},set ensureDuelRankState(v){ensureDuelRankState=v},
+get activeDuelFrame(){return activeDuelFrame},set activeDuelFrame(v){activeDuelFrame=v},
+get activeDuelTitle(){return activeDuelTitle},set activeDuelTitle(v){activeDuelTitle=v},
+get duelPublicStyle(){return duelPublicStyle},set duelPublicStyle(v){duelPublicStyle=v},
+get syncResearchPeriods(){return syncResearchPeriods},set syncResearchPeriods(v){syncResearchPeriods=v},
+get addResearchPoints(){return addResearchPoints},set addResearchPoints(v){addResearchPoints=v},
+get legacyLevelRP(){return legacyLevelRP},set legacyLevelRP(v){legacyLevelRP=v},
+get recalcResearchFromProgress(){return recalcResearchFromProgress},set recalcResearchFromProgress(v){recalcResearchFromProgress=v},
+get mxProgressMap(){return mxProgressMap},set mxProgressMap(v){mxProgressMap=v},
+get repairPostNobelCompletionStars(){return repairPostNobelCompletionStars},set repairPostNobelCompletionStars(v){repairPostNobelCompletionStars=v},
+get ensureResearchState(){return ensureResearchState},set ensureResearchState(v){ensureResearchState=v},
+get scoreMoveBonus(){return scoreMoveBonus},set scoreMoveBonus(v){scoreMoveBonus=v},
+get scoreTimeBonus(){return scoreTimeBonus},set scoreTimeBonus(v){scoreTimeBonus=v},
+get campaignResearchScore(){return campaignResearchScore},set campaignResearchScore(v){campaignResearchScore=v},
+get dailyResearchScore(){return dailyResearchScore},set dailyResearchScore(v){dailyResearchScore=v},
+get awardLevelResearch(){return awardLevelResearch},set awardLevelResearch(v){awardLevelResearch=v},
+get awardDailyResearch(){return awardDailyResearch},set awardDailyResearch(v){awardDailyResearch=v},
+get profiles(){return profiles},set profiles(v){profiles=v},
+get lastPersistedProfileText(){return lastPersistedProfileText},set lastPersistedProfileText(v){lastPersistedProfileText=v},
+get localSaveFailed(){return localSaveFailed},set localSaveFailed(v){localSaveFailed=v},
+get lastProfile(){return lastProfile},set lastProfile(v){lastProfile=v},
+get curProfile(){return curProfile},set curProfile(v){curProfile=v},
+get save(){return save},set save(v){save=v},
+get profileContextEpoch(){return profileContextEpoch},set profileContextEpoch(v){profileContextEpoch=v},
+get accountContextEpoch(){return accountContextEpoch},set accountContextEpoch(v){accountContextEpoch=v},
+get currentCloudAuthUid(){return currentCloudAuthUid},set currentCloudAuthUid(v){currentCloudAuthUid=v},
+get captureCloudOperationContext(){return captureCloudOperationContext},set captureCloudOperationContext(v){captureCloudOperationContext=v},
+get cloudOperationContextIsCurrent(){return cloudOperationContextIsCurrent},set cloudOperationContextIsCurrent(v){cloudOperationContextIsCurrent=v},
+get saveResultWasSkipped(){return saveResultWasSkipped},set saveResultWasSkipped(v){saveResultWasSkipped=v},
+get ACCOUNT_PROGRESS_VAULT_PREFIX(){return ACCOUNT_PROGRESS_VAULT_PREFIX},
+get currentPermanentAccountUid(){return currentPermanentAccountUid},set currentPermanentAccountUid(v){currentPermanentAccountUid=v},
+get accountProgressVaultKey(){return accountProgressVaultKey},set accountProgressVaultKey(v){accountProgressVaultKey=v},
+get readAccountProgressVault(){return readAccountProgressVault},set readAccountProgressVault(v){readAccountProgressVault=v},
+get writeAccountProgressVault(){return writeAccountProgressVault},set writeAccountProgressVault(v){writeAccountProgressVault=v},
+get mergeAccountProgressVault(){return mergeAccountProgressVault},set mergeAccountProgressVault(v){mergeAccountProgressVault=v},
+get showLocalSaveStatus(){return showLocalSaveStatus},set showLocalSaveStatus(v){showLocalSaveStatus=v},
+get persistAll(){return persistAll},set persistAll(v){persistAll=v},
+get persistLocalOnly(){return persistLocalOnly},set persistLocalOnly(v){persistLocalOnly=v},
+get persist(){return persist},set persist(v){persist=v},
+get AC(){return AC},set AC(v){AC=v},
+get masterG(){return masterG},set masterG(v){masterG=v},
+get musicG(){return musicG},set musicG(v){musicG=v},
+get sfxG(){return sfxG},set sfxG(v){sfxG=v},
+get voiceG(){return voiceG},set voiceG(v){voiceG=v},
+get voiceCueG(){return voiceCueG},set voiceCueG(v){voiceCueG=v},
+get musicMediaSrc(){return musicMediaSrc},set musicMediaSrc(v){musicMediaSrc=v},
+get startupMediaSrc(){return startupMediaSrc},set startupMediaSrc(v){startupMediaSrc=v},
+get voiceMediaSrc(){return voiceMediaSrc},set voiceMediaSrc(v){voiceMediaSrc=v},
+get noiseB(){return noiseB},set noiseB(v){noiseB=v},
+get STARTUP_AUDIO_URL(){return STARTUP_AUDIO_URL},
+get startupAudio(){return startupAudio},
+get musicAudio(){return musicAudio},
+get musicDuck(){return musicDuck},set musicDuck(v){musicDuck=v},
+get musicFadeToken(){return musicFadeToken},set musicFadeToken(v){musicFadeToken=v},
+get musicTrimIndex(){return musicTrimIndex},set musicTrimIndex(v){musicTrimIndex=v},
+get MUSIC_TRACK_TRIM(){return MUSIC_TRACK_TRIM},
+get currentMusicTrim(){return currentMusicTrim},set currentMusicTrim(v){currentMusicTrim=v},
+get startupAudioStarted(){return startupAudioStarted},set startupAudioStarted(v){startupAudioStarted=v},
+get startupAudioFailed(){return startupAudioFailed},set startupAudioFailed(v){startupAudioFailed=v},
+get startupCuePlayed(){return startupCuePlayed},set startupCuePlayed(v){startupCuePlayed=v},
+get audioSessionConfigured(){return audioSessionConfigured},set audioSessionConfigured(v){audioSessionConfigured=v},
+get configureAudioSession(){return configureAudioSession},set configureAudioSession(v){configureAudioSession=v},
+get stopAllGameAudio(){return stopAllGameAudio},set stopAllGameAudio(v){stopAllGameAudio=v},
+get syncExternalMusicMode(){return syncExternalMusicMode},set syncExternalMusicMode(v){syncExternalMusicMode=v},
+get audioGestureSeen(){return audioGestureSeen},set audioGestureSeen(v){audioGestureSeen=v},
+get audioPrimed(){return audioPrimed},set audioPrimed(v){audioPrimed=v},
+get bootIntroStartedAt(){return bootIntroStartedAt},set bootIntroStartedAt(v){bootIntroStartedAt=v},
+get bootPlayBusy(){return bootPlayBusy},set bootPlayBusy(v){bootPlayBusy=v},
+get clampAudio(){return clampAudio},set clampAudio(v){clampAudio=v},
+get targetMusicVolume(){return targetMusicVolume},set targetMusicVolume(v){targetMusicVolume=v},
+get duckMusic(){return duckMusic},set duckMusic(v){duckMusic=v},
+get setGainNow(){return setGainNow},set setGainNow(v){setGainNow=v},
+get applyVol(){return applyVol},set applyVol(v){applyVol=v},
+get ac(){return ac},set ac(v){ac=v},
+get now(){return now},
+get startStartupAudio(){return startStartupAudio},set startStartupAudio(v){startStartupAudio=v},
+get stopStartupAudio(){return stopStartupAudio},set stopStartupAudio(v){stopStartupAudio=v},
+get env(){return env},set env(v){env=v},
+get osc(){return osc},set osc(v){osc=v},
+get nz(){return nz},set nz(v){nz=v},
+get tone(){return tone},set tone(v){tone=v},
+get sfxGateTimes(){return sfxGateTimes},
+get sfxAllowed(){return sfxAllowed},set sfxAllowed(v){sfxAllowed=v},
+get premiumStartupCue(){return premiumStartupCue},set premiumStartupCue(v){premiumStartupCue=v},
+get SFX(){return SFX},
+get VOICE_BASE(){return VOICE_BASE},
+get VOICE_SPRITE_EN(){return VOICE_SPRITE_EN},
+get VOICE_CUE_GAIN(){return VOICE_CUE_GAIN},
+get NEW_EDWARD_VOICE_GAIN(){return NEW_EDWARD_VOICE_GAIN},
+get voiceCueGainFor(){return voiceCueGainFor},set voiceCueGainFor(v){voiceCueGainFor=v},
+get setVoiceCueGain(){return setVoiceCueGain},set setVoiceCueGain(v){setVoiceCueGain=v},
+get VOICE_PACKS(){return VOICE_PACKS},
+get SILENT_VOICE_PACK(){return SILENT_VOICE_PACK},
+get activeVoicePack(){return activeVoicePack},set activeVoicePack(v){activeVoicePack=v},
+get VOICE_BANK(){return VOICE_BANK},
+get voiceFallbackUrl(){return voiceFallbackUrl},set voiceFallbackUrl(v){voiceFallbackUrl=v},
+get voiceFallback(){return voiceFallback},
+get activeVoice(){return activeVoice},set activeVoice(v){activeVoice=v},
+get activeVoiceSource(){return activeVoiceSource},set activeVoiceSource(v){activeVoiceSource=v},
+get voiceFallbackTimer(){return voiceFallbackTimer},set voiceFallbackTimer(v){voiceFallbackTimer=v},
+get voiceFallbackPrimed(){return voiceFallbackPrimed},set voiceFallbackPrimed(v){voiceFallbackPrimed=v},
+get voiceSpriteBuffer(){return voiceSpriteBuffer},set voiceSpriteBuffer(v){voiceSpriteBuffer=v},
+get voiceSpriteBufferUrl(){return voiceSpriteBufferUrl},set voiceSpriteBufferUrl(v){voiceSpriteBufferUrl=v},
+get voiceSpriteLoad(){return voiceSpriteLoad},set voiceSpriteLoad(v){voiceSpriteLoad=v},
+get voiceSpriteLoadUrl(){return voiceSpriteLoadUrl},set voiceSpriteLoadUrl(v){voiceSpriteLoadUrl=v},
+get voicePlaying(){return voicePlaying},set voicePlaying(v){voicePlaying=v},
+get lastVoiceAt(){return lastVoiceAt},set lastVoiceAt(v){lastVoiceAt=v},
+get lastVoiceName(){return lastVoiceName},set lastVoiceName(v){lastVoiceName=v},
+get voiceQueue(){return voiceQueue},
+get voiceShuffleBags(){return voiceShuffleBags},
+get speechPlaybackArmed(){return speechPlaybackArmed},set speechPlaybackArmed(v){speechPlaybackArmed=v},
+get voiceEnabled(){return voiceEnabled},set voiceEnabled(v){voiceEnabled=v},
+get decodeVoiceBuffer(){return decodeVoiceBuffer},set decodeVoiceBuffer(v){decodeVoiceBuffer=v},
+get syncVoiceLanguage(){return syncVoiceLanguage},set syncVoiceLanguage(v){syncVoiceLanguage=v},
+get loadVoiceSprite(){return loadVoiceSprite},set loadVoiceSprite(v){loadVoiceSprite=v},
+get primeVoiceFallback(){return primeVoiceFallback},set primeVoiceFallback(v){primeVoiceFallback=v},
+get preloadVoiceBank(){return preloadVoiceBank},set preloadVoiceBank(v){preloadVoiceBank=v},
+get shuffledVoiceName(){return shuffledVoiceName},set shuffledVoiceName(v){shuffledVoiceName=v},
+get clearActiveVoice(){return clearActiveVoice},set clearActiveVoice(v){clearActiveVoice=v},
+get finishCharacterVoice(){return finishCharacterVoice},set finishCharacterVoice(v){finishCharacterVoice=v},
+get stopCharacterVoice(){return stopCharacterVoice},set stopCharacterVoice(v){stopCharacterVoice=v},
+get ensureFallbackMetadata(){return ensureFallbackMetadata},set ensureFallbackMetadata(v){ensureFallbackMetadata=v},
+get playFallbackSegment(){return playFallbackSegment},set playFallbackSegment(v){playFallbackSegment=v},
+get drainVoiceQueue(){return drainVoiceQueue},set drainVoiceQueue(v){drainVoiceQueue=v},
+get VOICE_EVENT_OVERRIDES(){return VOICE_EVENT_OVERRIDES},
+get VOICE_PARITY_BANK_EN(){return VOICE_PARITY_BANK_EN},
+get VOICE_PARITY_BANK_LOCALIZED(){return VOICE_PARITY_BANK_LOCALIZED},
+get semanticVoiceBank(){return semanticVoiceBank},set semanticVoiceBank(v){semanticVoiceBank=v},
+get completionVoiceEvent(){return completionVoiceEvent},set completionVoiceEvent(v){completionVoiceEvent=v},
+get playCharacterVoice(){return playCharacterVoice},set playCharacterVoice(v){playCharacterVoice=v},
+get maybeVoice(){return maybeVoice},set maybeVoice(v){maybeVoice=v},
+get menuVoiceTimer(){return menuVoiceTimer},set menuVoiceTimer(v){menuVoiceTimer=v},
+get menuVoiceToken(){return menuVoiceToken},set menuVoiceToken(v){menuVoiceToken=v},
+get menuVoiceLastAt(){return menuVoiceLastAt},set menuVoiceLastAt(v){menuVoiceLastAt=v},
+get isMenuVoiceEvent(){return isMenuVoiceEvent},set isMenuVoiceEvent(v){isMenuVoiceEvent=v},
+get cancelPendingMenuVoice(){return cancelPendingMenuVoice},set cancelPendingMenuVoice(v){cancelPendingMenuVoice=v},
+get menuProfileEstablished(){return menuProfileEstablished},set menuProfileEstablished(v){menuProfileEstablished=v},
+get scheduleMainMenuVoice(){return scheduleMainMenuVoice},set scheduleMainMenuVoice(v){scheduleMainMenuVoice=v},
+get MUS(){return MUS},
+get nearWinPulseTimer(){return nearWinPulseTimer},set nearWinPulseTimer(v){nearWinPulseTimer=v},
+get nearWinPulseActive(){return nearWinPulseActive},set nearWinPulseActive(v){nearWinPulseActive=v},
+get nearWinPulseToken(){return nearWinPulseToken},set nearWinPulseToken(v){nearWinPulseToken=v},
+get playNearWinPulse(){return playNearWinPulse},set playNearWinPulse(v){playNearWinPulse=v},
+get startNearWinLayer(){return startNearWinLayer},set startNearWinLayer(v){startNearWinLayer=v},
+get stopNearWinLayer(){return stopNearWinLayer},set stopNearWinLayer(v){stopNearWinLayer=v},
+get setIntensity(){return setIntensity},set setIntensity(v){setIntensity=v},
+get MP(){return MP},
+get MUSIC_SHUFFLE_KEY(){return MUSIC_SHUFFLE_KEY},
+get musicBag(){return musicBag},set musicBag(v){musicBag=v},
+get musicLast(){return musicLast},set musicLast(v){musicLast=v},
+get saveMusicShuffle(){return saveMusicShuffle},set saveMusicShuffle(v){saveMusicShuffle=v},
+get randomTrackIdx(){return randomTrackIdx},set randomTrackIdx(v){randomTrackIdx=v},
+get rememberMusicTrack(){return rememberMusicTrack},set rememberMusicTrack(v){rememberMusicTrack=v},
+get trackUrl(){return trackUrl},set trackUrl(v){trackUrl=v},
+get isCurrentTrack(){return isCurrentTrack},set isCurrentTrack(v){isCurrentTrack=v},
+get setMusicTrack(){return setMusicTrack},set setMusicTrack(v){setMusicTrack=v},
+get playTrack(){return playTrack},set playTrack(v){playTrack=v},
+get setTheme(){return setTheme},set setTheme(v){setTheme=v},
+get bootDone(){return bootDone},set bootDone(v){bootDone=v},
+get musicStart(){return musicStart},set musicStart(v){musicStart=v},
+get musKick(){return musKick},set musKick(v){musKick=v},
+get fadeMusicDuck(){return fadeMusicDuck},set fadeMusicDuck(v){fadeMusicDuck=v},
+get duck(){return duck},set duck(v){duck=v},
+get MSND(){return MSND},
+get jingle(){return jingle},set jingle(v){jingle=v},
+get mxFxQuality(){return mxFxQuality},set mxFxQuality(v){mxFxQuality=v},
+get nativeFinish(){return nativeFinish},set nativeFinish(v){nativeFinish=v},
+get nativeVictory(){return nativeVictory},set nativeVictory(v){nativeVictory=v},
+get clearMoleculeCompletionFx(){return clearMoleculeCompletionFx},set clearMoleculeCompletionFx(v){clearMoleculeCompletionFx=v},
+get showMoleculeCompletionFx(){return showMoleculeCompletionFx},set showMoleculeCompletionFx(v){showMoleculeCompletionFx=v},
+get installCompletionCinematicStyles(){return installCompletionCinematicStyles},set installCompletionCinematicStyles(v){installCompletionCinematicStyles=v},
+get lastBondLine(){return lastBondLine},set lastBondLine(v){lastBondLine=v},
+get prevB(){return prevB},set prevB(v){prevB=v},
+get bondsMatched(){return bondsMatched},set bondsMatched(v){bondsMatched=v},
+get mxReactionStreak(){return mxReactionStreak},set mxReactionStreak(v){mxReactionStreak=v},
+get mxReactionAt(){return mxReactionAt},set mxReactionAt(v){mxReactionAt=v},
+get showReactionCallout(){return showReactionCallout},set showReactionCallout(v){showReactionCallout=v},
+get showFinalWow(){return showFinalWow},set showFinalWow(v){showFinalWow=v},
+get wallBreakDustFx(){return wallBreakDustFx},set wallBreakDustFx(v){wallBreakDustFx=v},
+get elementReactionPalette(){return elementReactionPalette},set elementReactionPalette(v){elementReactionPalette=v},
+get bondReactionVfx(){return bondReactionVfx},set bondReactionVfx(v){bondReactionVfx=v},
+get goalLastMoveSignal(){return goalLastMoveSignal},set goalLastMoveSignal(v){goalLastMoveSignal=v},
+get deadlockVisualActive(){return deadlockVisualActive},set deadlockVisualActive(v){deadlockVisualActive=v},
+get setDeadlockVisual(){return setDeadlockVisual},set setDeadlockVisual(v){setDeadlockVisual=v},
+get setGoalLastMoveSignal(){return setGoalLastMoveSignal},set setGoalLastMoveSignal(v){setGoalLastMoveSignal=v},
+get refreshGoalLastMoveSignal(){return refreshGoalLastMoveSignal},set refreshGoalLastMoveSignal(v){refreshGoalLastMoveSignal=v},
+get updateIntensity(){return updateIntensity},set updateIntensity(v){updateIntensity=v},
+get $(){return $},
+get bindTap(){return bindTap},set bindTap(v){bindTap=v},
+get LAB_ITEMS(){return LAB_ITEMS},
+get labTutorialKey(){return labTutorialKey},set labTutorialKey(v){labTutorialKey=v},
+get labTutorialSeen(){return labTutorialSeen},set labTutorialSeen(v){labTutorialSeen=v},
+get markLabTutorialSeen(){return markLabTutorialSeen},set markLabTutorialSeen(v){markLabTutorialSeen=v},
+get labEquipmentTutorial(){return labEquipmentTutorial},set labEquipmentTutorial(v){labEquipmentTutorial=v},
+get nextUnlockedLabTutorial(){return nextUnlockedLabTutorial},set nextUnlockedLabTutorial(v){nextUnlockedLabTutorial=v},
+get maybeShowUnlockedLabTutorial(){return maybeShowUnlockedLabTutorial},set maybeShowUnlockedLabTutorial(v){maybeShowUnlockedLabTutorial=v},
+get labEquipmentGuideModal(){return labEquipmentGuideModal},set labEquipmentGuideModal(v){labEquipmentGuideModal=v},
+get BOOSTER_ITEMS(){return BOOSTER_ITEMS},
+get BARRIER_USE_PRICE(){return BARRIER_USE_PRICE},
+get PRECISION_USE_PRICE(){return PRECISION_USE_PRICE},
+get boosterKey(){return boosterKey},set boosterKey(v){boosterKey=v},
+get boosterCount(){return boosterCount},set boosterCount(v){boosterCount=v},
+get addBooster(){return addBooster},set addBooster(v){addBooster=v},
+get spendBooster(){return spendBooster},set spendBooster(v){spendBooster=v},
+get buyBooster(){return buyBooster},set buyBooster(v){buyBooster=v},
+get LAB_MISSIONS(){return LAB_MISSIONS},
+get labTabMode(){return labTabMode},set labTabMode(v){labTabMode=v},
+get nobelIntel(){return nobelIntel},set nobelIntel(v){nobelIntel=v},
+get lx(){return lx},set lx(v){lx=v},
+get ui6(){return ui6},set ui6(v){ui6=v},
+get MX_EXP_MOL_INFO(){return MX_EXP_MOL_INFO},
+get R179_SEQ_SCIENCE_ABOUT(){return R179_SEQ_SCIENCE_ABOUT},
+get R179_SEQ_SCIENCE_USE(){return R179_SEQ_SCIENCE_USE},
+get r179ScienceTemplate(){return r179ScienceTemplate},set r179ScienceTemplate(v){r179ScienceTemplate=v},
+get r179SequentialScienceEntry(){return r179SequentialScienceEntry},set r179SequentialScienceEntry(v){r179SequentialScienceEntry=v},
+get r179FinalizeExpansionScienceCatalog(){return r179FinalizeExpansionScienceCatalog},set r179FinalizeExpansionScienceCatalog(v){r179FinalizeExpansionScienceCatalog=v},
+get R116_ENDGAME_INFO(){return R116_ENDGAME_INFO},
+get R115_MASTERY_INFO(){return R115_MASTERY_INFO},
+get R114_GRAND_INFO(){return R114_GRAND_INFO},
+get r230ExtendPost501ScienceCatalog(){return r230ExtendPost501ScienceCatalog},set r230ExtendPost501ScienceCatalog(v){r230ExtendPost501ScienceCatalog=v},
+get R230_POST501_MOLECULE_IDS(){return R230_POST501_MOLECULE_IDS},
+get richMoleculeInfo(){return richMoleculeInfo},set richMoleculeInfo(v){richMoleculeInfo=v},
+get moleculeScienceLabels(){return moleculeScienceLabels},set moleculeScienceLabels(v){moleculeScienceLabels=v},
+get einsteinScienceQuip(){return einsteinScienceQuip},set einsteinScienceQuip(v){einsteinScienceQuip=v},
+get moleculeScienceSummaryHtml(){return moleculeScienceSummaryHtml},set moleculeScienceSummaryHtml(v){moleculeScienceSummaryHtml=v},
+get expansionMoleculeFirstLevel(){return expansionMoleculeFirstLevel},set expansionMoleculeFirstLevel(v){expansionMoleculeFirstLevel=v},
+get moleculeDetailModal(){return moleculeDetailModal},set moleculeDetailModal(v){moleculeDetailModal=v},
+get labKey(){return labKey},set labKey(v){labKey=v},
+get labMissionKey(){return labMissionKey},set labMissionKey(v){labMissionKey=v},
+get labOwned(){return labOwned},set labOwned(v){labOwned=v},
+get labMissionClaimed(){return labMissionClaimed},set labMissionClaimed(v){labMissionClaimed=v},
+get ownedLabItems(){return ownedLabItems},set ownedLabItems(v){ownedLabItems=v},
+get currentLabTheme(){return currentLabTheme},set currentLabTheme(v){currentLabTheme=v},
+get labHintCosts(){return labHintCosts},set labHintCosts(v){labHintCosts=v},
+get fullSolutionHintUnlocked(){return fullSolutionHintUnlocked},set fullSolutionHintUnlocked(v){fullSolutionHintUnlocked=v},
+get quantumHintAvailable(){return quantumHintAvailable},set quantumHintAvailable(v){quantumHintAvailable=v},
+get consumeQuantumHint(){return consumeQuantumHint},set consumeQuantumHint(v){consumeQuantumHint=v},
+get FREE_STRATEGIC_STORAGE_VERSION(){return FREE_STRATEGIC_STORAGE_VERSION},
+get freeStrategicStorageKey(){return freeStrategicStorageKey},set freeStrategicStorageKey(v){freeStrategicStorageKey=v},
+get readFreeStrategicState(){return readFreeStrategicState},set readFreeStrategicState(v){readFreeStrategicState=v},
+get writeFreeStrategicState(){return writeFreeStrategicState},set writeFreeStrategicState(v){writeFreeStrategicState=v},
+get freeStrategicHintDescriptor(){return freeStrategicHintDescriptor},set freeStrategicHintDescriptor(v){freeStrategicHintDescriptor=v},
+get freeStrategicHintAvailable(){return freeStrategicHintAvailable},set freeStrategicHintAvailable(v){freeStrategicHintAvailable=v},
+get consumeFreeStrategicHint(){return consumeFreeStrategicHint},set consumeFreeStrategicHint(v){consumeFreeStrategicHint=v},
+get labItemVisualHtml(){return labItemVisualHtml},set labItemVisualHtml(v){labItemVisualHtml=v},
+get mxRewardIconHtml(){return mxRewardIconHtml},set mxRewardIconHtml(v){mxRewardIconHtml=v},
+get mxUiIconHtml(){return mxUiIconHtml},set mxUiIconHtml(v){mxUiIconHtml=v},
+get mxHydrateUiIcons(){return mxHydrateUiIcons},set mxHydrateUiIcons(v){mxHydrateUiIcons=v},
+get mxSetUiLabel(){return mxSetUiLabel},set mxSetUiLabel(v){mxSetUiLabel=v},
+get buildLab(){return buildLab},set buildLab(v){buildLab=v},
+get setLabTab(){return setLabTab},set setLabTab(v){setLabTab=v},
+get renderLabOverview(){return renderLabOverview},set renderLabOverview(v){renderLabOverview=v},
+get labMissionHtml(){return labMissionHtml},set labMissionHtml(v){labMissionHtml=v},
+get claimLabMission(){return claimLabMission},set claimLabMission(v){claimLabMission=v},
+get renderLabShop(){return renderLabShop},set renderLabShop(v){renderLabShop=v},
+get confirmLabPurchase(){return confirmLabPurchase},set confirmLabPurchase(v){confirmLabPurchase=v},
+get equipLabItem(){return equipLabItem},set equipLabItem(v){equipLabItem=v},
+get duelRewardClaimBusy(){return duelRewardClaimBusy},set duelRewardClaimBusy(v){duelRewardClaimBusy=v},
+get duelPlacementReward(){return duelPlacementReward},set duelPlacementReward(v){duelPlacementReward=v},
+get refreshClosedDuelRewards(){return refreshClosedDuelRewards},set refreshClosedDuelRewards(v){refreshClosedDuelRewards=v},
+get duelRewardOwned(){return duelRewardOwned},set duelRewardOwned(v){duelRewardOwned=v},
+get duelRewardRarityLabel(){return duelRewardRarityLabel},set duelRewardRarityLabel(v){duelRewardRarityLabel=v},
+get duelFrameRequirement(){return duelFrameRequirement},set duelFrameRequirement(v){duelFrameRequirement=v},
+get duelTitleRequirement(){return duelTitleRequirement},set duelTitleRequirement(v){duelTitleRequirement=v},
+get duelRoadmapData(){return duelRoadmapData},set duelRoadmapData(v){duelRoadmapData=v},
+get duelFrameCard(){return duelFrameCard},set duelFrameCard(v){duelFrameCard=v},
+get duelTitleCard(){return duelTitleCard},set duelTitleCard(v){duelTitleCard=v},
+get duelRewardSpotlightData(){return duelRewardSpotlightData},set duelRewardSpotlightData(v){duelRewardSpotlightData=v},
+get renderDuelRewards(){return renderDuelRewards},set renderDuelRewards(v){renderDuelRewards=v},
+get isNobelMe(){return isNobelMe},set isNobelMe(v){isNobelMe=v},
+get nobelRankIn(){return nobelRankIn},set nobelRankIn(v){nobelRankIn=v},
+get nobelCandidateRows(){return nobelCandidateRows},set nobelCandidateRows(v){nobelCandidateRows=v},
+get currentMonthlyLaureate(){return currentMonthlyLaureate},set currentMonthlyLaureate(v){currentMonthlyLaureate=v},
+get currentMonthlyCandidateRank(){return currentMonthlyCandidateRank},set currentMonthlyCandidateRank(v){currentMonthlyCandidateRank=v},
+get nobelLeaderCard(){return nobelLeaderCard},set nobelLeaderCard(v){nobelLeaderCard=v},
+get refreshNobelIntel(){return refreshNobelIntel},set refreshNobelIntel(v){refreshNobelIntel=v},
+get renderNobelPane(){return renderNobelPane},set renderNobelPane(v){renderNobelPane=v},
+get nobelChampionLabel(){return nobelChampionLabel},set nobelChampionLabel(v){nobelChampionLabel=v},
+get renderNobelArchive(){return renderNobelArchive},set renderNobelArchive(v){renderNobelArchive=v},
+get refreshChampionsTab(){return refreshChampionsTab},set refreshChampionsTab(v){refreshChampionsTab=v},
+get scr(){return scr},
+get scrPrev(){return scrPrev},set scrPrev(v){scrPrev=v},
+get screenTransitionLock(){return screenTransitionLock},set screenTransitionLock(v){screenTransitionLock=v},
+get releaseGameVisualLoadForMenu(){return releaseGameVisualLoadForMenu},set releaseGameVisualLoadForMenu(v){releaseGameVisualLoadForMenu=v},
+get show(){return show},set show(v){show=v},
+get refresh501CampaignBadge(){return refresh501CampaignBadge},set refresh501CampaignBadge(v){refresh501CampaignBadge=v},
+get MX_PAUSED_CAMPAIGN_KEY(){return MX_PAUSED_CAMPAIGN_KEY},
+get mxResumeProfile(){return mxResumeProfile},set mxResumeProfile(v){mxResumeProfile=v},
+get mxPausedCampaign(){return mxPausedCampaign},set mxPausedCampaign(v){mxPausedCampaign=v},
+get mxClearPausedCampaign(){return mxClearPausedCampaign},set mxClearPausedCampaign(v){mxClearPausedCampaign=v},
+get mxRememberPausedCampaign(){return mxRememberPausedCampaign},set mxRememberPausedCampaign(v){mxRememberPausedCampaign=v},
+get refreshSplash(){return refreshSplash},set refreshSplash(v){refreshSplash=v},
+get buildProfileSelect(){return buildProfileSelect},set buildProfileSelect(v){buildProfileSelect=v},
+get confirmDeleteProfile(){return confirmDeleteProfile},set confirmDeleteProfile(v){confirmDeleteProfile=v},
+get selectProfile(){return selectProfile},set selectProfile(v){selectProfile=v},
+get createProfile(){return createProfile},set createProfile(v){createProfile=v},
+get splashIntroPlayed(){return splashIntroPlayed},set splashIntroPlayed(v){splashIntroPlayed=v},
+get syncStatus(){return syncStatus},set syncStatus(v){syncStatus=v},
+get lastCloudStatusRefreshToken(){return lastCloudStatusRefreshToken},set lastCloudStatusRefreshToken(v){lastCloudStatusRefreshToken=v},
+get cloudSyncStorageKey(){return cloudSyncStorageKey},set cloudSyncStorageKey(v){cloudSyncStorageKey=v},
+get readLastCloudSync(){return readLastCloudSync},set readLastCloudSync(v){readLastCloudSync=v},
+get recordLastCloudSync(){return recordLastCloudSync},set recordLastCloudSync(v){recordLastCloudSync=v},
+get markCloudSaveConfirmed(){return markCloudSaveConfirmed},set markCloudSaveConfirmed(v){markCloudSaveConfirmed=v},
+get formatCloudDate(){return formatCloudDate},set formatCloudDate(v){formatCloudDate=v},
+get providerDisplayList(){return providerDisplayList},set providerDisplayList(v){providerDisplayList=v},
+get cloudErrorCode(){return cloudErrorCode},set cloudErrorCode(v){cloudErrorCode=v},
+get isIndeterminateCloudTimeout(){return isIndeterminateCloudTimeout},set isIndeterminateCloudTimeout(v){isIndeterminateCloudTimeout=v},
+get isRetryableCloudError(){return isRetryableCloudError},set isRetryableCloudError(v){isRetryableCloudError=v},
+get preserveHealthyStatusAfterTimeout(){return preserveHealthyStatusAfterTimeout},set preserveHealthyStatusAfterTimeout(v){preserveHealthyStatusAfterTimeout=v},
+get setSyncStatus(){return setSyncStatus},set setSyncStatus(v){setSyncStatus=v},
+get leaderboardRepairPromise(){return leaderboardRepairPromise},set leaderboardRepairPromise(v){leaderboardRepairPromise=v},
+get leaderboardRepairTimer(){return leaderboardRepairTimer},set leaderboardRepairTimer(v){leaderboardRepairTimer=v},
+get leaderboardRepairLastAt(){return leaderboardRepairLastAt},set leaderboardRepairLastAt(v){leaderboardRepairLastAt=v},
+get hasPermanentCloudAccount(){return hasPermanentCloudAccount},set hasPermanentCloudAccount(v){hasPermanentCloudAccount=v},
+get LEVEL_CHECKPOINT_STORAGE(){return LEVEL_CHECKPOINT_STORAGE},
+get levelCloudCheckpointRunning(){return levelCloudCheckpointRunning},set levelCloudCheckpointRunning(v){levelCloudCheckpointRunning=v},
+get levelCloudCheckpointPending(){return levelCloudCheckpointPending},set levelCloudCheckpointPending(v){levelCloudCheckpointPending=v},
+get levelCloudCheckpointRetryTimer(){return levelCloudCheckpointRetryTimer},set levelCloudCheckpointRetryTimer(v){levelCloudCheckpointRetryTimer=v},
+get rememberLevelCloudCheckpoint(){return rememberLevelCloudCheckpoint},set rememberLevelCloudCheckpoint(v){rememberLevelCloudCheckpoint=v},
+get forgetLevelCloudCheckpoint(){return forgetLevelCloudCheckpoint},set forgetLevelCloudCheckpoint(v){forgetLevelCloudCheckpoint=v},
+get restoreLevelCloudCheckpoint(){return restoreLevelCloudCheckpoint},set restoreLevelCloudCheckpoint(v){restoreLevelCloudCheckpoint=v},
+get queueLevelCloudCheckpoint(){return queueLevelCloudCheckpoint},set queueLevelCloudCheckpoint(v){queueLevelCloudCheckpoint=v},
+get runLevelCloudCheckpoint(){return runLevelCloudCheckpoint},set runLevelCloudCheckpoint(v){runLevelCloudCheckpoint=v},
+get releaseTransientResourcesForSuspend(){return releaseTransientResourcesForSuspend},set releaseTransientResourcesForSuspend(v){releaseTransientResourcesForSuspend=v},
+get restoreTransientResourcesAfterResume(){return restoreTransientResourcesAfterResume},set restoreTransientResourcesAfterResume(v){restoreTransientResourcesAfterResume=v},
+get preserveProgressBeforeSuspend(){return preserveProgressBeforeSuspend},set preserveProgressBeforeSuspend(v){preserveProgressBeforeSuspend=v},
+get applyMergedCloudProfile(){return applyMergedCloudProfile},set applyMergedCloudProfile(v){applyMergedCloudProfile=v},
+get repairCurrentLeaderboard(){return repairCurrentLeaderboard},set repairCurrentLeaderboard(v){repairCurrentLeaderboard=v},
+get scheduleLeaderboardRepair(){return scheduleLeaderboardRepair},set scheduleLeaderboardRepair(v){scheduleLeaderboardRepair=v},
+get syncFromCloud(){return syncFromCloud},set syncFromCloud(v){syncFromCloud=v},
+get onlineCountTimer(){return onlineCountTimer},set onlineCountTimer(v){onlineCountTimer=v},
+get refreshOnlinePlayerCount(){return refreshOnlinePlayerCount},set refreshOnlinePlayerCount(v){refreshOnlinePlayerCount=v},
+get startOnlineCountLoop(){return startOnlineCountLoop},set startOnlineCountLoop(v){startOnlineCountLoop=v},
+get tutorialLaunchArmed(){return tutorialLaunchArmed},set tutorialLaunchArmed(v){tutorialLaunchArmed=v},
+get enterGame(){return enterGame},set enterGame(v){enterGame=v},
+get maybePlaySplashIntro(){return maybePlaySplashIntro},set maybePlaySplashIntro(v){maybePlaySplashIntro=v},
+get forceMainMenuVisible(){return forceMainMenuVisible},set forceMainMenuVisible(v){forceMainMenuVisible=v},
+get bootPlay(){return bootPlay},set bootPlay(v){bootPlay=v},
+get updateCoins(){return updateCoins},set updateCoins(v){updateCoins=v},
+get updateBadge(){return updateBadge},set updateBadge(v){updateBadge=v},
+get drawMol(){return drawMol},set drawMol(v){drawMol=v},
+get sparkleBurst(){return sparkleBurst},set sparkleBurst(v){sparkleBurst=v},
+get popStars(){return popStars},set popStars(v){popStars=v},
+get starStr(){return starStr},set starStr(v){starStr=v},
+get campaignLevelStableKey(){return campaignLevelStableKey},set campaignLevelStableKey(v){campaignLevelStableKey=v},
+get campaignMechanicMiniTags(){return campaignMechanicMiniTags},set campaignMechanicMiniTags(v){campaignMechanicMiniTags=v},
+get campaignUnlockedThrough(){return campaignUnlockedThrough},set campaignUnlockedThrough(v){campaignUnlockedThrough=v},
+get resolveCampaignLevelIndex(){return resolveCampaignLevelIndex},set resolveCampaignLevelIndex(v){resolveCampaignLevelIndex=v},
+get buildLevels(){return buildLevels},set buildLevels(v){buildLevels=v},
+get updateLvScrollThumb(){return updateLvScrollThumb},set updateLvScrollThumb(v){updateLvScrollThumb=v},
+get buildHof(){return buildHof},set buildHof(v){buildHof=v},
+get esc(){return esc},set esc(v){esc=v},
+get cleanPublicPlayerName(){return cleanPublicPlayerName},set cleanPublicPlayerName(v){cleanPublicPlayerName=v},
+get publicPlayerNameKey(){return publicPlayerNameKey},set publicPlayerNameKey(v){publicPlayerNameKey=v},
+get publicPlayerNameAllowed(){return publicPlayerNameAllowed},set publicPlayerNameAllowed(v){publicPlayerNameAllowed=v},
+get validatedPublicPlayerName(){return validatedPublicPlayerName},set validatedPublicPlayerName(v){validatedPublicPlayerName=v},
+get publicPlayerNameError(){return publicPlayerNameError},set publicPlayerNameError(v){publicPlayerNameError=v},
+get MX_BLOCKED_RANKING_KEY(){return MX_BLOCKED_RANKING_KEY},
+get loadBlockedRankingUsers(){return loadBlockedRankingUsers},set loadBlockedRankingUsers(v){loadBlockedRankingUsers=v},
+get blockedRankingUsers(){return blockedRankingUsers},
+get rankingUserKey(){return rankingUserKey},set rankingUserKey(v){rankingUserKey=v},
+get isRankingRowBlocked(){return isRankingRowBlocked},set isRankingRowBlocked(v){isRankingRowBlocked=v},
+get blockRankingUser(){return blockRankingUser},set blockRankingUser(v){blockRankingUser=v},
+get rankingSafetyButton(){return rankingSafetyButton},set rankingSafetyButton(v){rankingSafetyButton=v},
+get refreshRankingAfterSafety(){return refreshRankingAfterSafety},set refreshRankingAfterSafety(v){refreshRankingAfterSafety=v},
+get openRankingSafetyModal(){return openRankingSafetyModal},set openRankingSafetyModal(v){openRankingSafetyModal=v},
+get bindRankingSafetyControls(){return bindRankingSafetyControls},set bindRankingSafetyControls(v){bindRankingSafetyControls=v},
+get careerScoreOf(){return careerScoreOf},set careerScoreOf(v){careerScoreOf=v},
+get rankScoreText(){return rankScoreText},set rankScoreText(v){rankScoreText=v},
+get validatedRankTime(){return validatedRankTime},set validatedRankTime(v){validatedRankTime=v},
+get rankDetailText(){return rankDetailText},set rankDetailText(v){rankDetailText=v},
+get rowHtml(){return rowHtml},set rowHtml(v){rowHtml=v},
+get ONLINE_RANKINGS_ENABLED(){return ONLINE_RANKINGS_ENABLED},
+get hofTopMode(){return hofTopMode},set hofTopMode(v){hofTopMode=v},
+get hofSubMode(){return hofSubMode},set hofSubMode(v){hofSubMode=v},
+get duelRankMode(){return duelRankMode},set duelRankMode(v){duelRankMode=v},
+get buildHofTabs(){return buildHofTabs},set buildHofTabs(v){buildHofTabs=v},
+get initHofTabs(){return initHofTabs},set initHofTabs(v){initHofTabs=v},
+get setHofTopMode(){return setHofTopMode},set setHofTopMode(v){setHofTopMode=v},
+get setHofSubMode(){return setHofSubMode},set setHofSubMode(v){setHofSubMode=v},
+get rankingResetCountdownHtml(){return rankingResetCountdownHtml},set rankingResetCountdownHtml(v){rankingResetCountdownHtml=v},
+get rankingGuestAccountNotice(){return rankingGuestAccountNotice},set rankingGuestAccountNotice(v){rankingGuestAccountNotice=v},
+get refreshHofWorldTabs(){return refreshHofWorldTabs},set refreshHofWorldTabs(v){refreshHofWorldTabs=v},
+get setDuelRankMode(){return setDuelRankMode},set setDuelRankMode(v){setDuelRankMode=v},
+get duelRankSummaryHtml(){return duelRankSummaryHtml},set duelRankSummaryHtml(v){duelRankSummaryHtml=v},
+get duelRankTitleLabel(){return duelRankTitleLabel},set duelRankTitleLabel(v){duelRankTitleLabel=v},
+get duelRankRowHtml(){return duelRankRowHtml},set duelRankRowHtml(v){duelRankRowHtml=v},
+get refreshDuelRankings(){return refreshDuelRankings},set refreshDuelRankings(v){refreshDuelRankings=v},
+get refreshSpotlights(){return refreshSpotlights},set refreshSpotlights(v){refreshSpotlights=v},
+get fillSpot(){return fillSpot},set fillSpot(v){fillSpot=v},
+get clampDisplay(){return clampDisplay},set clampDisplay(v){clampDisplay=v},
+get collectionRenderToken(){return collectionRenderToken},set collectionRenderToken(v){collectionRenderToken=v},
+get collectionRenderFrame(){return collectionRenderFrame},set collectionRenderFrame(v){collectionRenderFrame=v},
+get collectionCanvasObserver(){return collectionCanvasObserver},set collectionCanvasObserver(v){collectionCanvasObserver=v},
+get stopCollectionRendering(){return stopCollectionRendering},set stopCollectionRendering(v){stopCollectionRendering=v},
+get collectionActiveTab(){return collectionActiveTab},set collectionActiveTab(v){collectionActiveTab=v},
+get ensureCollectionSaveState(){return ensureCollectionSaveState},set ensureCollectionSaveState(v){ensureCollectionSaveState=v},
+get updateCollectionCount(){return updateCollectionCount},set updateCollectionCount(v){updateCollectionCount=v},
+get collectionMoleculesVisible(){return collectionMoleculesVisible},set collectionMoleculesVisible(v){collectionMoleculesVisible=v},
+get queueCollectionCanvas(){return queueCollectionCanvas},set queueCollectionCanvas(v){queueCollectionCanvas=v},
+get buildMoleculeCollection(){return buildMoleculeCollection},set buildMoleculeCollection(v){buildMoleculeCollection=v},
+get buildElementCollection(){return buildElementCollection},set buildElementCollection(v){buildElementCollection=v},
+get buildAchievementCollection(){return buildAchievementCollection},set buildAchievementCollection(v){buildAchievementCollection=v},
+get buildDiplomaCollection(){return buildDiplomaCollection},set buildDiplomaCollection(v){buildDiplomaCollection=v},
+get slMl(){return slMl},set slMl(v){slMl=v},
+get slTri(){return slTri},set slTri(v){slTri=v},
+get SCIENCE_LEGENDS(){return SCIENCE_LEGENDS},
+get SCIENCE_LEGEND_SERIES_PLAN(){return SCIENCE_LEGEND_SERIES_PLAN},
+get scienceLegendUi(){return scienceLegendUi},set scienceLegendUi(v){scienceLegendUi=v},
+get scienceLegendRarity(){return scienceLegendRarity},set scienceLegendRarity(v){scienceLegendRarity=v},
+get SCIENCE_LEGEND_SCHEMA(){return SCIENCE_LEGEND_SCHEMA},
+get SCIENCE_LEGEND_DISC_PREFIX(){return SCIENCE_LEGEND_DISC_PREFIX},
+get SCIENCE_LEGEND_REWARD_PREFIX(){return SCIENCE_LEGEND_REWARD_PREFIX},
+get SCIENCE_LEGEND_HINT_KEY(){return SCIENCE_LEGEND_HINT_KEY},
+get SCIENCE_LEGEND_PRECISION_KEY(){return SCIENCE_LEGEND_PRECISION_KEY},
+get SCIENCE_LEGEND_DAILY_CLAIM_PREFIX(){return SCIENCE_LEGEND_DAILY_CLAIM_PREFIX},
+get SCIENCE_LEGEND_EASTER(){return SCIENCE_LEGEND_EASTER},
+get activeScienceLegendEgg(){return activeScienceLegendEgg},set activeScienceLegendEgg(v){activeScienceLegendEgg=v},
+get scienceLegendCfg(){return scienceLegendCfg},set scienceLegendCfg(v){scienceLegendCfg=v},
+get scienceLegendResearchKey(){return scienceLegendResearchKey},set scienceLegendResearchKey(v){scienceLegendResearchKey=v},
+get ensureScienceLegendState(){return ensureScienceLegendState},set ensureScienceLegendState(v){ensureScienceLegendState=v},
+get scienceLegendDiscovered(){return scienceLegendDiscovered},set scienceLegendDiscovered(v){scienceLegendDiscovered=v},
+get legendExactHintTokens(){return legendExactHintTokens},set legendExactHintTokens(v){legendExactHintTokens=v},
+get addLegendExactHintTokens(){return addLegendExactHintTokens},set addLegendExactHintTokens(v){addLegendExactHintTokens=v},
+get consumeLegendExactHint(){return consumeLegendExactHint},set consumeLegendExactHint(v){consumeLegendExactHint=v},
+get legendPrecisionTokens(){return legendPrecisionTokens},set legendPrecisionTokens(v){legendPrecisionTokens=v},
+get addLegendPrecisionTokens(){return addLegendPrecisionTokens},set addLegendPrecisionTokens(v){addLegendPrecisionTokens=v},
+get consumeLegendPrecision(){return consumeLegendPrecision},set consumeLegendPrecision(v){consumeLegendPrecision=v},
+get scienceLegendRewardText(){return scienceLegendRewardText},set scienceLegendRewardText(v){scienceLegendRewardText=v},
+get scienceLegendRewardIcon(){return scienceLegendRewardIcon},set scienceLegendRewardIcon(v){scienceLegendRewardIcon=v},
+get scienceLegendRewardHtml(){return scienceLegendRewardHtml},set scienceLegendRewardHtml(v){scienceLegendRewardHtml=v},
+get grantScienceLegendReward(){return grantScienceLegendReward},set grantScienceLegendReward(v){grantScienceLegendReward=v},
+get scienceLegendCampaignCard(){return scienceLegendCampaignCard},set scienceLegendCampaignCard(v){scienceLegendCampaignCard=v},
+get scienceLegendDailyCard(){return scienceLegendDailyCard},set scienceLegendDailyCard(v){scienceLegendDailyCard=v},
+get scienceLegendCurrentCard(){return scienceLegendCurrentCard},set scienceLegendCurrentCard(v){scienceLegendCurrentCard=v},
+get removeScienceLegendEgg(){return removeScienceLegendEgg},set removeScienceLegendEgg(v){removeScienceLegendEgg=v},
+get setupScienceLegendEggForCurrentLevel(){return setupScienceLegendEggForCurrentLevel},set setupScienceLegendEggForCurrentLevel(v){setupScienceLegendEggForCurrentLevel=v},
+get finalizeScienceLegendEggDiscovery(){return finalizeScienceLegendEggDiscovery},set finalizeScienceLegendEggDiscovery(v){finalizeScienceLegendEggDiscovery=v},
+get scienceLegendStats(){return scienceLegendStats},set scienceLegendStats(v){scienceLegendStats=v},
+get scienceLegendProgress(){return scienceLegendProgress},set scienceLegendProgress(v){scienceLegendProgress=v},
+get scienceLegendUnlockText(){return scienceLegendUnlockText},set scienceLegendUnlockText(v){scienceLegendUnlockText=v},
+get checkScienceLegendUnlocks(){return checkScienceLegendUnlocks},set checkScienceLegendUnlocks(v){checkScienceLegendUnlocks=v},
+get pendingScienceLegendReveals(){return pendingScienceLegendReveals},set pendingScienceLegendReveals(v){pendingScienceLegendReveals=v},
+get showScienceLegendReveal(){return showScienceLegendReveal},set showScienceLegendReveal(v){showScienceLegendReveal=v},
+get openScienceLegendDetail(){return openScienceLegendDetail},set openScienceLegendDetail(v){openScienceLegendDetail=v},
+get buildScienceLegendCollection(){return buildScienceLegendCollection},set buildScienceLegendCollection(v){buildScienceLegendCollection=v},
+get updateCollectionHeader(){return updateCollectionHeader},set updateCollectionHeader(v){updateCollectionHeader=v},
+get buildCollection(){return buildCollection},set buildCollection(v){buildCollection=v},
+get bub(){return bub},
+get EIN(){return EIN},
+get EIN_FACE_PARTS(){return EIN_FACE_PARTS},
+get EIN_ANDROID_SAFE_STYLE_ID(){return EIN_ANDROID_SAFE_STYLE_ID},
+get installEinsteinResponsiveSafety(){return installEinsteinResponsiveSafety},set installEinsteinResponsiveSafety(v){installEinsteinResponsiveSafety=v},
+get updateEinsteinViewportProfile(){return updateEinsteinViewportProfile},set updateEinsteinViewportProfile(v){updateEinsteinViewportProfile=v},
+get einRenderedImageRect(){return einRenderedImageRect},set einRenderedImageRect(v){einRenderedImageRect=v},
+get captureEinFaceRatios(){return captureEinFaceRatios},set captureEinFaceRatios(v){captureEinFaceRatios=v},
+get syncEinsteinFaceGeometry(){return syncEinsteinFaceGeometry},set syncEinsteinFaceGeometry(v){syncEinsteinFaceGeometry=v},
+get einFaceSyncRaf(){return einFaceSyncRaf},set einFaceSyncRaf(v){einFaceSyncRaf=v},
+get einFaceSyncCapture(){return einFaceSyncCapture},set einFaceSyncCapture(v){einFaceSyncCapture=v},
+get scheduleEinsteinFaceSync(){return scheduleEinsteinFaceSync},set scheduleEinsteinFaceSync(v){scheduleEinsteinFaceSync=v},
+get MOODS(){return MOODS},
+get exc(){return exc},set exc(v){exc=v},
+get einMoodT(){return einMoodT},set einMoodT(v){einMoodT=v},
+get DR_E_POSES(){return DR_E_POSES},
+get drEPreloads(){return drEPreloads},
+get drEPreloadOrder(){return drEPreloadOrder},
+get drEPreloadPose(){return drEPreloadPose},set drEPreloadPose(v){drEPreloadPose=v},
+get drEGameBox(){return drEGameBox},
+get drEGameImg(){return drEGameImg},
+get DR_E_POSE_PRIORITY(){return DR_E_POSE_PRIORITY},
+get drEPoseTimer(){return drEPoseTimer},set drEPoseTimer(v){drEPoseTimer=v},
+get drECurrentPose(){return drECurrentPose},set drECurrentPose(v){drECurrentPose=v},
+get drEPoseSeq(){return drEPoseSeq},set drEPoseSeq(v){drEPoseSeq=v},
+get drEPoseLockedUntil(){return drEPoseLockedUntil},set drEPoseLockedUntil(v){drEPoseLockedUntil=v},
+get drECurrentPriority(){return drECurrentPriority},set drECurrentPriority(v){drECurrentPriority=v},
+get drEGameActive(){return drEGameActive},set drEGameActive(v){drEGameActive=v},
+get drEPoseFxTimer(){return drEPoseFxTimer},set drEPoseFxTimer(v){drEPoseFxTimer=v},
+get drEPoseTransitionKind(){return drEPoseTransitionKind},set drEPoseTransitionKind(v){drEPoseTransitionKind=v},
+get animateDrEPoseChange(){return animateDrEPoseChange},set animateDrEPoseChange(v){animateDrEPoseChange=v},
+get resetDrEPose(){return resetDrEPose},set resetDrEPose(v){resetDrEPose=v},
+get setDrEPose(){return setDrEPose},set setDrEPose(v){setDrEPose=v},
+get drEEventAt(){return drEEventAt},set drEEventAt(v){drEEventAt=v},
+get drEEventLast(){return drEEventLast},set drEEventLast(v){drEEventLast=v},
+get drEGameEvent(){return drEGameEvent},set drEGameEvent(v){drEGameEvent=v},
+get drESequenceTimer(){return drESequenceTimer},set drESequenceTimer(v){drESequenceTimer=v},
+get moxySequenceTimer(){return moxySequenceTimer},set moxySequenceTimer(v){moxySequenceTimer=v},
+get drESequence(){return drESequence},set drESequence(v){drESequence=v},
+get moxySequence(){return moxySequence},set moxySequence(v){moxySequence=v},
+get characterMoment(){return characterMoment},set characterMoment(v){characterMoment=v},
+get einBase(){return einBase},set einBase(v){einBase=v},
+get einMood(){return einMood},set einMood(v){einMood=v},
+get einLidTimers(){return einLidTimers},
+get animateEinLid(){return animateEinLid},set animateEinLid(v){animateEinLid=v},
+get blink(){return blink},set blink(v){blink=v},
+get look(){return look},set look(v){look=v},
+get lidHalf(){return lidHalf},set lidHalf(v){lidHalf=v},
+get wink(){return wink},set wink(v){wink=v},
+get tongueT(){return tongueT},set tongueT(v){tongueT=v},
+get tongue(){return tongue},set tongue(v){tongue=v},
+get showSmallToast(){return showSmallToast},set showSmallToast(v){showSmallToast=v},
+get mxPropIconSvg(){return mxPropIconSvg},set mxPropIconSvg(v){mxPropIconSvg=v},
+get prop(){return prop},set prop(v){prop=v},
+get setExcited(){return setExcited},set setExcited(v){setExcited=v},
+get einAuraPulse(){return einAuraPulse},set einAuraPulse(v){einAuraPulse=v},
+get einCelebrate(){return einCelebrate},set einCelebrate(v){einCelebrate=v},
+get splashEin(){return splashEin},
+get splashSurface(){return splashSurface},
+get gameEin(){return gameEin},
+get sayT(){return sayT},set sayT(v){sayT=v},
+get edwardMessage(){return edwardMessage},set edwardMessage(v){edwardMessage=v},
+get edwardReading(){return edwardReading},set edwardReading(v){edwardReading=v},
+get edwardLong(){return edwardLong},set edwardLong(v){edwardLong=v},
+get edwardQueue(){return edwardQueue},set edwardQueue(v){edwardQueue=v},
+get edwardCopy(){return edwardCopy},set edwardCopy(v){edwardCopy=v},
+get closeSayBubble(){return closeSayBubble},set closeSayBubble(v){closeSayBubble=v},
+get sayDuration(){return sayDuration},set sayDuration(v){sayDuration=v},
+get say(){return say},set say(v){say=v},
+get showVictoryLabFx(){return showVictoryLabFx},set showVictoryLabFx(v){showVictoryLabFx=v},
+get splashBubble(){return splashBubble},
+get splashBubbleText(){return splashBubbleText},
+get splashTalkTimer(){return splashTalkTimer},set splashTalkTimer(v){splashTalkTimer=v},
+get splashTalkGapTimer(){return splashTalkGapTimer},set splashTalkGapTimer(v){splashTalkGapTimer=v},
+get splashTalkIndex(){return splashTalkIndex},set splashTalkIndex(v){splashTalkIndex=v},
+get splashTalkSignature(){return splashTalkSignature},set splashTalkSignature(v){splashTalkSignature=v},
+get splashPlayerName(){return splashPlayerName},set splashPlayerName(v){splashPlayerName=v},
+get splashTalkMessages(){return splashTalkMessages},set splashTalkMessages(v){splashTalkMessages=v},
+get dailyLoginClaimBusy(){return dailyLoginClaimBusy},set dailyLoginClaimBusy(v){dailyLoginClaimBusy=v},
+get dailyLoginClaimSignature(){return dailyLoginClaimSignature},set dailyLoginClaimSignature(v){dailyLoginClaimSignature=v},
+get dailyLoginRewardText(){return dailyLoginRewardText},set dailyLoginRewardText(v){dailyLoginRewardText=v},
+get showDailyLoginReward(){return showDailyLoginReward},set showDailyLoginReward(v){showDailyLoginReward=v},
+get MX_DAILY_PENDING_KEY(){return MX_DAILY_PENDING_KEY},
+get mxDailyReplayBusy(){return mxDailyReplayBusy},set mxDailyReplayBusy(v){mxDailyReplayBusy=v},
+get mxDailyPendingGet(){return mxDailyPendingGet},set mxDailyPendingGet(v){mxDailyPendingGet=v},
+get mxDailyPendingSet(){return mxDailyPendingSet},set mxDailyPendingSet(v){mxDailyPendingSet=v},
+get mxDailyPendingClear(){return mxDailyPendingClear},set mxDailyPendingClear(v){mxDailyPendingClear=v},
+get mxRetryPendingDailyClaim(){return mxRetryPendingDailyClaim},set mxRetryPendingDailyClaim(v){mxRetryPendingDailyClaim=v},
+get maybeClaimDailyLoginReward(){return maybeClaimDailyLoginReward},set maybeClaimDailyLoginReward(v){maybeClaimDailyLoginReward=v},
+get stopSplashConversation(){return stopSplashConversation},set stopSplashConversation(v){stopSplashConversation=v},
+get startSplashConversation(){return startSplashConversation},set startSplashConversation(v){startSplashConversation=v},
+get idleT(){return idleT},set idleT(v){idleT=v},
+get idleN(){return idleN},set idleN(v){idleN=v},
+get sleeping(){return sleeping},set sleeping(v){sleeping=v},
+get zzT(){return zzT},set zzT(v){zzT=v},
+get autoHintT(){return autoHintT},set autoHintT(v){autoHintT=v},
+get wake(){return wake},set wake(v){wake=v},
+get goSleep(){return goSleep},set goSleep(v){goSleep=v},
+get schedIdle(){return schedIdle},set schedIdle(v){schedIdle=v},
+get resetIdle(){return resetIdle},set resetIdle(v){resetIdle=v},
+get board(){return board},
+get bctx(){return bctx},
+get boardStatic(){return boardStatic},
+get boardStaticCtx(){return boardStaticCtx},
+get boardStaticDirty(){return boardStaticDirty},set boardStaticDirty(v){boardStaticDirty=v},
+get boardStaticKey(){return boardStaticKey},set boardStaticKey(v){boardStaticKey=v},
+get invalidateBoardStatic(){return invalidateBoardStatic},set invalidateBoardStatic(v){invalidateBoardStatic=v},
+get lv(){return lv},set lv(v){lv=v},
+get LV(){return LV},set LV(v){LV=v},
+get mid(){return mid},set mid(v){mid=v},
+get curMol(){return curMol},set curMol(v){curMol=v},
+get grid(){return grid},set grid(v){grid=v},
+get atoms(){return atoms},set atoms(v){atoms=v},
+get sel(){return sel},set sel(v){sel=v},
+get selT0(){return selT0},set selT0(v){selT0=v},
+get atomPressIdx(){return atomPressIdx},set atomPressIdx(v){atomPressIdx=v},
+get atomPressAt(){return atomPressAt},set atomPressAt(v){atomPressAt=v},
+get moves(){return moves},set moves(v){moves=v},
+get t2(){return t2},set t2(v){t2=v},
+get hist(){return hist},set hist(v){hist=v},
+get levelStartT(){return levelStartT},set levelStartT(v){levelStartT=v},
+get hardMoveCapWarned(){return hardMoveCapWarned},set hardMoveCapWarned(v){hardMoveCapWarned=v},
+get hardMoveCapModalOpen(){return hardMoveCapModalOpen},set hardMoveCapModalOpen(v){hardMoveCapModalOpen=v},
+get hardMoveCapBypassed(){return hardMoveCapBypassed},set hardMoveCapBypassed(v){hardMoveCapBypassed=v},
+get solveClock(){return solveClock},set solveClock(v){solveClock=v},
+get lastSolveSeconds(){return lastSolveSeconds},set lastSolveSeconds(v){lastSolveSeconds=v},
+get previousSpeedRecord(){return previousSpeedRecord},set previousSpeedRecord(v){previousSpeedRecord=v},
+get newSpeedRecord(){return newSpeedRecord},set newSpeedRecord(v){newSpeedRecord=v},
+get lastSolveRecordEligible(){return lastSolveRecordEligible},set lastSolveRecordEligible(v){lastSolveRecordEligible=v},
+get solveClockModeEligible(){return solveClockModeEligible},set solveClockModeEligible(v){solveClockModeEligible=v},
+get resetSolveClock(){return resetSolveClock},set resetSolveClock(v){resetSolveClock=v},
+get pauseSolveClock(){return pauseSolveClock},set pauseSolveClock(v){pauseSolveClock=v},
+get resumeSolveClock(){return resumeSolveClock},set resumeSolveClock(v){resumeSolveClock=v},
+get solveClockElapsed(){return solveClockElapsed},set solveClockElapsed(v){solveClockElapsed=v},
+get stopSolveClock(){return stopSolveClock},set stopSolveClock(v){stopSolveClock=v},
+get solveTimeText(){return solveTimeText},set solveTimeText(v){solveTimeText=v},
+get mxUiSvg(){return mxUiSvg},set mxUiSvg(v){mxUiSvg=v},
+get solveTimeResultHtml(){return solveTimeResultHtml},set solveTimeResultHtml(v){solveTimeResultHtml=v},
+get breakableWalls(){return breakableWalls},set breakableWalls(v){breakableWalls=v},
+get hammerMode(){return hammerMode},set hammerMode(v){hammerMode=v},
+get hammerPending(){return hammerPending},set hammerPending(v){hammerPending=v},
+get precisionMode(){return precisionMode},set precisionMode(v){precisionMode=v},
+get precisionPending(){return precisionPending},set precisionPending(v){precisionPending=v},
+get precisionExecuting(){return precisionExecuting},set precisionExecuting(v){precisionExecuting=v},
+get barrierMode(){return barrierMode},set barrierMode(v){barrierMode=v},
+get barrierUsed(){return barrierUsed},set barrierUsed(v){barrierUsed=v},
+get assistanceUsed(){return assistanceUsed},set assistanceUsed(v){assistanceUsed=v},
+get routeAssistUsed(){return routeAssistUsed},set routeAssistUsed(v){routeAssistUsed=v},
+get temporaryBarriers(){return temporaryBarriers},set temporaryBarriers(v){temporaryBarriers=v},
+get portalPairs(){return portalPairs},set portalPairs(v){portalPairs=v},
+get riftPairs(){return riftPairs},set riftPairs(v){riftPairs=v},
+get oneWayTiles(){return oneWayTiles},set oneWayTiles(v){oneWayTiles=v},
+get rotationPads(){return rotationPads},set rotationPads(v){rotationPads=v},
+get movingWalls(){return movingWalls},set movingWalls(v){movingWalls=v},
+get pressureSystems(){return pressureSystems},set pressureSystems(v){pressureSystems=v},
+get replicatorChamber(){return replicatorChamber},set replicatorChamber(v){replicatorChamber=v},
+get replicatorFxUntil(){return replicatorFxUntil},set replicatorFxUntil(v){replicatorFxUntil=v},
+get replicatorCreatedThisLevel(){return replicatorCreatedThisLevel},set replicatorCreatedThisLevel(v){replicatorCreatedThisLevel=v},
+get photonPad(){return photonPad},set photonPad(v){photonPad=v},
+get photonFxUntil(){return photonFxUntil},set photonFxUntil(v){photonFxUntil=v},
+get photonPassFxUntil(){return photonPassFxUntil},set photonPassFxUntil(v){photonPassFxUntil=v},
+get synthesizerChamber(){return synthesizerChamber},set synthesizerChamber(v){synthesizerChamber=v},
+get synthesizerBuffer(){return synthesizerBuffer},set synthesizerBuffer(v){synthesizerBuffer=v},
+get synthesizerFaulted(){return synthesizerFaulted},set synthesizerFaulted(v){synthesizerFaulted=v},
+get synthesizerComplete(){return synthesizerComplete},set synthesizerComplete(v){synthesizerComplete=v},
+get synthesizerFxUntil(){return synthesizerFxUntil},set synthesizerFxUntil(v){synthesizerFxUntil=v},
+get synthesizerTxnHistoryStart(){return synthesizerTxnHistoryStart},set synthesizerTxnHistoryStart(v){synthesizerTxnHistoryStart=v},
+get repulsorCores(){return repulsorCores},set repulsorCores(v){repulsorCores=v},
+get repulsorFxUntil(){return repulsorFxUntil},set repulsorFxUntil(v){repulsorFxUntil=v},
+get repulsorFxCore(){return repulsorFxCore},set repulsorFxCore(v){repulsorFxCore=v},
+get repulsorIntroCueUntil(){return repulsorIntroCueUntil},set repulsorIntroCueUntil(v){repulsorIntroCueUntil=v},
+get rotatingChambers(){return rotatingChambers},set rotatingChambers(v){rotatingChambers=v},
+get rotatingChamber(){return rotatingChamber},set rotatingChamber(v){rotatingChamber=v},
+get rotatingChamberFxUntil(){return rotatingChamberFxUntil},set rotatingChamberFxUntil(v){rotatingChamberFxUntil=v},
+get rotatingChamberIntroCueUntil(){return rotatingChamberIntroCueUntil},set rotatingChamberIntroCueUntil(v){rotatingChamberIntroCueUntil=v},
+get deriveRotatingChambers(){return deriveRotatingChambers},set deriveRotatingChambers(v){deriveRotatingChambers=v},
+get rotatingChamberLabActive(){return rotatingChamberLabActive},set rotatingChamberLabActive(v){rotatingChamberLabActive=v},
+get rotatingChamberByIndex(){return rotatingChamberByIndex},set rotatingChamberByIndex(v){rotatingChamberByIndex=v},
+get rotatingChamberContains(){return rotatingChamberContains},set rotatingChamberContains(v){rotatingChamberContains=v},
+get rotatingChamberControlCell(){return rotatingChamberControlCell},set rotatingChamberControlCell(v){rotatingChamberControlCell=v},
+get rotatingChamberControlHit(){return rotatingChamberControlHit},set rotatingChamberControlHit(v){rotatingChamberControlHit=v},
+get rotatingChamberInputLockUntil(){return rotatingChamberInputLockUntil},set rotatingChamberInputLockUntil(v){rotatingChamberInputLockUntil=v},
+get mobileMechanicResponseBoost(){return mobileMechanicResponseBoost},set mobileMechanicResponseBoost(v){mobileMechanicResponseBoost=v},
+get rotatingChamberPointerIndex(){return rotatingChamberPointerIndex},set rotatingChamberPointerIndex(v){rotatingChamberPointerIndex=v},
+get rotatingChamberPointerHit(){return rotatingChamberPointerHit},set rotatingChamberPointerHit(v){rotatingChamberPointerHit=v},
+get tryRotatingChamberPointer(){return tryRotatingChamberPointer},set tryRotatingChamberPointer(v){tryRotatingChamberPointer=v},
+get rotatingChamberState(){return rotatingChamberState},set rotatingChamberState(v){rotatingChamberState=v},
+get restoreRotatingChamberState(){return restoreRotatingChamberState},set restoreRotatingChamberState(v){restoreRotatingChamberState=v},
+get rotatePointInChamberCW(){return rotatePointInChamberCW},set rotatePointInChamberCW(v){rotatePointInChamberCW=v},
+get rotateChamberGridAndAtoms(){return rotateChamberGridAndAtoms},set rotateChamberGridAndAtoms(v){rotateChamberGridAndAtoms=v},
+get rotateChamberAction(){return rotateChamberAction},set rotateChamberAction(v){rotateChamberAction=v},
+get rotatingChamberDomTaps(){return rotatingChamberDomTaps},set rotatingChamberDomTaps(v){rotatingChamberDomTaps=v},
+get rotatingChamberDomGeom(){return rotatingChamberDomGeom},set rotatingChamberDomGeom(v){rotatingChamberDomGeom=v},
+get ensureRotatingChamberDomTaps(){return ensureRotatingChamberDomTaps},set ensureRotatingChamberDomTaps(v){ensureRotatingChamberDomTaps=v},
+get syncRotatingChamberDomTap(){return syncRotatingChamberDomTap},set syncRotatingChamberDomTap(v){syncRotatingChamberDomTap=v},
+get repulsorLabActive(){return repulsorLabActive},set repulsorLabActive(v){repulsorLabActive=v},
+get repulsorTriggerAt(){return repulsorTriggerAt},set repulsorTriggerAt(v){repulsorTriggerAt=v},
+get photonBoostLabActive(){return photonBoostLabActive},set photonBoostLabActive(v){photonBoostLabActive=v},
+get photonPadAt(){return photonPadAt},set photonPadAt(v){photonPadAt=v},
+get replicatorLabActive(){return replicatorLabActive},set replicatorLabActive(v){replicatorLabActive=v},
+get replicatorTargetCount(){return replicatorTargetCount},set replicatorTargetCount(v){replicatorTargetCount=v},
+get replicatorPathCrossed(){return replicatorPathCrossed},set replicatorPathCrossed(v){replicatorPathCrossed=v},
+get replicatorSpawnFree(){return replicatorSpawnFree},set replicatorSpawnFree(v){replicatorSpawnFree=v},
+get synthesizerLabActive(){return synthesizerLabActive},set synthesizerLabActive(v){synthesizerLabActive=v},
+get synthesizerPathCrossed(){return synthesizerPathCrossed},set synthesizerPathCrossed(v){synthesizerPathCrossed=v},
+get synthesizerSnapshot(){return synthesizerSnapshot},set synthesizerSnapshot(v){synthesizerSnapshot=v},
+get restoreSynthesizerState(){return restoreSynthesizerState},set restoreSynthesizerState(v){restoreSynthesizerState=v},
+get collapseSynthesizerUndoToOrigin(){return collapseSynthesizerUndoToOrigin},set collapseSynthesizerUndoToOrigin(v){collapseSynthesizerUndoToOrigin=v},
+get movingWallAnimating(){return movingWallAnimating},set movingWallAnimating(v){movingWallAnimating=v},
+get fragileFailure(){return fragileFailure},set fragileFailure(v){fragileFailure=v},
+get linkedPairs(){return linkedPairs},set linkedPairs(v){linkedPairs=v},
+get linkedMate(){return linkedMate},set linkedMate(v){linkedMate=v},
+get stickyPairs(){return stickyPairs},set stickyPairs(v){stickyPairs=v},
+get stickyMate(){return stickyMate},set stickyMate(v){stickyMate=v},
+get stickyBondSeq(){return stickyBondSeq},set stickyBondSeq(v){stickyBondSeq=v},
+get fusionGroups(){return fusionGroups},set fusionGroups(v){fusionGroups=v},
+get fusionGroupByAtom(){return fusionGroupByAtom},set fusionGroupByAtom(v){fusionGroupByAtom=v},
+get HAMMER_LEVELS(){return HAMMER_LEVELS},
+get PORTAL_LAYOUTS(){return PORTAL_LAYOUTS},
+get ONE_WAY_LEVELS(){return ONE_WAY_LEVELS},
+get MOVING_WALL_LEVELS(){return MOVING_WALL_LEVELS},
+get PRESSURE_DOOR_LEVELS(){return PRESSURE_DOOR_LEVELS},
+get FRAGILE_ATOM_LEVELS(){return FRAGILE_ATOM_LEVELS},
+get LINKED_ATOM_LEVELS(){return LINKED_ATOM_LEVELS},
+get deriveLinkedPairs(){return deriveLinkedPairs},set deriveLinkedPairs(v){deriveLinkedPairs=v},
+get applyLinkedAtoms(){return applyLinkedAtoms},set applyLinkedAtoms(v){applyLinkedAtoms=v},
+get restoreStickyPairs(){return restoreStickyPairs},set restoreStickyPairs(v){restoreStickyPairs=v},
+get resetStickyBonds(){return resetStickyBonds},set resetStickyBonds(v){resetStickyBonds=v},
+get fusionPartDefs(){return fusionPartDefs},set fusionPartDefs(v){fusionPartDefs=v},
+get fusionActive(){return fusionActive},set fusionActive(v){fusionActive=v},
+get fusionGroupFor(){return fusionGroupFor},set fusionGroupFor(v){fusionGroupFor=v},
+get rebuildFusionIndex(){return rebuildFusionIndex},set rebuildFusionIndex(v){rebuildFusionIndex=v},
+get restoreFusionGroups(){return restoreFusionGroups},set restoreFusionGroups(v){restoreFusionGroups=v},
+get resetFusionGroups(){return resetFusionGroups},set resetFusionGroups(v){resetFusionGroups=v},
+get prebuiltModuleDefs(){return prebuiltModuleDefs},set prebuiltModuleDefs(v){prebuiltModuleDefs=v},
+get prebuiltActive(){return prebuiltActive},set prebuiltActive(v){prebuiltActive=v},
+get seedPrebuiltModules(){return seedPrebuiltModules},set seedPrebuiltModules(v){seedPrebuiltModules=v},
+get rotationPadKey(){return rotationPadKey},set rotationPadKey(v){rotationPadKey=v},
+get deriveRotationPads(){return deriveRotationPads},set deriveRotationPads(v){deriveRotationPads=v},
+get rotationActive(){return rotationActive},set rotationActive(v){rotationActive=v},
+get rotationPlanForMovedGroup(){return rotationPlanForMovedGroup},set rotationPlanForMovedGroup(v){rotationPlanForMovedGroup=v},
+get rotationPadBurst(){return rotationPadBurst},set rotationPadBurst(v){rotationPadBurst=v},
+get applyRotationPad(){return applyRotationPad},set applyRotationPad(v){applyRotationPad=v},
+get fusionCandidateForPart(){return fusionCandidateForPart},set fusionCandidateForPart(v){fusionCandidateForPart=v},
+get fusionFormationFx(){return fusionFormationFx},set fusionFormationFx(v){fusionFormationFx=v},
+get updateFusionGroups(){return updateFusionGroups},set updateFusionGroups(v){updateFusionGroups=v},
+get movementContext(){return movementContext},set movementContext(v){movementContext=v},
+get atomHasMovementGroup(){return atomHasMovementGroup},set atomHasMovementGroup(v){atomHasMovementGroup=v},
+get legalMoveDestination(){return legalMoveDestination},set legalMoveDestination(v){legalMoveDestination=v},
+get fusionMovePlan(){return fusionMovePlan},set fusionMovePlan(v){fusionMovePlan=v},
+get fusionPrecisionMovePlan(){return fusionPrecisionMovePlan},set fusionPrecisionMovePlan(v){fusionPrecisionMovePlan=v},
+get addStickyPair(){return addStickyPair},set addStickyPair(v){addStickyPair=v},
+get stickyMovePlan(){return stickyMovePlan},set stickyMovePlan(v){stickyMovePlan=v},
+get pairMovePlan(){return pairMovePlan},set pairMovePlan(v){pairMovePlan=v},
+get linkedMovePlan(){return linkedMovePlan},set linkedMovePlan(v){linkedMovePlan=v},
+get deriveFragileAtomIndexes(){return deriveFragileAtomIndexes},set deriveFragileAtomIndexes(v){deriveFragileAtomIndexes=v},
+get applyFragileAtoms(){return applyFragileAtoms},set applyFragileAtoms(v){applyFragileAtoms=v},
+get breakableKey(){return breakableKey},set breakableKey(v){breakableKey=v},
+get pressureKey(){return pressureKey},set pressureKey(v){pressureKey=v},
+get derivePressureSystems(){return derivePressureSystems},set derivePressureSystems(v){derivePressureSystems=v},
+get pressureOccupied(){return pressureOccupied},set pressureOccupied(v){pressureOccupied=v},
+get pressureSystemLabel(){return pressureSystemLabel},set pressureSystemLabel(v){pressureSystemLabel=v},
+get updatePressureDoors(){return updatePressureDoors},set updatePressureDoors(v){updatePressureDoors=v},
+get drawPressurePlate(){return drawPressurePlate},set drawPressurePlate(v){drawPressurePlate=v},
+get drawPressureDoor(){return drawPressureDoor},set drawPressureDoor(v){drawPressureDoor=v},
+get movingWallSnapshot(){return movingWallSnapshot},set movingWallSnapshot(v){movingWallSnapshot=v},
+get restoreMovingWalls(){return restoreMovingWalls},set restoreMovingWalls(v){restoreMovingWalls=v},
+get deriveMovingWalls(){return deriveMovingWalls},set deriveMovingWalls(v){deriveMovingWalls=v},
+get drawMovingWall(){return drawMovingWall},set drawMovingWall(v){drawMovingWall=v},
+get advanceMovingWalls(){return advanceMovingWalls},set advanceMovingWalls(v){advanceMovingWalls=v},
+get portalKey(){return portalKey},set portalKey(v){portalKey=v},
+get oneWayKey(){return oneWayKey},set oneWayKey(v){oneWayKey=v},
+get deriveOneWayTiles(){return deriveOneWayTiles},set deriveOneWayTiles(v){deriveOneWayTiles=v},
+get oneWayAllows(){return oneWayAllows},set oneWayAllows(v){oneWayAllows=v},
+get drawOneWayTile(){return drawOneWayTile},set drawOneWayTile(v){drawOneWayTile=v},
+get portalSourceCellValid(){return portalSourceCellValid},set portalSourceCellValid(v){portalSourceCellValid=v},
+get derivePortals(){return derivePortals},set derivePortals(v){derivePortals=v},
+get portalDestination(){return portalDestination},set portalDestination(v){portalDestination=v},
+get riftKey(){return riftKey},set riftKey(v){riftKey=v},
+get deriveRifts(){return deriveRifts},set deriveRifts(v){deriveRifts=v},
+get riftEntryDestination(){return riftEntryDestination},set riftEntryDestination(v){riftEntryDestination=v},
+get drawRiftTile(){return drawRiftTile},set drawRiftTile(v){drawRiftTile=v},
+get riftBurst(){return riftBurst},set riftBurst(v){riftBurst=v},
+get drawPortalTile(){return drawPortalTile},set drawPortalTile(v){drawPortalTile=v},
+get portalBurst(){return portalBurst},set portalBurst(v){portalBurst=v},
+get deriveBreakableWalls(){return deriveBreakableWalls},set deriveBreakableWalls(v){deriveBreakableWalls=v},
+get hammerLevelEligible(){return hammerLevelEligible},set hammerLevelEligible(v){hammerLevelEligible=v},
+get precisionLevelEligible(){return precisionLevelEligible},set precisionLevelEligible(v){precisionLevelEligible=v},
+get barrierLevelEligible(){return barrierLevelEligible},set barrierLevelEligible(v){barrierLevelEligible=v},
+get supportUnavailable(){return supportUnavailable},set supportUnavailable(v){supportUnavailable=v},
+get markSupportAvailability(){return markSupportAvailability},set markSupportAvailability(v){markSupportAvailability=v},
+get syncHammerUi(){return syncHammerUi},set syncHammerUi(v){syncHammerUi=v},
+get cancelHammer(){return cancelHammer},set cancelHammer(v){cancelHammer=v},
+get syncPrecisionUi(){return syncPrecisionUi},set syncPrecisionUi(v){syncPrecisionUi=v},
+get cancelPrecision(){return cancelPrecision},set cancelPrecision(v){cancelPrecision=v},
+get barrierKey(){return barrierKey},set barrierKey(v){barrierKey=v},
+get barrierPriceHtml(){return barrierPriceHtml},set barrierPriceHtml(v){barrierPriceHtml=v},
+get syncBarrierUi(){return syncBarrierUi},set syncBarrierUi(v){syncBarrierUi=v},
+get cancelBarrier(){return cancelBarrier},set cancelBarrier(v){cancelBarrier=v},
+get barrierCellAvailable(){return barrierCellAvailable},set barrierCellAvailable(v){barrierCellAvailable=v},
+get attemptBarrierAt(){return attemptBarrierAt},set attemptBarrierAt(v){attemptBarrierAt=v},
+get precisionDest(){return precisionDest},set precisionDest(v){precisionDest=v},
+get attemptPrecisionMove(){return attemptPrecisionMove},set attemptPrecisionMove(v){attemptPrecisionMove=v},
+get boardCellAt(){return boardCellAt},set boardCellAt(v){boardCellAt=v},
+get attemptHammerAt(){return attemptHammerAt},set attemptHammerAt(v){attemptHammerAt=v},
+get moveLog(){return moveLog},set moveLog(v){moveLog=v},
+get currentAttemptId(){return currentAttemptId},set currentAttemptId(v){currentAttemptId=v},
+get secureAttemptPending(){return secureAttemptPending},set secureAttemptPending(v){secureAttemptPending=v},
+get secureAttemptRequest(){return secureAttemptRequest},set secureAttemptRequest(v){secureAttemptRequest=v},
+get secureAttemptNoticeAt(){return secureAttemptNoticeAt},set secureAttemptNoticeAt(v){secureAttemptNoticeAt=v},
+get tutorialActive(){return tutorialActive},set tutorialActive(v){tutorialActive=v},
+get tutorialStep(){return tutorialStep},set tutorialStep(v){tutorialStep=v},
+get tutorialGuideDir(){return tutorialGuideDir},set tutorialGuideDir(v){tutorialGuideDir=v},
+get tutorialWaitTap(){return tutorialWaitTap},set tutorialWaitTap(v){tutorialWaitTap=v},
+get dailyMode(){return dailyMode},set dailyMode(v){dailyMode=v},
+get duelMode(){return duelMode},set duelMode(v){duelMode=v},
+get duelState(){return duelState},set duelState(v){duelState=v},
+get duelTimerText(){return duelTimerText},set duelTimerText(v){duelTimerText=v},
+get onlineDuelMode(){return onlineDuelMode},set onlineDuelMode(v){onlineDuelMode=v},
+get onlineDuelSession(){return onlineDuelSession},set onlineDuelSession(v){onlineDuelSession=v},
+get quickMatchSearch(){return quickMatchSearch},set quickMatchSearch(v){quickMatchSearch=v},
+get ONLINE_DUEL_RESUME_KEY(){return ONLINE_DUEL_RESUME_KEY},
+get ONLINE_DUEL_RESUME_MAX_AGE_MS(){return ONLINE_DUEL_RESUME_MAX_AGE_MS},
+get ONLINE_QUICK_MATCH_LOCAL_TTL_MS(){return ONLINE_QUICK_MATCH_LOCAL_TTL_MS},
+get onlinePromiseTimeout(){return onlinePromiseTimeout},set onlinePromiseTimeout(v){onlinePromiseTimeout=v},
+get onlineRetryableReason(){return onlineRetryableReason},set onlineRetryableReason(v){onlineRetryableReason=v},
+get clearOnlineDuelResume(){return clearOnlineDuelResume},set clearOnlineDuelResume(v){clearOnlineDuelResume=v},
+get readOnlineDuelResume(){return readOnlineDuelResume},set readOnlineDuelResume(v){readOnlineDuelResume=v},
+get persistOnlineDuelResume(){return persistOnlineDuelResume},set persistOnlineDuelResume(v){persistOnlineDuelResume=v},
+get onlineDuelMembershipIndex(){return onlineDuelMembershipIndex},set onlineDuelMembershipIndex(v){onlineDuelMembershipIndex=v},
+get onlineDuelResumeProbeBusy(){return onlineDuelResumeProbeBusy},set onlineDuelResumeProbeBusy(v){onlineDuelResumeProbeBusy=v},
+get probeOnlineDuelResumeRoom(){return probeOnlineDuelResumeRoom},set probeOnlineDuelResumeRoom(v){probeOnlineDuelResumeRoom=v},
+get maybeResumeOnlineDuelSession(){return maybeResumeOnlineDuelSession},set maybeResumeOnlineDuelSession(v){maybeResumeOnlineDuelSession=v},
+get recoverOnlineJoinedRoom(){return recoverOnlineJoinedRoom},set recoverOnlineJoinedRoom(v){recoverOnlineJoinedRoom=v},
+get crystalMode(){return crystalMode},set crystalMode(v){crystalMode=v},
+get crystals(){return crystals},set crystals(v){crystals=v},
+get currentCrystalLayout(){return currentCrystalLayout},set currentCrystalLayout(v){currentCrystalLayout=v},
+get currentCrystalPool(){return currentCrystalPool},set currentCrystalPool(v){currentCrystalPool=v},
+get crystalGoalWarned(){return crystalGoalWarned},set crystalGoalWarned(v){crystalGoalWarned=v},
+get enzymeGate(){return enzymeGate},set enzymeGate(v){enzymeGate=v},
+get enzymeGateOpenedSaid(){return enzymeGateOpenedSaid},set enzymeGateOpenedSaid(v){enzymeGateOpenedSaid=v},
+get chainMode(){return chainMode},set chainMode(v){chainMode=v},
+get currentChainPool(){return currentChainPool},set currentChainPool(v){currentChainPool=v},
+get currentChainPlan(){return currentChainPlan},set currentChainPlan(v){currentChainPlan=v},
+get chainPlan(){return chainPlan},set chainPlan(v){chainPlan=v},
+get chainPathKeys(){return chainPathKeys},set chainPathKeys(v){chainPathKeys=v},
+get chainCurrentStep(){return chainCurrentStep},set chainCurrentStep(v){chainCurrentStep=v},
+get chainMaxCombo(){return chainMaxCombo},set chainMaxCombo(v){chainMaxCombo=v},
+get chainReactions(){return chainReactions},set chainReactions(v){chainReactions=v},
+get chainAutoMoves(){return chainAutoMoves},set chainAutoMoves(v){chainAutoMoves=v},
+get chainCurrentCombo(){return chainCurrentCombo},set chainCurrentCombo(v){chainCurrentCombo=v},
+get chainAutoActive(){return chainAutoActive},set chainAutoActive(v){chainAutoActive=v},
+get chainAutoExecuting(){return chainAutoExecuting},set chainAutoExecuting(v){chainAutoExecuting=v},
+get chainAutoQueue(){return chainAutoQueue},set chainAutoQueue(v){chainAutoQueue=v},
+get reactorMode(){return reactorMode},set reactorMode(v){reactorMode=v},
+get currentReactorPool(){return currentReactorPool},set currentReactorPool(v){currentReactorPool=v},
+get currentReactorPlan(){return currentReactorPlan},set currentReactorPlan(v){currentReactorPlan=v},
+get reactorGates(){return reactorGates},set reactorGates(v){reactorGates=v},
+get reactorHits(){return reactorHits},set reactorHits(v){reactorHits=v},
+get reactorPenalty(){return reactorPenalty},set reactorPenalty(v){reactorPenalty=v},
+get reactorLastHitAt(){return reactorLastHitAt},set reactorLastHitAt(v){reactorLastHitAt=v},
+get reactorImpactLabel(){return reactorImpactLabel},set reactorImpactLabel(v){reactorImpactLabel=v},
+get reactorImpactResultLabel(){return reactorImpactResultLabel},set reactorImpactResultLabel(v){reactorImpactResultLabel=v},
+get campaignFeature(){return campaignFeature},set campaignFeature(v){campaignFeature=v},
+get enzymeActive(){return enzymeActive},set enzymeActive(v){enzymeActive=v},
+get bioActive(){return bioActive},set bioActive(v){bioActive=v},
+get crystalActive(){return crystalActive},set crystalActive(v){crystalActive=v},
+get chainActive(){return chainActive},set chainActive(v){chainActive=v},
+get reactorActive(){return reactorActive},set reactorActive(v){reactorActive=v},
+get campaignFeatureIcon(){return campaignFeatureIcon},set campaignFeatureIcon(v){campaignFeatureIcon=v},
+get campaignFeatureName(){return campaignFeatureName},set campaignFeatureName(v){campaignFeatureName=v},
+get bonusMission(){return bonusMission},set bonusMission(v){bonusMission=v},
+get bonusVisualTier(){return bonusVisualTier},set bonusVisualTier(v){bonusVisualTier=v},
+get BONUS_MILESTONES(){return BONUS_MILESTONES},
+get BONUS_REWARD_COINS(){return BONUS_REWARD_COINS},
+get BONUS_REWARD_RP(){return BONUS_REWARD_RP},
+get DUEL_TIME_LIMIT(){return DUEL_TIME_LIMIT},
+get DUEL_MAX_ROUNDS(){return DUEL_MAX_ROUNDS},
+get DUEL_ADVANCED_CLASSIC_LEVELS(){return DUEL_ADVANCED_CLASSIC_LEVELS},
+get CRYSTAL_TIME_LIMIT(){return CRYSTAL_TIME_LIMIT},
+get CHAIN_TIME_LIMIT(){return CHAIN_TIME_LIMIT},
+get REACTOR_TIME_LIMIT(){return REACTOR_TIME_LIMIT},
+get REACTOR_GATE_COUNT(){return REACTOR_GATE_COUNT},
+get CRYSTAL_COUNT(){return CRYSTAL_COUNT},
+get LAB_COMPONENTS(){return LAB_COMPONENTS},
+get ENZYME_COMPONENTS(){return ENZYME_COMPONENTS},
+get BIO_COMPONENTS(){return BIO_COMPONENTS},
+get objectiveComponentList(){return objectiveComponentList},set objectiveComponentList(v){objectiveComponentList=v},
+get labComponentSpec(){return labComponentSpec},set labComponentSpec(v){labComponentSpec=v},
+get labComponentLabel(){return labComponentLabel},set labComponentLabel(v){labComponentLabel=v},
+get labComponentTrainingToken(){return labComponentTrainingToken},set labComponentTrainingToken(v){labComponentTrainingToken=v},
+get labComponentHud(){return labComponentHud},set labComponentHud(v){labComponentHud=v},
+get paintLabComponentCanvas(){return paintLabComponentCanvas},set paintLabComponentCanvas(v){paintLabComponentCanvas=v},
+get hydrateLabComponentCanvases(){return hydrateLabComponentCanvases},set hydrateLabComponentCanvases(v){hydrateLabComponentCanvases=v},
+get renderLabComponentHud(){return renderLabComponentHud},set renderLabComponentHud(v){renderLabComponentHud=v},
+get showLabComponentToast(){return showLabComponentToast},set showLabComponentToast(v){showLabComponentToast=v},
+get showLabProgressToast(){return showLabProgressToast},set showLabProgressToast(v){showLabProgressToast=v},
+get objectiveCollected(){return objectiveCollected},set objectiveCollected(v){objectiveCollected=v},
+get objectiveNeedAllCopy(){return objectiveNeedAllCopy},set objectiveNeedAllCopy(v){objectiveNeedAllCopy=v},
+get attemptHintCount(){return attemptHintCount},set attemptHintCount(v){attemptHintCount=v},
+get won(){return won},set won(v){won=v},
+get winT(){return winT},set winT(v){winT=v},
+get hintStep(){return hintStep},set hintStep(v){hintStep=v},
+get hintMark(){return hintMark},set hintMark(v){hintMark=v},
+get bumpN(){return bumpN},set bumpN(v){bumpN=v},
+get slowSaid(){return slowSaid},set slowSaid(v){slowSaid=v},
+get lastPerformance(){return lastPerformance},set lastPerformance(v){lastPerformance=v},
+get stuckAtomIdx(){return stuckAtomIdx},set stuckAtomIdx(v){stuckAtomIdx=v},
+get stuckAtomCount(){return stuckAtomCount},set stuckAtomCount(v){stuckAtomCount=v},
+get strugglingSaid(){return strugglingSaid},set strugglingSaid(v){strugglingSaid=v},
+get anim(){return anim},set anim(v){anim=v},
+get bounce(){return bounce},set bounce(v){bounce=v},
+get nudge(){return nudge},set nudge(v){nudge=v},
+get landingResolutionBusy(){return landingResolutionBusy},set landingResolutionBusy(v){landingResolutionBusy=v},
+get landingResolutionToken(){return landingResolutionToken},set landingResolutionToken(v){landingResolutionToken=v},
+get setAtomMotionActive(){return setAtomMotionActive},set setAtomMotionActive(v){setAtomMotionActive=v},
+get applyReplicatorLanding(){return applyReplicatorLanding},set applyReplicatorLanding(v){applyReplicatorLanding=v},
+get applySynthesizerLanding(){return applySynthesizerLanding},set applySynthesizerLanding(v){applySynthesizerLanding=v},
+get deferLandingResolution(){return deferLandingResolution},set deferLandingResolution(v){deferLandingResolution=v},
+get T(){return T},set T(v){T=v},
+get dpr(){return dpr},set dpr(v){dpr=v},
+get tut(){return tut},set tut(v){tut=v},
+get currentDailyLevel(){return currentDailyLevel},set currentDailyLevel(v){currentDailyLevel=v},
+get currentDailyId(){return currentDailyId},set currentDailyId(v){currentDailyId=v},
+get bonusModeName(){return bonusModeName},set bonusModeName(v){bonusModeName=v},
+get bonusModeIcon(){return bonusModeIcon},set bonusModeIcon(v){bonusModeIcon=v},
+get bonusModeForMilestone(){return bonusModeForMilestone},set bonusModeForMilestone(v){bonusModeForMilestone=v},
+get bonusModeLabel(){return bonusModeLabel},set bonusModeLabel(v){bonusModeLabel=v},
+get bonusModeDesc(){return bonusModeDesc},set bonusModeDesc(v){bonusModeDesc=v},
+get bonusModeVisualHtml(){return bonusModeVisualHtml},set bonusModeVisualHtml(v){bonusModeVisualHtml=v},
+get bonusModeCardHtml(){return bonusModeCardHtml},set bonusModeCardHtml(v){bonusModeCardHtml=v},
+get duelSelectedBadgeHtml(){return duelSelectedBadgeHtml},set duelSelectedBadgeHtml(v){duelSelectedBadgeHtml=v},
+get bonusMedalCount(){return bonusMedalCount},set bonusMedalCount(v){bonusMedalCount=v},
+get bonusVisualTierForCount(){return bonusVisualTierForCount},set bonusVisualTierForCount(v){bonusVisualTierForCount=v},
+get bonusRewardName(){return bonusRewardName},set bonusRewardName(v){bonusRewardName=v},
+get applyBonusCosmetics(){return applyBonusCosmetics},set applyBonusCosmetics(v){applyBonusCosmetics=v},
+get updateBonusStatus(){return updateBonusStatus},set updateBonusStatus(v){updateBonusStatus=v},
+get bonusMissionEligibleLevel(){return bonusMissionEligibleLevel},set bonusMissionEligibleLevel(v){bonusMissionEligibleLevel=v},
+get bonusMissionForMilestone(){return bonusMissionForMilestone},set bonusMissionForMilestone(v){bonusMissionForMilestone=v},
+get isBonusUnlocked(){return isBonusUnlocked},set isBonusUnlocked(v){isBonusUnlocked=v},
+get isBonusClaimed(){return isBonusClaimed},set isBonusClaimed(v){isBonusClaimed=v},
+get unclaimedUnlockedBonusMissions(){return unclaimedUnlockedBonusMissions},set unclaimedUnlockedBonusMissions(v){unclaimedUnlockedBonusMissions=v},
+get nextBonusMission(){return nextBonusMission},set nextBonusMission(v){nextBonusMission=v},
+get bonusUnlockNoticeForLevel(){return bonusUnlockNoticeForLevel},set bonusUnlockNoticeForLevel(v){bonusUnlockNoticeForLevel=v},
+get bonusRewardPreviewHtml(){return bonusRewardPreviewHtml},set bonusRewardPreviewHtml(v){bonusRewardPreviewHtml=v},
+get startBonusMission(){return startBonusMission},set startBonusMission(v){startBonusMission=v},
+get clearBonusMission(){return clearBonusMission},set clearBonusMission(v){clearBonusMission=v},
+get awardBonusMission(){return awardBonusMission},set awardBonusMission(v){awardBonusMission=v},
+get bonusAwardHtml(){return bonusAwardHtml},set bonusAwardHtml(v){bonusAwardHtml=v},
+get LEGACY_COPY6(){return LEGACY_COPY6},
+get copy6Value(){return copy6Value},set copy6Value(v){copy6Value=v},
+get copy6Object(){return copy6Object},set copy6Object(v){copy6Object=v},
+get crystalCopy(){return crystalCopy},set crystalCopy(v){crystalCopy=v},
+get crystalPoolFor(){return crystalPoolFor},set crystalPoolFor(v){crystalPoolFor=v},
+get crystalSlideDest(){return crystalSlideDest},set crystalSlideDest(v){crystalSlideDest=v},
+get buildCrystalLayout(){return buildCrystalLayout},set buildCrystalLayout(v){buildCrystalLayout=v},
+get deriveEnzymeGate(){return deriveEnzymeGate},set deriveEnzymeGate(v){deriveEnzymeGate=v},
+get spawnBioHelixCompletionFx(){return spawnBioHelixCompletionFx},set spawnBioHelixCompletionFx(v){spawnBioHelixCompletionFx=v},
+get updateEnzymeGate(){return updateEnzymeGate},set updateEnzymeGate(v){updateEnzymeGate=v},
+get drawMiniDnaHelix(){return drawMiniDnaHelix},set drawMiniDnaHelix(v){drawMiniDnaHelix=v},
+get componentTokenSpriteCache(){return componentTokenSpriteCache},
+get enzymeGateSpriteCache(){return enzymeGateSpriteCache},
+get atomBaseSpriteCache(){return atomBaseSpriteCache},
+get clearBioRenderCaches(){return clearBioRenderCaches},set clearBioRenderCaches(v){clearBioRenderCaches=v},
+get componentTokenSprite(){return componentTokenSprite},set componentTokenSprite(v){componentTokenSprite=v},
+get enzymeGateSprite(){return enzymeGateSprite},set enzymeGateSprite(v){enzymeGateSprite=v},
+get drawEnzymeGate(){return drawEnzymeGate},set drawEnzymeGate(v){drawEnzymeGate=v},
+get crystalCollectedCount(){return crystalCollectedCount},set crystalCollectedCount(v){crystalCollectedCount=v},
+get crystalPathBetween(){return crystalPathBetween},set crystalPathBetween(v){crystalPathBetween=v},
+get collectCrystalsAlong(){return collectCrystalsAlong},set collectCrystalsAlong(v){collectCrystalsAlong=v},
+get drawCrystalToken(){return drawCrystalToken},set drawCrystalToken(v){drawCrystalToken=v},
+get randomLevelFromPool(){return randomLevelFromPool},set randomLevelFromPool(v){randomLevelFromPool=v},
+get openCrystalSetup(){return openCrystalSetup},set openCrystalSetup(v){openCrystalSetup=v},
+get startCrystalChallenge(){return startCrystalChallenge},set startCrystalChallenge(v){startCrystalChallenge=v},
+get resetCrystalUi(){return resetCrystalUi},set resetCrystalUi(v){resetCrystalUi=v},
+get crystalResultHtml(){return crystalResultHtml},set crystalResultHtml(v){crystalResultHtml=v},
+get showCrystalSuccess(){return showCrystalSuccess},set showCrystalSuccess(v){showCrystalSuccess=v},
+get finishCrystalTimeout(){return finishCrystalTimeout},set finishCrystalTimeout(v){finishCrystalTimeout=v},
+get confirmQuitCrystal(){return confirmQuitCrystal},set confirmQuitCrystal(v){confirmQuitCrystal=v},
+get bonusMissionSlotHtml(){return bonusMissionSlotHtml},set bonusMissionSlotHtml(v){bonusMissionSlotHtml=v},
+get openBonusLab(){return openBonusLab},set openBonusLab(v){openBonusLab=v},
+get continueClassicAfterBonus(){return continueClassicAfterBonus},set continueClassicAfterBonus(v){continueClassicAfterBonus=v},
+get chainCopy(){return chainCopy},set chainCopy(v){chainCopy=v},
+get isChainLevelEligible(){return isChainLevelEligible},set isChainLevelEligible(v){isChainLevelEligible=v},
+get chainEligibleLevels(){return chainEligibleLevels},set chainEligibleLevels(v){chainEligibleLevels=v},
+get randomChainLevelFromPool(){return randomChainLevelFromPool},set randomChainLevelFromPool(v){randomChainLevelFromPool=v},
+get buildChainPlan(){return buildChainPlan},set buildChainPlan(v){buildChainPlan=v},
+get chainRefreshStep(){return chainRefreshStep},set chainRefreshStep(v){chainRefreshStep=v},
+get chainTriggerForMove(){return chainTriggerForMove},set chainTriggerForMove(v){chainTriggerForMove=v},
+get chainChargedAtomIndex(){return chainChargedAtomIndex},set chainChargedAtomIndex(v){chainChargedAtomIndex=v},
+get chainCounterText(){return chainCounterText},set chainCounterText(v){chainCounterText=v},
+get mxSpecialCellPulse(){return mxSpecialCellPulse},set mxSpecialCellPulse(v){mxSpecialCellPulse=v},
+get chainBurstFx(){return chainBurstFx},set chainBurstFx(v){chainBurstFx=v},
+get runNextChainAuto(){return runNextChainAuto},set runNextChainAuto(v){runNextChainAuto=v},
+get beginChainReaction(){return beginChainReaction},set beginChainReaction(v){beginChainReaction=v},
+get openChainSetup(){return openChainSetup},set openChainSetup(v){openChainSetup=v},
+get startChainChallenge(){return startChainChallenge},set startChainChallenge(v){startChainChallenge=v},
+get resetChainUi(){return resetChainUi},set resetChainUi(v){resetChainUi=v},
+get chainResultHtml(){return chainResultHtml},set chainResultHtml(v){chainResultHtml=v},
+get showChainSuccess(){return showChainSuccess},set showChainSuccess(v){showChainSuccess=v},
+get finishChainTimeout(){return finishChainTimeout},set finishChainTimeout(v){finishChainTimeout=v},
+get confirmQuitChain(){return confirmQuitChain},set confirmQuitChain(v){confirmQuitChain=v},
+get reactorCopy(){return reactorCopy},set reactorCopy(v){reactorCopy=v},
+get buildReactorPlan(){return buildReactorPlan},set buildReactorPlan(v){buildReactorPlan=v},
+get isReactorLevelEligible(){return isReactorLevelEligible},set isReactorLevelEligible(v){isReactorLevelEligible=v},
+get reactorEligibleLevels(){return reactorEligibleLevels},set reactorEligibleLevels(v){reactorEligibleLevels=v},
+get randomReactorLevelFromPool(){return randomReactorLevelFromPool},set randomReactorLevelFromPool(v){randomReactorLevelFromPool=v},
+get reactorGateActive(){return reactorGateActive},set reactorGateActive(v){reactorGateActive=v},
+get reactorElapsedSeconds(){return reactorElapsedSeconds},set reactorElapsedSeconds(v){reactorElapsedSeconds=v},
+get reactorFirstActiveGate(){return reactorFirstActiveGate},set reactorFirstActiveGate(v){reactorFirstActiveGate=v},
+get reactorCounterText(){return reactorCounterText},set reactorCounterText(v){reactorCounterText=v},
+get drawReactorGate(){return drawReactorGate},set drawReactorGate(v){drawReactorGate=v},
+get reactorImpactFx(){return reactorImpactFx},set reactorImpactFx(v){reactorImpactFx=v},
+get reactorHit(){return reactorHit},set reactorHit(v){reactorHit=v},
+get openReactorSetup(){return openReactorSetup},set openReactorSetup(v){openReactorSetup=v},
+get startReactorChallenge(){return startReactorChallenge},set startReactorChallenge(v){startReactorChallenge=v},
+get resetReactorUi(){return resetReactorUi},set resetReactorUi(v){resetReactorUi=v},
+get reactorResultHtml(){return reactorResultHtml},set reactorResultHtml(v){reactorResultHtml=v},
+get showReactorSuccess(){return showReactorSuccess},set showReactorSuccess(v){showReactorSuccess=v},
+get finishReactorTimeout(){return finishReactorTimeout},set finishReactorTimeout(v){finishReactorTimeout=v},
+get confirmQuitReactor(){return confirmQuitReactor},set confirmQuitReactor(v){confirmQuitReactor=v},
+get duelCopy(){return duelCopy},set duelCopy(v){duelCopy=v},
+get duelFormatTime(){return duelFormatTime},set duelFormatTime(v){duelFormatTime=v},
+get duelEsc(){return duelEsc},set duelEsc(v){duelEsc=v},
+get duelPoolFor(){return duelPoolFor},set duelPoolFor(v){duelPoolFor=v},
+get isDuelBaseLevelSafe(){return isDuelBaseLevelSafe},set isDuelBaseLevelSafe(v){isDuelBaseLevelSafe=v},
+get isDuelAdvancedClassicLevelSafe(){return isDuelAdvancedClassicLevelSafe},set isDuelAdvancedClassicLevelSafe(v){isDuelAdvancedClassicLevelSafe=v},
+get isDuelLevelEligibleForType(){return isDuelLevelEligibleForType},set isDuelLevelEligibleForType(v){isDuelLevelEligibleForType=v},
+get duelEligibleLevelIndexes(){return duelEligibleLevelIndexes},set duelEligibleLevelIndexes(v){duelEligibleLevelIndexes=v},
+get randomDuelLevelFromPool(){return randomDuelLevelFromPool},set randomDuelLevelFromPool(v){randomDuelLevelFromPool=v},
+get DUEL_RECENT_LEVEL_KEY(){return DUEL_RECENT_LEVEL_KEY},
+get DUEL_RECENT_LEVEL_LIMIT(){return DUEL_RECENT_LEVEL_LIMIT},
+get duelRecentLevels(){return duelRecentLevels},set duelRecentLevels(v){duelRecentLevels=v},
+get rememberDuelLevels(){return rememberDuelLevels},set rememberDuelLevels(v){rememberDuelLevels=v},
+get duelBuildLevels(){return duelBuildLevels},set duelBuildLevels(v){duelBuildLevels=v},
+get duelBuildGameTypes(){return duelBuildGameTypes},set duelBuildGameTypes(v){duelBuildGameTypes=v},
+get duelMakeRounds(){return duelMakeRounds},set duelMakeRounds(v){duelMakeRounds=v},
+get duelCurrentRound(){return duelCurrentRound},set duelCurrentRound(v){duelCurrentRound=v},
+get duelStyleTitle(){return duelStyleTitle},set duelStyleTitle(v){duelStyleTitle=v},
+get duelStyleFrameClass(){return duelStyleFrameClass},set duelStyleFrameClass(v){duelStyleFrameClass=v},
+get duelScoreHtml(){return duelScoreHtml},set duelScoreHtml(v){duelScoreHtml=v},
+get duelResultText(){return duelResultText},set duelResultText(v){duelResultText=v},
+get resetDuelUi(){return resetDuelUi},set resetDuelUi(v){resetDuelUi=v},
+get onlineDuelCopy(){return onlineDuelCopy},set onlineDuelCopy(v){onlineDuelCopy=v},
+get onlineDuelErrorText(){return onlineDuelErrorText},set onlineDuelErrorText(v){onlineDuelErrorText=v},
+get preferredDuelName(){return preferredDuelName},set preferredDuelName(v){preferredDuelName=v},
+get openDuelSetup(){return openDuelSetup},set openDuelSetup(v){openDuelSetup=v},
+get openOnlineDuelMenu(){return openOnlineDuelMenu},set openOnlineDuelMenu(v){openOnlineDuelMenu=v},
+get stopQuickMatchLocal(){return stopQuickMatchLocal},set stopQuickMatchLocal(v){stopQuickMatchLocal=v},
+get finishQuickMatchFound(){return finishQuickMatchFound},set finishQuickMatchFound(v){finishQuickMatchFound=v},
+get showQuickMatchExpired(){return showQuickMatchExpired},set showQuickMatchExpired(v){showQuickMatchExpired=v},
+get expireQuickMatchSearch(){return expireQuickMatchSearch},set expireQuickMatchSearch(v){expireQuickMatchSearch=v},
+get attemptQuickMatch(){return attemptQuickMatch},set attemptQuickMatch(v){attemptQuickMatch=v},
+get showQuickMatchWaiting(){return showQuickMatchWaiting},set showQuickMatchWaiting(v){showQuickMatchWaiting=v},
+get beginQuickMatchSearch(){return beginQuickMatchSearch},set beginQuickMatchSearch(v){beginQuickMatchSearch=v},
+get openQuickMatchSetup(){return openQuickMatchSetup},set openQuickMatchSetup(v){openQuickMatchSetup=v},
+get ONLINE_QUICK_MESSAGES(){return ONLINE_QUICK_MESSAGES},
+get clearOnlineMessageProtocol(){return clearOnlineMessageProtocol},set clearOnlineMessageProtocol(v){clearOnlineMessageProtocol=v},
+get handleIncomingOnlineQuickMessage(){return handleIncomingOnlineQuickMessage},set handleIncomingOnlineQuickMessage(v){handleIncomingOnlineQuickMessage=v},
+get ONLINE_SCIENCE_FACTS(){return ONLINE_SCIENCE_FACTS},
+get onlineQuickMessageText(){return onlineQuickMessageText},set onlineQuickMessageText(v){onlineQuickMessageText=v},
+get onlineQuickMessageButtonsHtml(){return onlineQuickMessageButtonsHtml},set onlineQuickMessageButtonsHtml(v){onlineQuickMessageButtonsHtml=v},
+get showOnlineMessageToast(){return showOnlineMessageToast},set showOnlineMessageToast(v){showOnlineMessageToast=v},
+get sendOnlineQuickMessage(){return sendOnlineQuickMessage},set sendOnlineQuickMessage(v){sendOnlineQuickMessage=v},
+get bindOnlineQuickMessageButtons(){return bindOnlineQuickMessageButtons},set bindOnlineQuickMessageButtons(v){bindOnlineQuickMessageButtons=v},
+get stopOnlineFactRotation(){return stopOnlineFactRotation},set stopOnlineFactRotation(v){stopOnlineFactRotation=v},
+get updateOnlineFact(){return updateOnlineFact},set updateOnlineFact(v){updateOnlineFact=v},
+get startOnlineFactRotation(){return startOnlineFactRotation},set startOnlineFactRotation(v){startOnlineFactRotation=v},
+get onlineFactCardHtml(){return onlineFactCardHtml},set onlineFactCardHtml(v){onlineFactCardHtml=v},
+get drEScienceFactTimer(){return drEScienceFactTimer},set drEScienceFactTimer(v){drEScienceFactTimer=v},
+get drEScienceFactLast(){return drEScienceFactLast},set drEScienceFactLast(v){drEScienceFactLast=v},
+get stopDrEScienceFacts(){return stopDrEScienceFacts},set stopDrEScienceFacts(v){stopDrEScienceFacts=v},
+get scheduleDrEScienceFact(){return scheduleDrEScienceFact},set scheduleDrEScienceFact(v){scheduleDrEScienceFact=v},
+get stopOnlineSpectatorAnimation(){return stopOnlineSpectatorAnimation},set stopOnlineSpectatorAnimation(v){stopOnlineSpectatorAnimation=v},
+get publishOnlineMoveEvent(){return publishOnlineMoveEvent},set publishOnlineMoveEvent(v){publishOnlineMoveEvent=v},
+get flushOnlineLiveState(){return flushOnlineLiveState},set flushOnlineLiveState(v){flushOnlineLiveState=v},
+get queueOnlineLiveState(){return queueOnlineLiveState},set queueOnlineLiveState(v){queueOnlineLiveState=v},
+get ensureOnlineQuickChatButton(){return ensureOnlineQuickChatButton},set ensureOnlineQuickChatButton(v){ensureOnlineQuickChatButton=v},
+get toggleOnlineQuickTray(){return toggleOnlineQuickTray},set toggleOnlineQuickTray(v){toggleOnlineQuickTray=v},
+get removeOnlineQuickChat(){return removeOnlineQuickChat},set removeOnlineQuickChat(v){removeOnlineQuickChat=v},
+get ONLINE_PRESENCE_STALE_MS(){return ONLINE_PRESENCE_STALE_MS},
+get onlineTimestampMs(){return onlineTimestampMs},set onlineTimestampMs(v){onlineTimestampMs=v},
+get onlinePresenceMs(){return onlinePresenceMs},set onlinePresenceMs(v){onlinePresenceMs=v},
+get onlineDuelConnectionPaused(){return onlineDuelConnectionPaused},set onlineDuelConnectionPaused(v){onlineDuelConnectionPaused=v},
+get pauseOnlineDuelClock(){return pauseOnlineDuelClock},set pauseOnlineDuelClock(v){pauseOnlineDuelClock=v},
+get resumeOnlineDuelClock(){return resumeOnlineDuelClock},set resumeOnlineDuelClock(v){resumeOnlineDuelClock=v},
+get removeOnlineDisconnectOverlay(){return removeOnlineDisconnectOverlay},set removeOnlineDisconnectOverlay(v){removeOnlineDisconnectOverlay=v},
+get onlineReconnectStatusText(){return onlineReconnectStatusText},set onlineReconnectStatusText(v){onlineReconnectStatusText=v},
+get updateOnlineDisconnectCountdown(){return updateOnlineDisconnectCountdown},set updateOnlineDisconnectCountdown(v){updateOnlineDisconnectCountdown=v},
+get showOnlineDisconnectOverlay(){return showOnlineDisconnectOverlay},set showOnlineDisconnectOverlay(v){showOnlineDisconnectOverlay=v},
+get clearOnlineDisconnectBlock(){return clearOnlineDisconnectBlock},set clearOnlineDisconnectBlock(v){clearOnlineDisconnectBlock=v},
+get sendOnlineHeartbeat(){return sendOnlineHeartbeat},set sendOnlineHeartbeat(v){sendOnlineHeartbeat=v},
+get stopOnlinePresenceLoop(){return stopOnlinePresenceLoop},set stopOnlinePresenceLoop(v){stopOnlinePresenceLoop=v},
+get startOnlinePresenceLoop(){return startOnlinePresenceLoop},set startOnlinePresenceLoop(v){startOnlinePresenceLoop=v},
+get bootOnlinePresence(){return bootOnlinePresence},set bootOnlinePresence(v){bootOnlinePresence=v},
+get applyOnlineRemotePause(){return applyOnlineRemotePause},set applyOnlineRemotePause(v){applyOnlineRemotePause=v},
+get handleOnlineDisconnectState(){return handleOnlineDisconnectState},set handleOnlineDisconnectState(v){handleOnlineDisconnectState=v},
+get onlineRoomToDuelState(){return onlineRoomToDuelState},set onlineRoomToDuelState(v){onlineRoomToDuelState=v},
+get stopOnlineDuelListener(){return stopOnlineDuelListener},set stopOnlineDuelListener(v){stopOnlineDuelListener=v},
+get scheduleOnlineDuelListenerRetry(){return scheduleOnlineDuelListenerRetry},set scheduleOnlineDuelListenerRetry(v){scheduleOnlineDuelListenerRetry=v},
+get attachOnlineDuelListener(){return attachOnlineDuelListener},set attachOnlineDuelListener(v){attachOnlineDuelListener=v},
+get beginOnlineDuelSession(){return beginOnlineDuelSession},set beginOnlineDuelSession(v){beginOnlineDuelSession=v},
+get onlineRoomCodeHtml(){return onlineRoomCodeHtml},set onlineRoomCodeHtml(v){onlineRoomCodeHtml=v},
+get bindOnlineLeaveButton(){return bindOnlineLeaveButton},set bindOnlineLeaveButton(v){bindOnlineLeaveButton=v},
+get showOnlineWaitingRoom(){return showOnlineWaitingRoom},set showOnlineWaitingRoom(v){showOnlineWaitingRoom=v},
+get ONLINE_DUEL_COUNTDOWN_MS(){return ONLINE_DUEL_COUNTDOWN_MS},
+get onlineRoundId(){return onlineRoundId},set onlineRoundId(v){onlineRoundId=v},
+get onlineRoundServerEventMs(){return onlineRoundServerEventMs},set onlineRoundServerEventMs(v){onlineRoundServerEventMs=v},
+get onlineRoundStartMs(){return onlineRoundStartMs},set onlineRoundStartMs(v){onlineRoundStartMs=v},
+get clearOnlineRoundCountdown(){return clearOnlineRoundCountdown},set clearOnlineRoundCountdown(v){clearOnlineRoundCountdown=v},
+get startOnlineRoundNow(){return startOnlineRoundNow},set startOnlineRoundNow(v){startOnlineRoundNow=v},
+get showOnlineRoundCountdown(){return showOnlineRoundCountdown},set showOnlineRoundCountdown(v){showOnlineRoundCountdown=v},
+get showOnlineHiddenWaiting(){return showOnlineHiddenWaiting},set showOnlineHiddenWaiting(v){showOnlineHiddenWaiting=v},
+get showOnlineOpponentTurn(){return showOnlineOpponentTurn},set showOnlineOpponentTurn(v){showOnlineOpponentTurn=v},
+get showOnlineRoundResult(){return showOnlineRoundResult},set showOnlineRoundResult(v){showOnlineRoundResult=v},
+get duelFinalConfettiHtml(){return duelFinalConfettiHtml},set duelFinalConfettiHtml(v){duelFinalConfettiHtml=v},
+get duelFinalPresentationCopy(){return duelFinalPresentationCopy},set duelFinalPresentationCopy(v){duelFinalPresentationCopy=v},
+get duelFinalRoundStatsHtml(){return duelFinalRoundStatsHtml},set duelFinalRoundStatsHtml(v){duelFinalRoundStatsHtml=v},
+get duelFinalResultScreenHtml(){return duelFinalResultScreenHtml},set duelFinalResultScreenHtml(v){duelFinalResultScreenHtml=v},
+get activateDuelFinalPresentation(){return activateDuelFinalPresentation},set activateDuelFinalPresentation(v){activateDuelFinalPresentation=v},
+get duelRoomEpochSeconds(){return duelRoomEpochSeconds},set duelRoomEpochSeconds(v){duelRoomEpochSeconds=v},
+get onlineRoomIsRankedQuick(){return onlineRoomIsRankedQuick},set onlineRoomIsRankedQuick(v){onlineRoomIsRankedQuick=v},
+get processOnlineDuelRank(){return processOnlineDuelRank},set processOnlineDuelRank(v){processOnlineDuelRank=v},
+get duelRankResultHtml(){return duelRankResultHtml},set duelRankResultHtml(v){duelRankResultHtml=v},
+get animateDuelRankResult(){return animateDuelRankResult},set animateDuelRankResult(v){animateDuelRankResult=v},
+get showOnlineFinalResult(){return showOnlineFinalResult},set showOnlineFinalResult(v){showOnlineFinalResult=v},
+get showOnlineDuelConnectionError(){return showOnlineDuelConnectionError},set showOnlineDuelConnectionError(v){showOnlineDuelConnectionError=v},
+get syncOnlineDuelRoom(){return syncOnlineDuelRoom},set syncOnlineDuelRoom(v){syncOnlineDuelRoom=v},
+get forceExitOnlineDuelLocal(){return forceExitOnlineDuelLocal},set forceExitOnlineDuelLocal(v){forceExitOnlineDuelLocal=v},
+get exitOnlineDuel(){return exitOnlineDuel},set exitOnlineDuel(v){exitOnlineDuel=v},
+get submitOnlineDuelResultWithRetry(){return submitOnlineDuelResultWithRetry},set submitOnlineDuelResultWithRetry(v){submitOnlineDuelResultWithRetry=v},
+get finishOnlineDuelTurn(){return finishOnlineDuelTurn},set finishOnlineDuelTurn(v){finishOnlineDuelTurn=v},
+get openLocalDuelSetup(){return openLocalDuelSetup},set openLocalDuelSetup(v){openLocalDuelSetup=v},
+get startDuelTurn(){return startDuelTurn},set startDuelTurn(v){startDuelTurn=v},
+get finishDuelTurn(){return finishDuelTurn},set finishDuelTurn(v){finishDuelTurn=v},
+get duelRoundWinner(){return duelRoundWinner},set duelRoundWinner(v){duelRoundWinner=v},
+get finishDuelRound(){return finishDuelRound},set finishDuelRound(v){finishDuelRound=v},
+get duelRoundHistoryHtml(){return duelRoundHistoryHtml},set duelRoundHistoryHtml(v){duelRoundHistoryHtml=v},
+get showDuelFinalResult(){return showDuelFinalResult},set showDuelFinalResult(v){showDuelFinalResult=v},
+get finishDuelTimeout(){return finishDuelTimeout},set finishDuelTimeout(v){finishDuelTimeout=v},
+get confirmQuitDuel(){return confirmQuitDuel},set confirmQuitDuel(v){confirmQuitDuel=v},
+get todaysLevelIndex(){return todaysLevelIndex},set todaysLevelIndex(v){todaysLevelIndex=v},
+get LEVEL42_COMBO_KEY(){return LEVEL42_COMBO_KEY},
+get level42ComboSeen(){return level42ComboSeen},set level42ComboSeen(v){level42ComboSeen=v},
+get markLevel42ComboSeen(){return markLevel42ComboSeen},set markLevel42ComboSeen(v){markLevel42ComboSeen=v},
+get chemicalFormulaClass(){return chemicalFormulaClass},set chemicalFormulaClass(v){chemicalFormulaClass=v},
+get fitFormulaNode(){return fitFormulaNode},set fitFormulaNode(v){fitFormulaNode=v},
+get fitGoalNameNode(){return fitGoalNameNode},set fitGoalNameNode(v){fitGoalNameNode=v},
+get levelMoleculeInfoHtml(){return levelMoleculeInfoHtml},set levelMoleculeInfoHtml(v){levelMoleculeInfoHtml=v},
+get announceLevelStartAfterBriefing(){return announceLevelStartAfterBriefing},set announceLevelStartAfterBriefing(v){announceLevelStartAfterBriefing=v},
+get startDaily(){return startDaily},set startDaily(v){startDaily=v},
+get goToLevel(){return goToLevel},set goToLevel(v){goToLevel=v},
+get storyChapterIndex(){return storyChapterIndex},set storyChapterIndex(v){storyChapterIndex=v},
+get STORY_UI(){return STORY_UI},
+get storyUi(){return storyUi},set storyUi(v){storyUi=v},
+get storyTextValue(){return storyTextValue},set storyTextValue(v){storyTextValue=v},
+get storyChapterLabel(){return storyChapterLabel},set storyChapterLabel(v){storyChapterLabel=v},
+get expansionStoryAct(){return expansionStoryAct},set expansionStoryAct(v){expansionStoryAct=v},
+get splitStoryTextIntoPages(){return splitStoryTextIntoPages},set splitStoryTextIntoPages(v){splitStoryTextIntoPages=v},
+get expansionTriptychCrops(){return expansionTriptychCrops},set expansionTriptychCrops(v){expansionTriptychCrops=v},
+get expansionStorySubject(){return expansionStorySubject},set expansionStorySubject(v){expansionStorySubject=v},
+get R180_STORY_NOTES(){return R180_STORY_NOTES},
+get expansionStoryDialogue(){return expansionStoryDialogue},set expansionStoryDialogue(v){expansionStoryDialogue=v},
+get expansionStoryPageCaption(){return expansionStoryPageCaption},set expansionStoryPageCaption(v){expansionStoryPageCaption=v},
+get expansionTriptychPages(){return expansionTriptychPages},set expansionTriptychPages(v){expansionTriptychPages=v},
+get storyEpisodeForIndex(){return storyEpisodeForIndex},set storyEpisodeForIndex(v){storyEpisodeForIndex=v},
+get storyWorldForEpisode(){return storyWorldForEpisode},set storyWorldForEpisode(v){storyWorldForEpisode=v},
+get storyChapterArt(){return storyChapterArt},set storyChapterArt(v){storyChapterArt=v},
+get storyPagesFor(){return storyPagesFor},set storyPagesFor(v){storyPagesFor=v},
+get storyContinueAction(){return storyContinueAction},set storyContinueAction(v){storyContinueAction=v},
+get storyPageIndex(){return storyPageIndex},set storyPageIndex(v){storyPageIndex=v},
+get storyPageList(){return storyPageList},set storyPageList(v){storyPageList=v},
+get storyActiveLevel(){return storyActiveLevel},set storyActiveLevel(v){storyActiveLevel=v},
+get storyActiveIndex(){return storyActiveIndex},set storyActiveIndex(v){storyActiveIndex=v},
+get CURRENT_STORY_SCHEMA(){return CURRENT_STORY_SCHEMA},
+get CURRENT_STORY_VISUAL_SCHEMA(){return CURRENT_STORY_VISUAL_SCHEMA},
+get ensureStorySeenSchema(){return ensureStorySeenSchema},set ensureStorySeenSchema(v){ensureStorySeenSchema=v},
+get ensureStoryPanel(){return ensureStoryPanel},set ensureStoryPanel(v){ensureStoryPanel=v},
+get preloadStoryNeighbors(){return preloadStoryNeighbors},set preloadStoryNeighbors(v){preloadStoryNeighbors=v},
+get renderStoryPage(){return renderStoryPage},set renderStoryPage(v){renderStoryPage=v},
+get showLevelStory(){return showLevelStory},set showLevelStory(v){showLevelStory=v},
+get markStorySeen(){return markStorySeen},set markStorySeen(v){markStorySeen=v},
+get queueLevelStory(){return queueLevelStory},set queueLevelStory(v){queueLevelStory=v},
+get mxNextMolTransitionTimer(){return mxNextMolTransitionTimer},set mxNextMolTransitionTimer(v){mxNextMolTransitionTimer=v},
+get levelNavigationBusy(){return levelNavigationBusy},set levelNavigationBusy(v){levelNavigationBusy=v},
+get showNextMoleculeTransition(){return showNextMoleculeTransition},set showNextMoleculeTransition(v){showNextMoleculeTransition=v},
+get directNextBusy(){return directNextBusy},set directNextBusy(v){directNextBusy=v},
+get directAdvanceToNextLevel(){return directAdvanceToNextLevel},set directAdvanceToNextLevel(v){directAdvanceToNextLevel=v},
+get qaStoryArtReplay(){return qaStoryArtReplay},set qaStoryArtReplay(v){qaStoryArtReplay=v},
+get goToLevelWithStory(){return goToLevelWithStory},set goToLevelWithStory(v){goToLevelWithStory=v},
+get moxyBlinkTimer(){return moxyBlinkTimer},set moxyBlinkTimer(v){moxyBlinkTimer=v},
+get moxyDrEInteractionBusy(){return moxyDrEInteractionBusy},set moxyDrEInteractionBusy(v){moxyDrEInteractionBusy=v},
+get ensureMoxyGameCompanion(){return ensureMoxyGameCompanion},set ensureMoxyGameCompanion(v){ensureMoxyGameCompanion=v},
+get hideMoxyGameCompanion(){return hideMoxyGameCompanion},set hideMoxyGameCompanion(v){hideMoxyGameCompanion=v},
+get refreshMoxyGameCompanion(){return refreshMoxyGameCompanion},set refreshMoxyGameCompanion(v){refreshMoxyGameCompanion=v},
+get moxyPose(){return moxyPose},set moxyPose(v){moxyPose=v},
+get moxyReact(){return moxyReact},set moxyReact(v){moxyReact=v},
+get moxyGameEvent(){return moxyGameEvent},set moxyGameEvent(v){moxyGameEvent=v},
+get showMoxyExpression(){return showMoxyExpression},set showMoxyExpression(v){showMoxyExpression=v},
+get setMoxyGesture(){return setMoxyGesture},set setMoxyGesture(v){setMoxyGesture=v},
+get scheduleMoxyBlink(){return scheduleMoxyBlink},set scheduleMoxyBlink(v){scheduleMoxyBlink=v},
+get scheduleMoxyIdleLife(){return scheduleMoxyIdleLife},set scheduleMoxyIdleLife(v){scheduleMoxyIdleLife=v},
+get moxyGelSfx(){return moxyGelSfx},set moxyGelSfx(v){moxyGelSfx=v},
+get visitDrEWithMoxy(){return visitDrEWithMoxy},set visitDrEWithMoxy(v){visitDrEWithMoxy=v},
+get runMoxyDrEInteraction(){return runMoxyDrEInteraction},set runMoxyDrEInteraction(v){runMoxyDrEInteraction=v},
+get scheduleMoxyDrEInteraction(){return scheduleMoxyDrEInteraction},set scheduleMoxyDrEInteraction(v){scheduleMoxyDrEInteraction=v},
+get moxyDrEInteractionSafe(){return moxyDrEInteractionSafe},set moxyDrEInteractionSafe(v){moxyDrEInteractionSafe=v},
+get onboardingKey(){return onboardingKey},set onboardingKey(v){onboardingKey=v},
+get onboardingSeen(){return onboardingSeen},set onboardingSeen(v){onboardingSeen=v},
+get markOnboardingSeen(){return markOnboardingSeen},set markOnboardingSeen(v){markOnboardingSeen=v},
+get showFoundationBriefing(){return showFoundationBriefing},set showFoundationBriefing(v){showFoundationBriefing=v},
+get preparedLevelRevealToken(){return preparedLevelRevealToken},set preparedLevelRevealToken(v){preparedLevelRevealToken=v},
+get revealPreparedLevel(){return revealPreparedLevel},set revealPreparedLevel(v){revealPreparedLevel=v},
+get startLevel(){return startLevel},set startLevel(v){startLevel=v},
+get tutorialSay(){return tutorialSay},set tutorialSay(v){tutorialSay=v},
+get tutorialCellRect(){return tutorialCellRect},set tutorialCellRect(v){tutorialCellRect=v},
+get tutorialSpotRect(){return tutorialSpotRect},set tutorialSpotRect(v){tutorialSpotRect=v},
+get tutorialSpotEl(){return tutorialSpotEl},set tutorialSpotEl(v){tutorialSpotEl=v},
+get tutorialGoalAlignToken(){return tutorialGoalAlignToken},set tutorialGoalAlignToken(v){tutorialGoalAlignToken=v},
+get alignTutorialGoalSpot(){return alignTutorialGoalSpot},set alignTutorialGoalSpot(v){alignTutorialGoalSpot=v},
+get scheduleTutorialGoalAlignment(){return scheduleTutorialGoalAlignment},set scheduleTutorialGoalAlignment(v){scheduleTutorialGoalAlignment=v},
+get tutorialSpotOff(){return tutorialSpotOff},set tutorialSpotOff(v){tutorialSpotOff=v},
+get tutorialArrowAt(){return tutorialArrowAt},set tutorialArrowAt(v){tutorialArrowAt=v},
+get tutorialArrowOff(){return tutorialArrowOff},set tutorialArrowOff(v){tutorialArrowOff=v},
+get tutorialArrowToEl(){return tutorialArrowToEl},set tutorialArrowToEl(v){tutorialArrowToEl=v},
+get TUT_ARROW(){return TUT_ARROW},
+get loadTutorialPuzzle(){return loadTutorialPuzzle},set loadTutorialPuzzle(v){loadTutorialPuzzle=v},
+get mxTrack(){return mxTrack},set mxTrack(v){mxTrack=v},
+get mxTelemetryMode(){return mxTelemetryMode},set mxTelemetryMode(v){mxTelemetryMode=v},
+get mxTelemetryAttemptSeconds(){return mxTelemetryAttemptSeconds},set mxTelemetryAttemptSeconds(v){mxTelemetryAttemptSeconds=v},
+get mxTelemetryLevelParams(){return mxTelemetryLevelParams},set mxTelemetryLevelParams(v){mxTelemetryLevelParams=v},
+get mxTelemetrySetLevel(){return mxTelemetrySetLevel},set mxTelemetrySetLevel(v){mxTelemetrySetLevel=v},
+get tutorialRuntimeToken(){return tutorialRuntimeToken},set tutorialRuntimeToken(v){tutorialRuntimeToken=v},
+get startTutorial(){return startTutorial},set startTutorial(v){startTutorial=v},
+get tutorialGoStep(){return tutorialGoStep},set tutorialGoStep(v){tutorialGoStep=v},
+get tutorialHintT(){return tutorialHintT},set tutorialHintT(v){tutorialHintT=v},
+get clearTutorialRuntime(){return clearTutorialRuntime},set clearTutorialRuntime(v){clearTutorialRuntime=v},
+get endTutorial(){return endTutorial},set endTutorial(v){endTutorial=v},
+get starsForMoves(){return starsForMoves},set starsForMoves(v){starsForMoves=v},
+get campaignOneStarLimit(){return campaignOneStarLimit},set campaignOneStarLimit(v){campaignOneStarLimit=v},
+get campaignHardMoveCap(){return campaignHardMoveCap},set campaignHardMoveCap(v){campaignHardMoveCap=v},
+get hardMoveCapRemaining(){return hardMoveCapRemaining},set hardMoveCapRemaining(v){hardMoveCapRemaining=v},
+get hardMoveCapWarningThreshold(){return hardMoveCapWarningThreshold},set hardMoveCapWarningThreshold(v){hardMoveCapWarningThreshold=v},
+get zeroStarWindowCopy(){return zeroStarWindowCopy},set zeroStarWindowCopy(v){zeroStarWindowCopy=v},
+get zeroStarCapResetCopy(){return zeroStarCapResetCopy},set zeroStarCapResetCopy(v){zeroStarCapResetCopy=v},
+get maybeWarnHardMoveCap(){return maybeWarnHardMoveCap},set maybeWarnHardMoveCap(v){maybeWarnHardMoveCap=v},
+get showHardMoveCapModal(){return showHardMoveCapModal},set showHardMoveCapModal(v){showHardMoveCapModal=v},
+get autoResetCampaignAtMoveCap(){return autoResetCampaignAtMoveCap},set autoResetCampaignAtMoveCap(v){autoResetCampaignAtMoveCap=v},
+get hardMoveCapBlocksNextMove(){return hardMoveCapBlocksNextMove},set hardMoveCapBlocksNextMove(v){hardMoveCapBlocksNextMove=v},
+get mxFitActionRailToEdward(){return mxFitActionRailToEdward},set mxFitActionRailToEdward(v){mxFitActionRailToEdward=v},
+get updateHUD(){return updateHUD},set updateHUD(v){updateHUD=v},
+get installGameFeelPolish(){return installGameFeelPolish},set installGameFeelPolish(v){installGameFeelPolish=v},
+get gameFeelWallContact(){return gameFeelWallContact},set gameFeelWallContact(v){gameFeelWallContact=v},
+get landingContactMeta(){return landingContactMeta},set landingContactMeta(v){landingContactMeta=v},
+get gameFeelLandingContact(){return gameFeelLandingContact},set gameFeelLandingContact(v){gameFeelLandingContact=v},
+get gameFeelAtomTrail(){return gameFeelAtomTrail},set gameFeelAtomTrail(v){gameFeelAtomTrail=v},
+get mxTrailStamp(){return mxTrailStamp},set mxTrailStamp(v){mxTrailStamp=v},
+get gameFeelMovingTrail(){return gameFeelMovingTrail},set gameFeelMovingTrail(v){gameFeelMovingTrail=v},
+get gameFeelToolFx(){return gameFeelToolFx},set gameFeelToolFx(v){gameFeelToolFx=v},
+get gameFeelBarrierConstruct(){return gameFeelBarrierConstruct},set gameFeelBarrierConstruct(v){gameFeelBarrierConstruct=v},
+get gameFeelPrecisionPulse(){return gameFeelPrecisionPulse},set gameFeelPrecisionPulse(v){gameFeelPrecisionPulse=v},
+get animateResultCoins(){return animateResultCoins},set animateResultCoins(v){animateResultCoins=v},
+get flyMoleCoinsToCounter(){return flyMoleCoinsToCounter},set flyMoleCoinsToCounter(v){flyMoleCoinsToCounter=v},
+get gameFeelToolState(){return gameFeelToolState},set gameFeelToolState(v){gameFeelToolState=v},
+get gameFeelWinBurst(){return gameFeelWinBurst},set gameFeelWinBurst(v){gameFeelWinBurst=v},
+get slidePlan(){return slidePlan},set slidePlan(v){slidePlan=v},
+get slideDest(){return slideDest},set slideDest(v){slideDest=v},
+get isFullyBoxed(){return isFullyBoxed},set isFullyBoxed(v){isFullyBoxed=v},
+get restoreTemporaryBarriers(){return restoreTemporaryBarriers},set restoreTemporaryBarriers(v){restoreTemporaryBarriers=v},
+get breakTemporaryBarrier(){return breakTemporaryBarrier},set breakTemporaryBarrier(v){breakTemporaryBarrier=v},
+get move(){return move},set move(v){move=v},
+get applyLightningAtoms(){return applyLightningAtoms},set applyLightningAtoms(v){applyLightningAtoms=v},
+get lightningConnectedGroup(){return lightningConnectedGroup},set lightningConnectedGroup(v){lightningConnectedGroup=v},
+get specialAtomSfx(){return specialAtomSfx},set specialAtomSfx(v){specialAtomSfx=v},
+get specialAtomImpactFx(){return specialAtomImpactFx},set specialAtomImpactFx(v){specialAtomImpactFx=v},
+get lightningBurst(){return lightningBurst},set lightningBurst(v){lightningBurst=v},
+get checkLightning(){return checkLightning},set checkLightning(v){checkLightning=v},
+get checkZombie(){return checkZombie},set checkZombie(v){checkZombie=v},
+get checkStick(){return checkStick},set checkStick(v){checkStick=v},
+get checkMelt(){return checkMelt},set checkMelt(v){checkMelt=v},
+get checkFragileImpact(){return checkFragileImpact},set checkFragileImpact(v){checkFragileImpact=v},
+get moleculeGeometryReady(){return moleculeGeometryReady},set moleculeGeometryReady(v){moleculeGeometryReady=v},
+get afterMove(){return afterMove},set afterMove(v){afterMove=v},
+get undo(){return undo},set undo(v){undo=v},
+get rotatingChamberRouteAction(){return rotatingChamberRouteAction},set rotatingChamberRouteAction(v){rotatingChamberRouteAction=v},
+get rotatingChamberRouteIndex(){return rotatingChamberRouteIndex},set rotatingChamberRouteIndex(v){rotatingChamberRouteIndex=v},
+get rotatingChamberRoutePlayable(){return rotatingChamberRoutePlayable},set rotatingChamberRoutePlayable(v){rotatingChamberRoutePlayable=v},
+get rotatingChamberHintMessage(){return rotatingChamberHintMessage},set rotatingChamberHintMessage(v){rotatingChamberHintMessage=v},
+get showSpecificHint(){return showSpecificHint},set showSpecificHint(v){showSpecificHint=v},
+get scheduleAutoHint2(){return scheduleAutoHint2},set scheduleAutoHint2(v){scheduleAutoHint2=v},
+get labToolStressLevel(){return labToolStressLevel},set labToolStressLevel(v){labToolStressLevel=v},
+get labToolStress(){return labToolStress},set labToolStress(v){labToolStress=v},
+get labToolNudges(){return labToolNudges},set labToolNudges(v){labToolNudges=v},
+get labToolIntroQueued(){return labToolIntroQueued},set labToolIntroQueued(v){labToolIntroQueued=v},
+get resetLabToolCoach(){return resetLabToolCoach},set resetLabToolCoach(v){resetLabToolCoach=v},
+get labToolCoachEligible(){return labToolCoachEligible},set labToolCoachEligible(v){labToolCoachEligible=v},
+get labToolSuggestedId(){return labToolSuggestedId},set labToolSuggestedId(v){labToolSuggestedId=v},
+get labToolEinsteinText(){return labToolEinsteinText},set labToolEinsteinText(v){labToolEinsteinText=v},
+get showLabToolReminder(){return showLabToolReminder},set showLabToolReminder(v){showLabToolReminder=v},
+get noteLabToolStress(){return noteLabToolStress},set noteLabToolStress(v){noteLabToolStress=v},
+get scheduleLabToolsIntro(){return scheduleLabToolsIntro},set scheduleLabToolsIntro(v){scheduleLabToolsIntro=v},
+get reactiveHintTimer(){return reactiveHintTimer},set reactiveHintTimer(v){reactiveHintTimer=v},
+get reactiveHintToken(){return reactiveHintToken},set reactiveHintToken(v){reactiveHintToken=v},
+get reactiveHintComments(){return reactiveHintComments},set reactiveHintComments(v){reactiveHintComments=v},
+get reactiveHintChecks(){return reactiveHintChecks},set reactiveHintChecks(v){reactiveHintChecks=v},
+get reactiveHintLastMove(){return reactiveHintLastMove},set reactiveHintLastMove(v){reactiveHintLastMove=v},
+get reactiveHintLastAt(){return reactiveHintLastAt},set reactiveHintLastAt(v){reactiveHintLastAt=v},
+get deadlockRescueKey(){return deadlockRescueKey},set deadlockRescueKey(v){deadlockRescueKey=v},
+get reactiveHintReset(){return reactiveHintReset},set reactiveHintReset(v){reactiveHintReset=v},
+get reactiveHintEligible(){return reactiveHintEligible},set reactiveHintEligible(v){reactiveHintEligible=v},
+get reactiveEinsteinText(){return reactiveEinsteinText},set reactiveEinsteinText(v){reactiveEinsteinText=v},
+get dispatchSupportButton(){return dispatchSupportButton},set dispatchSupportButton(v){dispatchSupportButton=v},
+get showDeadlockRescue(){return showDeadlockRescue},set showDeadlockRescue(v){showDeadlockRescue=v},
+get reactiveEinsteinSpeak(){return reactiveEinsteinSpeak},set reactiveEinsteinSpeak(v){reactiveEinsteinSpeak=v},
+get scheduleReactiveEinstein(){return scheduleReactiveEinstein},set scheduleReactiveEinstein(v){scheduleReactiveEinstein=v},
+get smartHintSnapshot(){return smartHintSnapshot},set smartHintSnapshot(v){smartHintSnapshot=v},
+get smartHintReqSeq(){return smartHintReqSeq},set smartHintReqSeq(v){smartHintReqSeq=v},
+get smartHintWorker(){return smartHintWorker},set smartHintWorker(v){smartHintWorker=v},
+get smartHintWorkerBusyId(){return smartHintWorkerBusyId},set smartHintWorkerBusyId(v){smartHintWorkerBusyId=v},
+get smartHintWorkerIdleTimer(){return smartHintWorkerIdleTimer},set smartHintWorkerIdleTimer(v){smartHintWorkerIdleTimer=v},
+get smartHintPending(){return smartHintPending},
+get disposeSmartHintWorker(){return disposeSmartHintWorker},set disposeSmartHintWorker(v){disposeSmartHintWorker=v},
+get scheduleSmartHintWorkerIdleDispose(){return scheduleSmartHintWorkerIdleDispose},set scheduleSmartHintWorkerIdleDispose(v){scheduleSmartHintWorkerIdleDispose=v},
+get ensureSmartHintWorker(){return ensureSmartHintWorker},set ensureSmartHintWorker(v){ensureSmartHintWorker=v},
+get requestSmartHintPath(){return requestSmartHintPath},set requestSmartHintPath(v){requestSmartHintPath=v},
+get smartHintAxisText(){return smartHintAxisText},set smartHintAxisText(v){smartHintAxisText=v},
+get smartHintFocusText(){return smartHintFocusText},set smartHintFocusText(v){smartHintFocusText=v},
+get synthesizerHintText(){return synthesizerHintText},set synthesizerHintText(v){synthesizerHintText=v},
+get repulsorHintText(){return repulsorHintText},set repulsorHintText(v){repulsorHintText=v},
+get showGeneralHint(){return showGeneralHint},set showGeneralHint(v){showGeneralHint=v},
+get hint(){return hint},set hint(v){hint=v},
+get moleCoinInline(){return moleCoinInline},set moleCoinInline(v){moleCoinInline=v},
+get offerPaidHint(){return offerPaidHint},set offerPaidHint(v){offerPaidHint=v},
+get pathStates(){return pathStates},set pathStates(v){pathStates=v},
+get stateKey(){return stateKey},set stateKey(v){stateKey=v},
+get certifiedRouteProgress(){return certifiedRouteProgress},set certifiedRouteProgress(v){certifiedRouteProgress=v},
+get matchCurrentToPath(){return matchCurrentToPath},set matchCurrentToPath(v){matchCurrentToPath=v},
+get hintPurchaseBusy(){return hintPurchaseBusy},set hintPurchaseBusy(v){hintPurchaseBusy=v},
+get autoSolveInProgress(){return autoSolveInProgress},set autoSolveInProgress(v){autoSolveInProgress=v},
+get autoSolveExecutingStep(){return autoSolveExecutingStep},set autoSolveExecutingStep(v){autoSolveExecutingStep=v},
+get autoSolveRunId(){return autoSolveRunId},set autoSolveRunId(v){autoSolveRunId=v},
+get activeHintCharge(){return activeHintCharge},set activeHintCharge(v){activeHintCharge=v},
+get finishHintTransaction(){return finishHintTransaction},set finishHintTransaction(v){finishHintTransaction=v},
+get refundCurrentHintCharge(){return refundCurrentHintCharge},set refundCurrentHintCharge(v){refundCurrentHintCharge=v},
+get autoSolveGateBlocked(){return autoSolveGateBlocked},set autoSolveGateBlocked(v){autoSolveGateBlocked=v},
+get hintPlayMode(){return hintPlayMode},set hintPlayMode(v){hintPlayMode=v},
+get refundHintCoins(){return refundHintCoins},set refundHintCoins(v){refundHintCoins=v},
+get displayExactMove(){return displayExactMove},set displayExactMove(v){displayExactMove=v},
+get startFullSolution(){return startFullSolution},set startFullSolution(v){startFullSolution=v},
+get buyHint(){return buyHint},set buyHint(v){buyHint=v},
+get playAutoSolve(){return playAutoSolve},set playAutoSolve(v){playAutoSolve=v},
+get performanceCopy(){return performanceCopy},set performanceCopy(v){performanceCopy=v},
+get getPerformance(){return getPerformance},set getPerformance(v){getPerformance=v},
+get performanceMetaLabel(){return performanceMetaLabel},set performanceMetaLabel(v){performanceMetaLabel=v},
+get performanceBestLabel(){return performanceBestLabel},set performanceBestLabel(v){performanceBestLabel=v},
+get performanceAssistedLabel(){return performanceAssistedLabel},set performanceAssistedLabel(v){performanceAssistedLabel=v},
+get fitPerformanceGradeText(){return fitPerformanceGradeText},set fitPerformanceGradeText(v){fitPerformanceGradeText=v},
+get showPerformanceGrade(){return showPerformanceGrade},set showPerformanceGrade(v){showPerformanceGrade=v},
+get performanceResultHtml(){return performanceResultHtml},set performanceResultHtml(v){performanceResultHtml=v},
+get mxLevelFxRecipe(){return mxLevelFxRecipe},set mxLevelFxRecipe(v){mxLevelFxRecipe=v},
+get mxFxRng(){return mxFxRng},set mxFxRng(v){mxFxRng=v},
+get mxFxDirectionAngle(){return mxFxDirectionAngle},set mxFxDirectionAngle(v){mxFxDirectionAngle=v},
+get mxShuffleSeeded(){return mxShuffleSeeded},set mxShuffleSeeded(v){mxShuffleSeeded=v},
+get mxLevelBondFx(){return mxLevelBondFx},set mxLevelBondFx(v){mxLevelBondFx=v},
+get mxLevelSignatureTone(){return mxLevelSignatureTone},set mxLevelSignatureTone(v){mxLevelSignatureTone=v},
+get mxSpawnRecipeParticles(){return mxSpawnRecipeParticles},set mxSpawnRecipeParticles(v){mxSpawnRecipeParticles=v},
+get spawnLevelSignatureFx(){return spawnLevelSignatureFx},set spawnLevelSignatureFx(v){spawnLevelSignatureFx=v},
+get mxSigPoint(){return mxSigPoint},set mxSigPoint(v){mxSigPoint=v},
+get mxDrawSigShape(){return mxDrawSigShape},set mxDrawSigShape(v){mxDrawSigShape=v},
+get MOLECULE_INFO_HOLD_MS(){return MOLECULE_INFO_HOLD_MS},
+get MOLECULE_INFO_FADE_MS(){return MOLECULE_INFO_FADE_MS},
+get RESULT_MODAL_DELAY_MS(){return RESULT_MODAL_DELAY_MS},
+get completionFlowTiming(){return completionFlowTiming},set completionFlowTiming(v){completionFlowTiming=v},
+get completionResultTimer(){return completionResultTimer},set completionResultTimer(v){completionResultTimer=v},
+get MX_PERFECT_BOARD_CLASSES(){return MX_PERFECT_BOARD_CLASSES},
+get mxPerfectBoardTimer(){return mxPerfectBoardTimer},set mxPerfectBoardTimer(v){mxPerfectBoardTimer=v},
+get playPerfectBoardCelebration(){return playPerfectBoardCelebration},set playPerfectBoardCelebration(v){playPerfectBoardCelebration=v},
+get gameFeelCompletionSnap(){return gameFeelCompletionSnap},set gameFeelCompletionSnap(v){gameFeelCompletionSnap=v},
+get winSeq(){return winSeq},set winSeq(v){winSeq=v},
+get dailyModal(){return dailyModal},set dailyModal(v){dailyModal=v},
+get rankUpCelebration(){return rankUpCelebration},set rankUpCelebration(v){rankUpCelebration=v},
+get nobelCelebration(){return nobelCelebration},set nobelCelebration(v){nobelCelebration=v},
+get showNobelEpilogue(){return showNobelEpilogue},set showNobelEpilogue(v){showNobelEpilogue=v},
+get showExpansionFinalEpilogue(){return showExpansionFinalEpilogue},set showExpansionFinalEpilogue(v){showExpansionFinalEpilogue=v},
+get accountMilestoneInviteEligible(){return accountMilestoneInviteEligible},set accountMilestoneInviteEligible(v){accountMilestoneInviteEligible=v},
+get accountMilestoneInviteHtml(){return accountMilestoneInviteHtml},set accountMilestoneInviteHtml(v){accountMilestoneInviteHtml=v},
+get nobelCertificateName(){return nobelCertificateName},set nobelCertificateName(v){nobelCertificateName=v},
+get nobelCertificateHtml(){return nobelCertificateHtml},set nobelCertificateHtml(v){nobelCertificateHtml=v},
+get roundedRectPath(){return roundedRectPath},set roundedRectPath(v){roundedRectPath=v},
+get buildNobelCertificateCanvas(){return buildNobelCertificateCanvas},set buildNobelCertificateCanvas(v){buildNobelCertificateCanvas=v},
+get certificateBlob(){return certificateBlob},set certificateBlob(v){certificateBlob=v},
+get saveNobelCertificateImage(){return saveNobelCertificateImage},set saveNobelCertificateImage(v){saveNobelCertificateImage=v},
+get shareNobelCertificate(){return shareNobelCertificate},set shareNobelCertificate(v){shareNobelCertificate=v},
+get openMoleculeInCollection(){return openMoleculeInCollection},set openMoleculeInCollection(v){openMoleculeInCollection=v},
+get resultIdleTimers(){return resultIdleTimers},set resultIdleTimers(v){resultIdleTimers=v},
+get clearResultIdleTimers(){return clearResultIdleTimers},set clearResultIdleTimers(v){clearResultIdleTimers=v},
+get scheduleResultIdleSlowdown(){return scheduleResultIdleSlowdown},set scheduleResultIdleSlowdown(v){scheduleResultIdleSlowdown=v},
+get winModal(){return winModal},set winModal(v){winModal=v},
+get installModalScrollIndicator(){return installModalScrollIndicator},set installModalScrollIndicator(v){installModalScrollIndicator=v},
+get modalActionQueue(){return modalActionQueue},
+get modalCloseTimer(){return modalCloseTimer},set modalCloseTimer(v){modalCloseTimer=v},
+get modalReturnFocus(){return modalReturnFocus},set modalReturnFocus(v){modalReturnFocus=v},
+get openModal(){return openModal},set openModal(v){openModal=v},
+get runWhenModalFree(){return runWhenModalFree},set runWhenModalFree(v){runWhenModalFree=v},
+get runNextModalAction(){return runNextModalAction},set runNextModalAction(v){runNextModalAction=v},
+get closeModal(){return closeModal},set closeModal(v){closeModal=v},
+get accountState(){return accountState},set accountState(v){accountState=v},
+get accountAuthBound(){return accountAuthBound},set accountAuthBound(v){accountAuthBound=v},
+get accountToastTimer(){return accountToastTimer},set accountToastTimer(v){accountToastTimer=v},
+get accountReconcilePromise(){return accountReconcilePromise},set accountReconcilePromise(v){accountReconcilePromise=v},
+get accountCopy(){return accountCopy},set accountCopy(v){accountCopy=v},
+get escAttr(){return escAttr},set escAttr(v){escAttr=v},
+get mxFirebaseAuthPlugin(){return mxFirebaseAuthPlugin},set mxFirebaseAuthPlugin(v){mxFirebaseAuthPlugin=v},
+get withAuthTimeout(){return withAuthTimeout},set withAuthTimeout(v){withAuthTimeout=v},
+get appleLogoHtml(){return appleLogoHtml},set appleLogoHtml(v){appleLogoHtml=v},
+get AUTH_ERROR_6(){return AUTH_ERROR_6},
+get authErrorText(){return authErrorText},set authErrorText(v){authErrorText=v},
+get setAccountState(){return setAccountState},set setAccountState(v){setAccountState=v},
+get showGuestAccountToast(){return showGuestAccountToast},set showGuestAccountToast(v){showGuestAccountToast=v},
+get findProfileById(){return findProfileById},set findProfileById(v){findProfileById=v},
+get uniqueProfileName(){return uniqueProfileName},set uniqueProfileName(v){uniqueProfileName=v},
+get profileHasMeaningfulProgress(){return profileHasMeaningfulProgress},set profileHasMeaningfulProgress(v){profileHasMeaningfulProgress=v},
+get autoGuestName(){return autoGuestName},set autoGuestName(v){autoGuestName=v},
+get createAutoGuestProfile(){return createAutoGuestProfile},set createAutoGuestProfile(v){createAutoGuestProfile=v},
+get setCurrentProfileNickname(){return setCurrentProfileNickname},set setCurrentProfileNickname(v){setCurrentProfileNickname=v},
+get isWhitewayOwnerAccount(){return isWhitewayOwnerAccount},set isWhitewayOwnerAccount(v){isWhitewayOwnerAccount=v},
+get hasLocalWhitewayIdentity(){return hasLocalWhitewayIdentity},set hasLocalWhitewayIdentity(v){hasLocalWhitewayIdentity=v},
+get enforceWhitewayCanonicalProfile(){return enforceWhitewayCanonicalProfile},set enforceWhitewayCanonicalProfile(v){enforceWhitewayCanonicalProfile=v},
+get resetLocalAccountData(){return resetLocalAccountData},set resetLocalAccountData(v){resetLocalAccountData=v},
+get mergeCloudData(){return mergeCloudData},set mergeCloudData(v){mergeCloudData=v},
+get cloudAuthoritativeProfile(){return cloudAuthoritativeProfile},set cloudAuthoritativeProfile(v){cloudAuthoritativeProfile=v},
+get normalizedPlayerName(){return normalizedPlayerName},set normalizedPlayerName(v){normalizedPlayerName=v},
+get accountProfileScope(){return accountProfileScope},set accountProfileScope(v){accountProfileScope=v},
+get timedProfileSet(){return timedProfileSet},set timedProfileSet(v){timedProfileSet=v},
+get updateTimedProfileSet(){return updateTimedProfileSet},set updateTimedProfileSet(v){updateTimedProfileSet=v},
+get pendingProfileIds(){return pendingProfileIds},set pendingProfileIds(v){pendingProfileIds=v},
+get suppressedProfileIds(){return suppressedProfileIds},set suppressedProfileIds(v){suppressedProfileIds=v},
+get markPendingProfileId(){return markPendingProfileId},set markPendingProfileId(v){markPendingProfileId=v},
+get clearPendingProfileId(){return clearPendingProfileId},set clearPendingProfileId(v){clearPendingProfileId=v},
+get suppressCloudProfileId(){return suppressCloudProfileId},set suppressCloudProfileId(v){suppressCloudProfileId=v},
+get activeProfileIsPending(){return activeProfileIsPending},set activeProfileIsPending(v){activeProfileIsPending=v},
+get flushPendingActiveProfile(){return flushPendingActiveProfile},set flushPendingActiveProfile(v){flushPendingActiveProfile=v},
+get syncActiveProfileSafely(){return syncActiveProfileSafely},set syncActiveProfileSafely(v){syncActiveProfileSafely=v},
+get reconcileAccountProfiles(){return reconcileAccountProfiles},set reconcileAccountProfiles(v){reconcileAccountProfiles=v},
+get setAuthBusy(){return setAuthBusy},set setAuthBusy(v){setAuthBusy=v},
+get finishAppleConnection(){return finishAppleConnection},set finishAppleConnection(v){finishAppleConnection=v},
+get confirmAppleConnection(){return confirmAppleConnection},set confirmAppleConnection(v){confirmAppleConnection=v},
+get finishAccountLoginUI(){return finishAccountLoginUI},set finishAccountLoginUI(v){finishAccountLoginUI=v},
+get nativeGoogleSignIn(){return nativeGoogleSignIn},set nativeGoogleSignIn(v){nativeGoogleSignIn=v},
+get MX_APPLE_DIAG_KEY(){return MX_APPLE_DIAG_KEY},
+get createAppleRawNonce(){return createAppleRawNonce},set createAppleRawNonce(v){createAppleRawNonce=v},
+get recordAppleDiagnostic(){return recordAppleDiagnostic},set recordAppleDiagnostic(v){recordAppleDiagnostic=v},
+get decodeAppleIdTokenPayload(){return decodeAppleIdTokenPayload},set decodeAppleIdTokenPayload(v){decodeAppleIdTokenPayload=v},
+get sha256HexText(){return sha256HexText},set sha256HexText(v){sha256HexText=v},
+get nativeAppleNonceFromResult(){return nativeAppleNonceFromResult},set nativeAppleNonceFromResult(v){nativeAppleNonceFromResult=v},
+get nativeAppleSignIn(){return nativeAppleSignIn},set nativeAppleSignIn(v){nativeAppleSignIn=v},
+get mxRevokeAppleBeforeAccountDeletion(){return mxRevokeAppleBeforeAccountDeletion},set mxRevokeAppleBeforeAccountDeletion(v){mxRevokeAppleBeforeAccountDeletion=v},
+get cloudStatusLabel(){return cloudStatusLabel},set cloudStatusLabel(v){cloudStatusLabel=v},
+get updateCloudStatusHeader(){return updateCloudStatusHeader},set updateCloudStatusHeader(v){updateCloudStatusHeader=v},
+get refreshCloudRankStatus(){return refreshCloudRankStatus},set refreshCloudRankStatus(v){refreshCloudRankStatus=v},
+get MX_CLOUD_DIAG_KEY(){return MX_CLOUD_DIAG_KEY},
+get recordCloudDiagnostic(){return recordCloudDiagnostic},set recordCloudDiagnostic(v){recordCloudDiagnostic=v},
+get latestCloudDiagnostic(){return latestCloudDiagnostic},set latestCloudDiagnostic(v){latestCloudDiagnostic=v},
+get cloudDiagnosticText(){return cloudDiagnosticText},set cloudDiagnosticText(v){cloudDiagnosticText=v},
+get runManualCloudSync(){return runManualCloudSync},set runManualCloudSync(v){runManualCloudSync=v},
+get openCloudStatusModal(){return openCloudStatusModal},set openCloudStatusModal(v){openCloudStatusModal=v},
+get resetViewportZoomIOS(){return resetViewportZoomIOS},set resetViewportZoomIOS(v){resetViewportZoomIOS=v},
+get openAccountModal(){return openAccountModal},set openAccountModal(v){openAccountModal=v},
+get authFormShell(){return authFormShell},set authFormShell(v){authFormShell=v},
+get openEmailLogin(){return openEmailLogin},set openEmailLogin(v){openEmailLogin=v},
+get openEmailCreate(){return openEmailCreate},set openEmailCreate(v){openEmailCreate=v},
+get openPasswordReset(){return openPasswordReset},set openPasswordReset(v){openPasswordReset=v},
+get bindAccountAuth(){return bindAccountAuth},set bindAccountAuth(v){bindAccountAuth=v},
+get freshMenuTrack(){return freshMenuTrack},set freshMenuTrack(v){freshMenuTrack=v},
+get musicListModal(){return musicListModal},set musicListModal(v){musicListModal=v},
+get motionReduced(){return motionReduced},set motionReduced(v){motionReduced=v},
+get effectsAllowed(){return effectsAllowed},set effectsAllowed(v){effectsAllowed=v},
+get performanceLow(){return performanceLow},set performanceLow(v){performanceLow=v},
+get mxFrameRateMode(){return mxFrameRateMode},set mxFrameRateMode(v){mxFrameRateMode=v},
+get mxLiveBoardFrameMs(){return mxLiveBoardFrameMs},set mxLiveBoardFrameMs(v){mxLiveBoardFrameMs=v},
+get performancePressure(){return performancePressure},set performancePressure(v){performancePressure=v},
+get mxMobileGameplayRenderCache(){return mxMobileGameplayRenderCache},set mxMobileGameplayRenderCache(v){mxMobileGameplayRenderCache=v},
+get mobileGameplayRender(){return mobileGameplayRender},set mobileGameplayRender(v){mobileGameplayRender=v},
+get effectiveDpr(){return effectiveDpr},set effectiveDpr(v){effectiveDpr=v},
+get mxHaptic(){return mxHaptic},set mxHaptic(v){mxHaptic=v},
+get applyMotionPrefs(){return applyMotionPrefs},set applyMotionPrefs(v){applyMotionPrefs=v},
+get trainingLearnKey(){return trainingLearnKey},set trainingLearnKey(v){trainingLearnKey=v},
+get trainingLearned(){return trainingLearned},set trainingLearned(v){trainingLearned=v},
+get markTrainingLearned(){return markTrainingLearned},set markTrainingLearned(v){markTrainingLearned=v},
+get trainingMechanicCatalog(){return trainingMechanicCatalog},set trainingMechanicCatalog(v){trainingMechanicCatalog=v},
+get trainingProgress(){return trainingProgress},set trainingProgress(v){trainingProgress=v},
+get SUPPORT_INFO(){return SUPPORT_INFO},
+get MX_PROD_ICON_BASE(){return MX_PROD_ICON_BASE},
+get MX_PROD_ICONS(){return MX_PROD_ICONS},
+get mxProdIcon(){return mxProdIcon},set mxProdIcon(v){mxProdIcon=v},
+get mxProdSupportDemo(){return mxProdSupportDemo},set mxProdSupportDemo(v){mxProdSupportDemo=v},
+get supportInfoText(){return supportInfoText},set supportInfoText(v){supportInfoText=v},
+get MX_SUPPORT_DRE_POSE(){return MX_SUPPORT_DRE_POSE},
+get mxSupportDrESrc(){return mxSupportDrESrc},set mxSupportDrESrc(v){mxSupportDrESrc=v},
+get drETrainingCard(){return drETrainingCard},set drETrainingCard(v){drETrainingCard=v},
+get setDrETraining(){return setDrETraining},set setDrETraining(v){setDrETraining=v},
+get showSupportTutorial(){return showSupportTutorial},set showSupportTutorial(v){showSupportTutorial=v},
+get showAllSupportGuide(){return showAllSupportGuide},set showAllSupportGuide(v){showAllSupportGuide=v},
+get MECHANIC_FIRST_USE_POSE(){return MECHANIC_FIRST_USE_POSE},
+get mechanicContextNote(){return mechanicContextNote},set mechanicContextNote(v){mechanicContextNote=v},
+get finishMechanicContext(){return finishMechanicContext},set finishMechanicContext(v){finishMechanicContext=v},
+get showMechanicFirstUse(){return showMechanicFirstUse},set showMechanicFirstUse(v){showMechanicFirstUse=v},
+get mechanicTitleLabel(){return mechanicTitleLabel},set mechanicTitleLabel(v){mechanicTitleLabel=v},
+get MECHANIC_INFO(){return MECHANIC_INFO},
+get currentLevelMechanicIds(){return currentLevelMechanicIds},set currentLevelMechanicIds(v){currentLevelMechanicIds=v},
+get mxMechanicSvg(){return mxMechanicSvg},set mxMechanicSvg(v){mxMechanicSvg=v},
+get updateLevelMechanicBar(){return updateLevelMechanicBar},set updateLevelMechanicBar(v){updateLevelMechanicBar=v},
+get blockedMechanicExplanation(){return blockedMechanicExplanation},set blockedMechanicExplanation(v){blockedMechanicExplanation=v},
+get mechanicVisualCue(){return mechanicVisualCue},set mechanicVisualCue(v){mechanicVisualCue=v},
+get currentLevelMechanicsGuideHtml(){return currentLevelMechanicsGuideHtml},set currentLevelMechanicsGuideHtml(v){currentLevelMechanicsGuideHtml=v},
+get allMechanicsGuideHtml(){return allMechanicsGuideHtml},set allMechanicsGuideHtml(v){allMechanicsGuideHtml=v},
+get mechanicTutorialDemo(){return mechanicTutorialDemo},set mechanicTutorialDemo(v){mechanicTutorialDemo=v},
+get riftTutorialSeen(){return riftTutorialSeen},set riftTutorialSeen(v){riftTutorialSeen=v},
+get markMechanicTutorialSeen(){return markMechanicTutorialSeen},set markMechanicTutorialSeen(v){markMechanicTutorialSeen=v},
+get showMechanicBriefing(){return showMechanicBriefing},set showMechanicBriefing(v){showMechanicBriefing=v},
+get mechanicsGuideModal(){return mechanicsGuideModal},set mechanicsGuideModal(v){mechanicsGuideModal=v},
+get moleculopediaCatalog(){return moleculopediaCatalog},set moleculopediaCatalog(v){moleculopediaCatalog=v},
+get openMoleculopediaSafe(){return openMoleculopediaSafe},set openMoleculopediaSafe(v){openMoleculopediaSafe=v},
+get moleculopediaModal(){return moleculopediaModal},set moleculopediaModal(v){moleculopediaModal=v},
+get trainingCenterModal(){return trainingCenterModal},set trainingCenterModal(v){trainingCenterModal=v},
+get languagePickerModal(){return languagePickerModal},set languagePickerModal(v){languagePickerModal=v},
+get settingChoiceSheet(){return settingChoiceSheet},set settingChoiceSheet(v){settingChoiceSheet=v},
+get effectIntensityPickerModal(){return effectIntensityPickerModal},set effectIntensityPickerModal(v){effectIntensityPickerModal=v},
+get performanceModePickerModal(){return performanceModePickerModal},set performanceModePickerModal(v){performanceModePickerModal=v},
+get frameRatePickerModal(){return frameRatePickerModal},set frameRatePickerModal(v){frameRatePickerModal=v},
+get cleanUiLabel(){return cleanUiLabel},set cleanUiLabel(v){cleanUiLabel=v},
+get mxUiIcon(){return mxUiIcon},set mxUiIcon(v){mxUiIcon=v},
+get mxAudioIcon(){return mxAudioIcon},set mxAudioIcon(v){mxAudioIcon=v},
+get mxSettingsHostScreen(){return mxSettingsHostScreen},set mxSettingsHostScreen(v){mxSettingsHostScreen=v},
+get restoreSettingsHostScreen(){return restoreSettingsHostScreen},set restoreSettingsHostScreen(v){restoreSettingsHostScreen=v},
+get OFFLINE_COPY(){return OFFLINE_COPY},
+get settingsModal(){return settingsModal},set settingsModal(v){settingsModal=v},
+get setStaticUiText(){return setStaticUiText},set setStaticUiText(v){setStaticUiText=v},
+get setStaticUiAttr(){return setStaticUiAttr},set setStaticUiAttr(v){setStaticUiAttr=v},
+get MAIN_MENU_DOCK_COPY(){return MAIN_MENU_DOCK_COPY},
+get refreshStaticLocalizedChrome(){return refreshStaticLocalizedChrome},set refreshStaticLocalizedChrome(v){refreshStaticLocalizedChrome=v},
+get applyLang(){return applyLang},set applyLang(v){applyLang=v},
+get setLang(){return setLang},set setLang(v){setLang=v},
+get resize(){return resize},set resize(v){resize=v},
+get rrect(){return rrect},set rrect(v){rrect=v},
+get ease(){return ease},
+get mobileCampaignRapidMotion(){return mobileCampaignRapidMotion},set mobileCampaignRapidMotion(v){mobileCampaignRapidMotion=v},
+get slideDuration(){return slideDuration},set slideDuration(v){slideDuration=v},
+get slideEase(){return slideEase},set slideEase(v){slideEase=v},
+get TIER_STONE(){return TIER_STONE},
+get POST_NOBEL_STONE(){return POST_NOBEL_STONE},
+get currentStonePalette(){return currentStonePalette},set currentStonePalette(v){currentStonePalette=v},
+get stoneDoodle(){return stoneDoodle},set stoneDoodle(v){stoneDoodle=v},
+get drawStone(){return drawStone},set drawStone(v){drawStone=v},
+get drawRotationPad(){return drawRotationPad},set drawRotationPad(v){drawRotationPad=v},
+get drawNanoBarrier(){return drawNanoBarrier},set drawNanoBarrier(v){drawNanoBarrier=v},
+get drawBreakableStone(){return drawBreakableStone},set drawBreakableStone(v){drawBreakableStone=v},
+get atomBaseSprite(){return atomBaseSprite},set atomBaseSprite(v){atomBaseSprite=v},
+get drawAtom(){return drawAtom},set drawAtom(v){drawAtom=v},
+get drawFragileAtomOverlay(){return drawFragileAtomOverlay},set drawFragileAtomOverlay(v){drawFragileAtomOverlay=v},
+get shade(){return shade},set shade(v){shade=v},
+get rebuildBoardStatic(){return rebuildBoardStatic},set rebuildBoardStatic(v){rebuildBoardStatic=v},
+get drawBoardStatic(){return drawBoardStatic},set drawBoardStatic(v){drawBoardStatic=v},
+get drawPhotonPad(){return drawPhotonPad},set drawPhotonPad(v){drawPhotonPad=v},
+get drawPhotonChargedOverlay(){return drawPhotonChargedOverlay},set drawPhotonChargedOverlay(v){drawPhotonChargedOverlay=v},
+get drawReplicatorChamber(){return drawReplicatorChamber},set drawReplicatorChamber(v){drawReplicatorChamber=v},
+get drawSynthesizerChamber(){return drawSynthesizerChamber},set drawSynthesizerChamber(v){drawSynthesizerChamber=v},
+get repulsorRoutePoint(){return repulsorRoutePoint},set repulsorRoutePoint(v){repulsorRoutePoint=v},
+get drawRepulsorCores(){return drawRepulsorCores},set drawRepulsorCores(v){drawRepulsorCores=v},
+get drawRotatingChamber(){return drawRotatingChamber},set drawRotatingChamber(v){drawRotatingChamber=v},
+get sampleBoardMotion(){return sampleBoardMotion},set sampleBoardMotion(v){sampleBoardMotion=v},
+get advanceNativeBoard(){return advanceNativeBoard},set advanceNativeBoard(v){advanceNativeBoard=v},
+get renderBoard(){return renderBoard},set renderBoard(v){renderBoard=v},
+get fxc(){return fxc},
+get fctx(){return fctx},
+get PARTS(){return PARTS},set PARTS(v){PARTS=v},
+get DUST(){return DUST},set DUST(v){DUST=v},
+get lastEmit(){return lastEmit},set lastEmit(v){lastEmit=v},
+get fxCanvasDirty(){return fxCanvasDirty},set fxCanvasDirty(v){fxCanvasDirty=v},
+get fxBufferKey(){return fxBufferKey},set fxBufferKey(v){fxBufferKey=v},
+get fxResize(){return fxResize},set fxResize(v){fxResize=v},
+get ensureAmbientDust(){return ensureAmbientDust},set ensureAmbientDust(v){ensureAmbientDust=v},
+get P(){return P},set P(v){P=v},
+get spawnConf(){return spawnConf},set spawnConf(v){spawnConf=v},
+get spawnWinFx(){return spawnWinFx},set spawnWinFx(v){spawnWinFx=v},
+get renderFx(){return renderFx},set renderFx(v){renderFx=v},
+get emitParticleBatch(){return emitParticleBatch},set emitParticleBatch(v){emitParticleBatch=v},
+get demoMode(){return demoMode},set demoMode(v){demoMode=v},
+get tutHandTo(){return tutHandTo},set tutHandTo(v){tutHandTo=v},
+get tutSlideDestIn(){return tutSlideDestIn},set tutSlideDestIn(v){tutSlideDestIn=v},
+get tutIsGoal(){return tutIsGoal},set tutIsGoal(v){tutIsGoal=v},
+get solveFull(){return solveFull},set solveFull(v){solveFull=v},
+get runTutorialDemo(){return runTutorialDemo},set runTutorialDemo(v){runTutorialDemo=v},
+get hasRealtimeFxParts(){return hasRealtimeFxParts},set hasRealtimeFxParts(v){hasRealtimeFxParts=v},
+get lastT(){return lastT},set lastT(v){lastT=v},
+get perfWindowStart(){return perfWindowStart},set perfWindowStart(v){perfWindowStart=v},
+get perfFrames(){return perfFrames},set perfFrames(v){perfFrames=v},
+get perfSlowWindows(){return perfSlowWindows},set perfSlowWindows(v){perfSlowWindows=v},
+get perfGoodWindows(){return perfGoodWindows},set perfGoodWindows(v){perfGoodWindows=v},
+get perfSevereWindows(){return perfSevereWindows},set perfSevereWindows(v){perfSevereWindows=v},
+get perfJankFrames(){return perfJankFrames},set perfJankFrames(v){perfJankFrames=v},
+get perfVeryJankFrames(){return perfVeryJankFrames},set perfVeryJankFrames(v){perfVeryJankFrames=v},
+get perfSampleLastT(){return perfSampleLastT},set perfSampleLastT(v){perfSampleLastT=v},
+get perfGovernorWarmUntil(){return perfGovernorWarmUntil},
+get lastBoardFrame(){return lastBoardFrame},set lastBoardFrame(v){lastBoardFrame=v},
+get lastGoalFrame(){return lastGoalFrame},set lastGoalFrame(v){lastGoalFrame=v},
+get lastFxFrame(){return lastFxFrame},set lastFxFrame(v){lastFxFrame=v},
+get mainLoopTimer(){return mainLoopTimer},set mainLoopTimer(v){mainLoopTimer=v},
+get mainLoopRaf(){return mainLoopRaf},set mainLoopRaf(v){mainLoopRaf=v},
+get mainLoopNextDue(){return mainLoopNextDue},set mainLoopNextDue(v){mainLoopNextDue=v},
+get cadenceStamp(){return cadenceStamp},set cadenceStamp(v){cadenceStamp=v},
+get CADENCE_TOLERANCE_MS(){return CADENCE_TOLERANCE_MS},
+get cadenceDue(){return cadenceDue},set cadenceDue(v){cadenceDue=v},
+get ACTIVE_FRAME_MS(){return ACTIVE_FRAME_MS},
+get requestGameFrame(){return requestGameFrame},set requestGameFrame(v){requestGameFrame=v},
+get scheduleMainLoop(){return scheduleMainLoop},set scheduleMainLoop(v){scheduleMainLoop=v},
+get wakeMainLoop(){return wakeMainLoop},set wakeMainLoop(v){wakeMainLoop=v},
+get resetPerformanceSampling(){return resetPerformanceSampling},set resetPerformanceSampling(v){resetPerformanceSampling=v},
+get boardNeedsRealtime(){return boardNeedsRealtime},set boardNeedsRealtime(v){boardNeedsRealtime=v},
+get advancedCampaignLevelActive(){return advancedCampaignLevelActive},set advancedCampaignLevelActive(v){advancedCampaignLevelActive=v},
+get boardNeedsDecorativeCadence(){return boardNeedsDecorativeCadence},set boardNeedsDecorativeCadence(v){boardNeedsDecorativeCadence=v},
+get boardNeedsBioCadence(){return boardNeedsBioCadence},set boardNeedsBioCadence(v){boardNeedsBioCadence=v},
+get updatePerformanceGovernor(){return updatePerformanceGovernor},set updatePerformanceGovernor(v){updatePerformanceGovernor=v},
+get duelTensionStage(){return duelTensionStage},set duelTensionStage(v){duelTensionStage=v},
+get updateDuelTension(){return updateDuelTension},set updateDuelTension(v){updateDuelTension=v},
+get loop(){return loop},set loop(v){loop=v},
+get pd(){return pd},set pd(v){pd=v},
+get nearestTouchableAtom(){return nearestTouchableAtom},set nearestTouchableAtom(v){nearestTouchableAtom=v},
+get atomTouchTapTolerance(){return atomTouchTapTolerance},set atomTouchTapTolerance(v){atomTouchTapTolerance=v},
+get whatsNewContent(){return whatsNewContent},set whatsNewContent(v){whatsNewContent=v},
+get guideContent(){return guideContent},set guideContent(v){guideContent=v},
+get onlineDuelGuideRulesHtml(){return onlineDuelGuideRulesHtml},set onlineDuelGuideRulesHtml(v){onlineDuelGuideRulesHtml=v},
+get goalSignalGuideHtml(){return goalSignalGuideHtml},set goalSignalGuideHtml(v){goalSignalGuideHtml=v},
+get r230Post501GuideHtml(){return r230Post501GuideHtml},set r230Post501GuideHtml(v){r230Post501GuideHtml=v},
+get r237SynthesizerGuideHtml(){return r237SynthesizerGuideHtml},set r237SynthesizerGuideHtml(v){r237SynthesizerGuideHtml=v},
+get r239RepulsorGuideHtml(){return r239RepulsorGuideHtml},set r239RepulsorGuideHtml(v){r239RepulsorGuideHtml=v},
+get r240RotatingChamberGuideHtml(){return r240RotatingChamberGuideHtml},set r240RotatingChamberGuideHtml(v){r240RotatingChamberGuideHtml=v},
+get zeroStarCampaignGuideHtml(){return zeroStarCampaignGuideHtml},set zeroStarCampaignGuideHtml(v){zeroStarCampaignGuideHtml=v},
+get openGuideModal(){return openGuideModal},set openGuideModal(v){openGuideModal=v},
+get openAboutModal(){return openAboutModal},set openAboutModal(v){openAboutModal=v},
+get openWhatsNewModal(){return openWhatsNewModal},set openWhatsNewModal(v){openWhatsNewModal=v},
+get trainingDock(){return trainingDock},
+get moleculopediaDock(){return moleculopediaDock},
+get scienceLegendTabLabel(){return scienceLegendTabLabel},set scienceLegendTabLabel(v){scienceLegendTabLabel=v},
+get refreshCollectionTabLabels(){return refreshCollectionTabLabels},set refreshCollectionTabLabels(v){refreshCollectionTabLabels=v},
+get setCollectionTab(){return setCollectionTab},set setCollectionTab(v){setCollectionTab=v},
+get __playGuard(){return __playGuard},set __playGuard(v){__playGuard=v},
+get commitHallPlayerName(){return commitHallPlayerName},set commitHallPlayerName(v){commitHallPlayerName=v},
+get unlock(){return unlock},set unlock(v){unlock=v},
+get connectivityCloudSyncPromise(){return connectivityCloudSyncPromise},set connectivityCloudSyncPromise(v){connectivityCloudSyncPromise=v},
+get runConnectivityCloudSync(){return runConnectivityCloudSync},set runConnectivityCloudSync(v){runConnectivityCloudSync=v},
+get MX_NATIVE(){return MX_NATIVE},
+get MX_IOS_NATIVE(){return MX_IOS_NATIVE},
+get MX_ANDROID_NATIVE(){return MX_ANDROID_NATIVE},
+get MX_APPLE_NATIVE_READY(){return MX_APPLE_NATIVE_READY},
+get MX_SHOW_APPLE_BTN(){return MX_SHOW_APPLE_BTN},
+get MX_APPLE_DEVICE(){return MX_APPLE_DEVICE},
+get MX_IOS_WEBKIT(){return MX_IOS_WEBKIT},
+get MX_MOBILE_VIEWPORT_STABLE(){return MX_MOBILE_VIEWPORT_STABLE},
+get MX_SHOW_APPLE_BTN_WEB(){return MX_SHOW_APPLE_BTN_WEB},
+get viewportRoot(){return viewportRoot},
+get stableViewportWidth(){return stableViewportWidth},set stableViewportWidth(v){stableViewportWidth=v},
+get stableViewportHeight(){return stableViewportHeight},set stableViewportHeight(v){stableViewportHeight=v},
+get stableViewportOrientation(){return stableViewportOrientation},set stableViewportOrientation(v){stableViewportOrientation=v},
+get viewportRaf(){return viewportRaf},set viewportRaf(v){viewportRaf=v},
+get viewportSettleTimer(){return viewportSettleTimer},set viewportSettleTimer(v){viewportSettleTimer=v},
+get isTextEditing(){return isTextEditing},set isTextEditing(v){isTextEditing=v},
+get currentViewportSize(){return currentViewportSize},set currentViewportSize(v){currentViewportSize=v},
+get applyStableViewport(){return applyStableViewport},set applyStableViewport(v){applyStableViewport=v},
+get runViewportUpdate(){return runViewportUpdate},set runViewportUpdate(v){runViewportUpdate=v},
+get scheduleStableViewport(){return scheduleStableViewport},set scheduleStableViewport(v){scheduleStableViewport=v},
+get ensureItchPersistentStorage(){return ensureItchPersistentStorage},set ensureItchPersistentStorage(v){ensureItchPersistentStorage=v}};
+try{window.dispatchEvent(new Event("mx-legacy-ready"));}catch(_){}
 })();
 
 /* R349: rail/Edward viewport clearance after orientation or viewport changes. */
