@@ -45,5 +45,5 @@ test('account modal has all auth listeners and release identifier',()=>{
   for(const s of ["id=\"accApple\"","id=\"accGoogle\"","id=\"accEmailLogin\"","id=\"accEmailCreate\"","nativeGoogleSignIn(google)","openEmailLogin()","openEmailCreate()","mxEnsureIOSAuthChoices(c,member);"]){
     assert(modal.includes(s),`missing ${s}`);
   }
-  assert(modal.includes('v8.7.238 · R392 · Apple / Google / Email'));
+  assert(modal.includes('v9.0.0 · R392 · Apple / Google / Email'));
 });
