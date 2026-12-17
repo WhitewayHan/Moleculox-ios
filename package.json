@@ -1,6 +1,6 @@
 {
   "name": "moleculox-ios",
-  "version": "8.7.238",
+  "version": "9.0.0",
   "private": true,
   "description": "Moleculox R392 native ios release; canon story panels, music shuffle, mobile UI parity; native auth preserved.",
   "scripts": {

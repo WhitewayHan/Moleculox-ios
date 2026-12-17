@@ -1,0 +1,3 @@
+# Moleculox V3.4.6 Edward 11 dil — güncel mobil paket
+Son web MASTER içindeki ses dosyaları, ses eşleme tabloları ve oyun kodu değişiklikleri native giriş koduna üç yönlü birleştirme ile aktarıldı. Eski sesler ve referansı bulunmayan kaynak import dosyaları kaldırıldı. Platform kimliği, Firebase ve Codemagic imzalama ayarları korundu. Sürüm numarası önceki mobil paketten değiştirilmedi; mağazada daha önce kullanılmışsa yeni sürüm/build numarası gerekir. Gerçek cihaz, imzalı IPA/AAB ve mağaza kabulü test edilmedi. iOS mevcut Codemagic iş akışı App Store Connect yüklemesi içerir.
+ZIP parçalı payload yapısını korur. scripts/restore-www.sh tam www içeriğini oluşturur ve SHA-256 ile doğrular.

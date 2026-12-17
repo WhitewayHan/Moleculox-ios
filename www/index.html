@@ -12,7 +12,7 @@
 
 <title>Moleculox — Chemistry Puzzle Game</title>
 <script>
-window.__MX_BUILD_ID__='8.7.238-r392-ios-auth3-release';
+window.__MX_BUILD_ID__='9.0.0-r392-ios-auth3-release';
 window.__MX_DISTRIBUTION__='ios';
 window.__MX_NATIVE_SHELL__=true;
 window.MX_QA_TEST_GAME=false;
@@ -36,9 +36,11 @@ window.__MX_STUDIO_EARLY_TAP__=false;
 })();
 </script>
 
-<link rel="stylesheet" href="css/app-r160.css?v=8.7.238-r392-ios-auth3-release">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link  rel="stylesheet" href="assets/legacy/css/app-r160.css?v=8.7.236-r390-release">
+<link  rel="stylesheet" href="assets/legacy/css/responsive-r227.css?v=8.7.236-r390-release">
+<link  rel="stylesheet" href="assets/legacy/css/pc-browser-r228.css?v=8.7.236-r390-release">
+
+<link  rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 
 <style id="mx-commit3-responsive">
 html[lang="de"] .speechBubble,html[lang="es"] .speechBubble,html[lang="pt"] .speechBubble{font-size:clamp(.78rem,2.9vw,.98rem);line-height:1.28;overflow-wrap:anywhere;hyphens:auto}
@@ -60,6 +62,23 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
 
 
 
+<script data-tesana-bootstrap type="application/json" id="tesana-bootstrap-data">{"gameId": "477af0ea-0111-4c91-8aae-ecef452de9ff", "endpoint": "https://d3cbjx3gy93tul.cloudfront.net"}</script>
+<script data-tesana-bootstrap>
+  // Set the bootstrap BEFORE the SDK loads: its init() reads this
+  // synchronously. Reversing these two tags silently forces the SDK
+  // into its offline path.
+  (function () {
+    try {
+      var d = document.getElementById('tesana-bootstrap-data');
+      var cfg = d ? JSON.parse(d.textContent || '{}') : {};
+      window.__TESANA__ = Object.assign({}, window.__TESANA__ || {}, cfg);
+    } catch (e) { /* malformed bootstrap: the SDK's own offline path takes over */ }
+  })();
+</script>
+<script data-tesana-bootstrap src="https://unpkg.com/@tesana/sdk@1.7.0/dist/tesana.iife.js"></script>
+  <script type="module" crossorigin src="./_app/index-CkNrbev8.js"></script>
+  <link rel="stylesheet" crossorigin href="./_app/index-DOxWwzCF.css?v=3.4.6">
+<link rel="stylesheet" href="css/native-account.css">
 </head>
 <body>
 <svg id="mlxIconSprite" aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden;pointer-events:none">
@@ -203,7 +222,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
 
 <!-- WHITEWAY STUDIO INTRO -->
 <div id="studioScr" class="screen on" aria-label="wHiTeWaY studio">
-  <img id="studioLogo" src="assets/images/whiteway-studio-intro.webp" alt="wHiTeWaY studio">
+  <img  id="studioLogo" src="assets/images/whiteway-studio-intro.webp" alt="wHiTeWaY studio">
   <div id="studioEnergyCore" aria-hidden="true"></div>
   <div id="studioEnergySweep" aria-hidden="true"></div>
   <div id="studioTap" role="button" tabindex="0" aria-label="Tap to start"><b>TAP TO START</b><small><i aria-hidden="true"></i>SOUND ON</small></div>
@@ -212,7 +231,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
 <!-- BOOT / LOADING -->
 <div id="bootScr" class="screen">
   <div id="bootStage">
-    <img id="bootBg" src="assets/images/boot-splash.webp" alt="Dr. Edward Atom's Lab">
+    <img  id="bootBg" src="assets/images/boot-splash.webp" alt="Dr. Edward Atom's Lab">
     <div id="bootDarkScrim"></div>
     <div id="bootBulbGlow"></div>
     <div id="bootLogoHalo"></div>
@@ -231,7 +250,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
     <div class="bootBub bootBubShort bootBubTube bootBubTube4" id="bootBubTube4"><span></span><span></span><span></span></div>
   </div>
   <div id="bootPlayWrap"><div id="btnBootPlay" role="presentation">TAP THE SCREEN</div></div>
-  <div id="bootCopy" data-i18n="copyLine">© 2026 Orhan Akyol - wHiTeWaY studio · All Rights Reserved</div>
+  <div id="bootCopy" data-i18n="copyLine">© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio · All Rights Reserved</div>
 </div>
 
 <!-- PROFILE SELECT -->
@@ -246,44 +265,43 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
 
 <!-- SPLASH -->
 <div id="splash" class="screen">
+  <header class="mxTop"><div class="mxLeft"><button id="btnSwitchProfile" class="mxRound mxPurple btn iconBadge tint-purple" title="Hesap ve oyuncular"><span class="badgeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.3-3.8 4.2-5.8 7.5-5.8s6.6 2 7.5 5.8"/></svg></span><span id="accountDot" class="accountDot guest" aria-hidden="true"></span></button><div id="splashCoinChip" class="chip" aria-label="MoleCoin"><span class="coinIcon" aria-hidden="true"></span><span>0</span></div></div><button id="splashGear" class="mxRound mxSteel btn iconBadge tint-silver"><span class="badgeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.6 7.6 0 0 0-2.6-1.5L14 2h-4l-.5 2.4a7.6 7.6 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.6 2 3.4 2.3-.9c.75.65 1.63 1.16 2.6 1.5L10 22h4l.4-2.4a7.6 7.6 0 0 0 2.6-1.5l2.3.9 2-3.4-2-1.6z"/></svg></span><span id="syncDot" class="syncDot" title="Cloud sync status"></span></button></header>
   <div id="splashIntro"><div id="splashIntroBulb"></div></div>
-  <button id="btnSwitchProfile" class="btn iconBadge tint-purple" title="Hesap ve oyuncular"><span class="badgeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.3-3.8 4.2-5.8 7.5-5.8s6.6 2 7.5 5.8"/></svg></span><span id="accountDot" class="accountDot guest" aria-hidden="true"></span></button>
-  <div id="splashCoinChip" class="chip" aria-label="MoleCoin"><span class="coinIcon" aria-hidden="true"></span><span>0</span></div>
-  <button id="splashGear" class="btn iconBadge tint-silver"><span class="badgeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.6 7.6 0 0 0-2.6-1.5L14 2h-4l-.5 2.4a7.6 7.6 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.6 2 3.4 2.3-.9c.75.65 1.63 1.16 2.6 1.5L10 22h4l.4-2.4a7.6 7.6 0 0 0 2.6-1.5l2.3.9 2-3.4-2-1.6z"/></svg></span><span id="syncDot" class="syncDot" title="Cloud sync status"></span></button>
   <div id="logoWrap">
     <div id="logoTop">DR. EDWARD ATOM's LAB</div>
-    <img id="mainMenuLogoImage" src="assets/images/moleculox-logo-r220.png" alt="MOLECULOX — Small Atoms · Big Discoveries!">
+<div id="mxWord"><img  id="mainMenuLogoImage" src="assets/images/moleculox-logo-r220.png" alt="MOLECULOX — Small Atoms · Big Discoveries!"><i aria-hidden="true"></i></div>
     <div id="logoTitle" aria-label="MOLECULOX"><span class="mxLogoM">M</span><span class="mxLogoAtomO">O</span><span class="mxLogoMid">LECUL</span><span class="mxLogoSecondO">O</span><span class="mxLogoX">X</span></div>
     <div id="logoSub">Push atoms · Build molecules · Save science!</div>
     <div id="campaign501Badge" role="note" aria-label="801 experiments">801 EXPERIMENTS</div>
   </div>
   <div id="splashBtns">
-    <span id="btnPlayIntroWrap"><button id="btnPlay" class="btn green breathe">▶︎ CONTINUE</button></span>
-    <button id="btnNew" class="btn">✦ <span data-i18n="newGameLabel">NEW GAME</span></button>
-    <button id="btnDaily" class="btn amber"><span class="menuCodeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span> <span data-i18n="todaysExpLabel">TODAY'S EXP.</span><span id="dailyDot"></span></button>
-    <button id="btnLevels" class="btn" data-i18n="levels">LEVELS</button>
-    <button id="btnCollect" class="btn ghost"><span class="menuCodeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> <span data-i18n="myMolsLabel">MY MOLECULES</span></button>
+    <span id="btnPlayIntroWrap"><button id="btnPlay" class="mxGel mxGreen btn green breathe">▶︎ CONTINUE</button></span>
+    <button id="btnNew" class="mxGel mxBlue btn">✦ <span data-i18n="newGameLabel">NEW GAME</span></button>
+    <button id="btnDaily" class="mxGel mxGold btn amber"><span class="menuCodeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span> <span data-i18n="todaysExpLabel">TODAY'S EXP.</span><span id="dailyDot"></span></button>
+    <button id="btnLevels" class="mxGel mxPurple btn" data-i18n="levels">LEVELS</button>
+    <button id="btnCollect" class="mxGel mxAqua btn ghost"><span class="menuCodeIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> <span data-i18n="myMolsLabel">MY MOLECULES</span></button>
   </div>
   <div id="onlinePlayerCount" class="onlinePlayerCount" role="status" aria-live="polite"><span class="onlinePulse"></span><span id="onlinePlayerCountText">ONLINE: —</span></div>
-  <div id="copyLine" data-i18n="copyLine">© 2026 Orhan Akyol - wHiTeWaY studio · All Rights Reserved</div>
-  <button id="btnAbout">ⓘ</button>
-  <button id="btnTrainingDock" type="button" class="learningDockBtn trainingDockBtn" title="Training Center" aria-label="Training Center"><span class="learningDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-5 9 5-9 5-9-5z"/><path d="M7 12v4c3 2 7 2 10 0v-4M21 9v6"/></svg></span><span class="learningDockMain">TRAINING</span><span class="learningDockMini">CENTER</span></button>
-  <button id="btnMoleculopediaDock" type="button" class="learningDockBtn moleculopediaDockBtn" title="Moleculopedia" aria-label="Moleculopedia"><span class="learningDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H11v17H7.5A3.5 3.5 0 0 0 4 22V5.5zM20 5.5A3.5 3.5 0 0 0 16.5 2H13v17h3.5A3.5 3.5 0 0 1 20 22V5.5z"/></svg></span><span class="learningDockMain">MOLECULO</span><span class="learningDockMini">PEDIA</span></button>
-  <button id="btnGuide" type="button" class="guideDockBtn" title="Nasıl Oynanır" aria-label="Moleculox nasıl oynanır"><span class="guideDockIcon">?</span><span class="guideDockMain">HOW TO</span><span class="guideDockMini">PLAY</span></button>
+  <div id="copyLine" data-i18n="copyLine">© 2026 Orhan AKYOL & Oguz AKYOL - wHiTeWaY Game Studio · All Rights Reserved</div>
   <div id="splashBubble" role="status" aria-live="polite" aria-atomic="true">
     <span class="splashBubbleWho">DR. EDWARD ATOM</span>
     <span id="splashBubbleText"></span>
   </div>
   <div class="einBox" id="einBoxS">
-    <img class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
+    <img  class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
     <div class="einFx">
       <div class="eyeW"><div class="lid"></div></div><div class="eyeW eye2"><div class="lid"></div></div>
       <div class="tongue"></div><div class="prop"></div>
     </div>
   </div>
-  <button id="btnLabMenu" class="labDockBtn" title="Laboratuvar, Mağaza ve Nobel Yarışı" aria-label="Laboratuvar ve Mağaza"><span class="labDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span><span class="labDockMain">LAB</span><span class="labDockMini">SHOP</span></button>
-  <button id="btnDuel" class="duelBtn" title="Atom Düellosu · 2 Oyuncu" aria-label="Atom Düellosu"><span class="duelVs">VS</span><span class="duelMini">2P</span></button>
-  <button id="btnHof" class="trophyBtn" title="Hall of Fame"><span class="trophyIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4M12 13v3M9 20h6M10 16h4l1 4H9l1-4z"/></svg></span></button>
+<footer class="mxSide"><div id="mxDock"><div class="mxSpring"><button id="btnTrainingDock" type="button" class="mxRound mxAqua learningDockBtn trainingDockBtn" title="Training Center" aria-label="Training Center"><span class="learningDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-5 9 5-9 5-9-5z"/><path d="M7 12v4c3 2 7 2 10 0v-4M21 9v6"/></svg></span><span class="learningDockMain">TRAINING</span><span class="learningDockMini">CENTER</span></button></div>
+<div class="mxSpring"><button id="btnMoleculopediaDock" type="button" class="mxRound mxBlue learningDockBtn moleculopediaDockBtn" title="Moleculopedia" aria-label="Moleculopedia"><span class="learningDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H11v17H7.5A3.5 3.5 0 0 0 4 22V5.5zM20 5.5A3.5 3.5 0 0 0 16.5 2H13v17h3.5A3.5 3.5 0 0 1 20 22V5.5z"/></svg></span><span class="learningDockMain">MOLECULO</span><span class="learningDockMini">PEDIA</span></button></div>
+<div class="mxSpring"><button id="btnGuide" type="button" class="mxRound mxPurple guideDockBtn" title="Nasıl Oynanır" aria-label="Moleculox nasıl oynanır"><span class="guideDockIcon">?</span><span class="guideDockMain">HOW TO</span><span class="guideDockMini">PLAY</span></button></div>
+<div class="mxSpring"><button id="btnLabMenu" class="mxRound mxGreen labDockBtn" title="Laboratuvar, Mağaza ve Nobel Yarışı" aria-label="Laboratuvar ve Mağaza"><span class="labDockIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span><span class="labDockMain">LAB</span><span class="labDockMini">SHOP</span></button></div>
+<div class="mxSpring"><button id="btnDuel" class="mxRound mxRed duelBtn" title="Atom Düellosu · 2 Oyuncu" aria-label="Atom Düellosu"><span class="duelVs">VS</span><span class="duelMini">2P</span></button></div>
+<div class="mxSpring"><button id="btnHof" class="mxRound mxGold trophyBtn" title="Hall of Fame"><span class="trophyIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4M12 13v3M9 20h6M10 16h4l1 4H9l1-4z"/></svg></span></button></div>
+</div><div class="mxSpring"><button class="mxRound mxSteel" id="btnAbout" aria-label="About"><span>i</span></button></div></footer>
+<div id="mxFlash"></div><button id="mxSkip" aria-label="Skip">»</button>
 </div>
 
 <!-- LEVELS -->
@@ -509,7 +527,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
     <div id="einWrap">
       <div id="bubble" role="status" aria-live="polite" aria-atomic="true"><button id="bubbleClose" type="button" aria-label="Close">×</button><span id="bubbleText"></span><span id="bubbleTimer" aria-hidden="true"></span></div>
       <div class="einBox" id="einBoxG">
-        <img class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
+        <img  class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
         <div class="einFx">
       <div class="eyeW"><div class="lid"></div></div><div class="eyeW eye2"><div class="lid"></div></div>
       <div class="tongue"></div><div class="prop"></div>
@@ -571,7 +589,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
   </div>
   <div class="tutEinWrap">
     <div class="einBox" id="tutEinBox">
-      <img class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
+      <img  class="einImg" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
       <div class="einFx">
         <div class="eyeW"><div class="lid"></div></div>
         <div class="eyeW eye2"><div class="lid"></div></div>
@@ -591,7 +609,7 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
   <div id="tutorialArrowHint"></div>
   <button id="tutorialSkip" data-i18n="skipTutorial">SKIP ›</button>
   <div id="tutorialDialogue">
-    <img id="tutorialEinFace" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
+    <img  id="tutorialEinFace" src="assets/images/dr-edward-atom.png" alt="Dr. Edward Atom">
     <div id="tutorialBubble"></div>
   </div>
 </div>
@@ -600,35 +618,35 @@ button .mlxIcon,.sectionHead .mlxIcon,.chip .mlxIcon{margin-right:.22em}
 <div id="levelTransition"></div>
 <canvas id="fx"></canvas>
 
-<script src="js/sync-core.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/daily-levels.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/campaign-levels.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/campaign-expansion-loader-r137.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/level-fx-recipes.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-universe.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-502-801-r282.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-continuity-r385.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-art-completion-r142.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/v2-locales-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/v2-story-quality.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-art-completion-r152.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/it-locale-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/ko-locale-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-continuity-r153.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-main-campaign-art-r154.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/ru-locale-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/voice-locales-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/voice-it-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/voice-ru-generated.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/offline-pack.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/campaign-targets-r180.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/movement-core.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/story-art-canon-r386.js?v=8.7.238" defer></script>
-<script src="js/game-r160.js?v=8.7.238-r392-ios-auth3-release" defer></script>
-<script src="js/expansion-science-loader-r137.js?v=8.7.238-r392-ios-auth3-release" defer></script>
+<script  src="assets/legacy/js/sync-core.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/daily-levels.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/campaign-levels.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/campaign-expansion-loader-r137.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/level-fx-recipes.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-universe.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-502-801-r282.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-continuity-r385.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-art-completion-r142.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/v2-locales-generated.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/v2-story-quality.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-art-completion-r152.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/it-locale-generated.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/ko-locale-generated.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-continuity-r153.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-main-campaign-art-r154.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/ru-locale-generated.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/voice-locales-generated.js?v=edward44-final" defer></script>
+<script  src="assets/legacy/js/voice-it-generated.js?v=edward44-final" defer></script>
+<script  src="assets/legacy/js/voice-ru-generated.js?v=edward44-final" defer></script>
+<script  src="assets/legacy/js/offline-pack.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/campaign-targets-r180.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/movement-core.js?v=8.7.236-r390-release" defer></script>
+<script  src="assets/legacy/js/story-art-canon-r386.js?v=8.7.236" defer></script>
+<script  src="js/game-r160.js?v=native-edward44-final" defer></script>
+<script  src="assets/legacy/js/expansion-science-loader-r137.js?v=8.7.236-r390-release" defer></script>
 
 <!-- ================= FIREBASE (account + cloud + ranking + Atom Duel) ================= -->
-<script type="module" src="js/firebase.js?v=8.7.238-r392-ios-auth3-release"></script>
+<script  type="module" src="js/firebase.js?v=8.7.236-r390-release"></script>
 
 <script>
 /* V8.5.17: convert functional UI emoji glyphs to one cross-platform SVG family.
