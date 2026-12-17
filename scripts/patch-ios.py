@@ -94,6 +94,39 @@ if 'ApplicationDelegateProxy.shared.application(app, open: url' not in s:
 # iOS app is registered for App Check and Apple signing profiles updated.
 # Keep FirebaseCore.configure and native Apple/Google OAuth intact.
 
+# Adopt the single-window UIKit scene lifecycle while retaining the existing
+# Capacitor storyboard and application-level Firebase initialization.
+if 'class MoleculoxSceneDelegate' not in s:
+    s += '''
+@objc(MoleculoxSceneDelegate)
+class MoleculoxSceneDelegate: UIResponder, UIWindowSceneDelegate {
+    var window: UIWindow?
+
+    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
+        guard scene is UIWindowScene else { return }
+        self.scene(scene, openURLContexts: connectionOptions.urlContexts)
+        for activity in connectionOptions.userActivities {
+            self.scene(scene, continue: activity)
+        }
+    }
+
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        for context in URLContexts {
+            var options: [UIApplication.OpenURLOptionsKey: Any] = [:]
+            if let source = context.options.sourceApplication {
+                options[.sourceApplication] = source
+            }
+            options[.openInPlace] = context.options.openInPlace
+            _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, open: context.url, options: options)
+        }
+    }
+
+    func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        _ = ApplicationDelegateProxy.shared.application(UIApplication.shared, continue: userActivity, restorationHandler: { _ in })
+    }
+}
+'''
+
 appdelegate.write_text(s)
 
 
@@ -214,6 +247,17 @@ info=APP/'Info.plist'
 if info.exists():
     import plistlib
     with info.open('rb') as f: ip=plistlib.load(f)
+    storyboard=ip.pop('UIMainStoryboardFile', 'Main')
+    ip['UIApplicationSceneManifest']={
+        'UIApplicationSupportsMultipleScenes':False,
+        'UISceneConfigurations':{
+            'UIWindowSceneSessionRoleApplication':[{
+                'UISceneConfigurationName':'Default Configuration',
+                'UISceneDelegateClassName':'MoleculoxSceneDelegate',
+                'UISceneStoryboardFile':storyboard,
+            }]
+        }
+    }
     ip['ITSAppUsesNonExemptEncryption']=False
     ip.pop('UISupportedInterfaceOrientations~ipad', None)
     google_plist=APP/'GoogleService-Info.plist'
