@@ -44,5 +44,32 @@ if "CODE_SIGNING_ALLOWED'] = 'NO'" not in s:
     else:
         s += "\npost_install do |installer|\n" + bundle_fix + "end\n"
 
+# Xcode 27.2 requires iOS 15 or newer for every generated Pods target.
+# Keep higher deployment targets intact and run after Capacitor's own hook.
+s, platform_count = re.subn(
+    r"(?m)^(\s*platform\s+:ios\s*,\s*)['\"]14\.0['\"]",
+    r"\g<1>'15.0'", s
+)
+deployment_fix = """  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      current = config.build_settings['IPHONEOS_DEPLOYMENT_TARGET']
+      if current.nil? || Gem::Version.new(current.to_s) < Gem::Version.new('15.0')
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      end
+    end
+  end
+"""
+if "Gem::Version.new('15.0')" not in s:
+    # Append at the end of the existing post_install hook, after any
+    # Capacitor assertDeploymentTarget call that may reset pod settings.
+    post = re.search(r"(?m)^post_install do \|installer\|[ \t]*\n", s)
+    if not post:
+        raise SystemExit("Could not locate Podfile post_install hook")
+    end = re.search(r"(?m)^end[ \t]*$", s[post.end():])
+    if not end:
+        raise SystemExit("Could not locate end of Podfile post_install hook")
+    pos = post.end() + end.start()
+    s = s[:pos] + deployment_fix + s[pos:]
+
 PODFILE.write_text(s)
 print("Patched Podfile for Apple + Google auth build and resource-bundle signing.")
